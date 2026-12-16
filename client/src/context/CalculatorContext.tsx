@@ -31,7 +31,7 @@ interface CalculatorContextValue extends CalculatorInputs {
 const DEFAULTS: CalculatorInputs = {
   locations: 5,
   apptsPerLocation: 250,
-  avgTicket: 425,
+  avgTicket: 216,
   hasInteracted: false,
 };
 

@@ -17,21 +17,15 @@
  *      nothing below the floor is claimed as recoverable.
  *
  * ── Benchmark sources ──────────────────────────────────────────────
- *  - AmSpa "State of the Medical Spa Industry" annual report
- *      (avg ticket ~$350–$500; no-show rates typically 12–18%;
- *       median revenue per single-provider room)
- *  - Mindbody "Wellness Index" & industry benchmarks
- *      (rebooking rates cluster around 45–55% median;
- *       top-quartile operators reach 65–72%)
- *  - Zenoti Beauty & Wellness Benchmark data
- *      (median treatment-room utilization ≈ 60–65%;
- *       top-decile operators ≈ 78–82%)
- *  - Marchex Beauty & Wellness Call Analytics
- *      (20–30% of inbound calls to beauty/wellness businesses
- *       are unanswered, after-hours, or go to voicemail)
- *
- * Point values used below are chosen as the midpoint of the
- * published ranges, rounded to the nearest whole percent.
+ * Zenoti Beauty and Wellness Benchmark Reports, medspa edition.
+ *  - No-show median: 4% (2025 data, 2026 Medspa Edition)
+ *  - Staff utilization median: 38%. Top 10% (90th percentile): 80%.
+ *    Both are 2025 data.
+ *  - Rebooked within 24 hours: median 40%, top 10% 69%. Both are
+ *    2024 data (2025 report).
+ * No-show loss is the share above that 4% median. The old 10% floor
+ * was not a published no-show figure, so it is not used.
+ * Missed-call share is a separate Marchex figure, not a Zenoti median.
  */
 
 export interface LeakageInput {
@@ -53,17 +47,18 @@ export interface LeakageInput {
 // Sources cited at top of file.
 export const BENCHMARKS = {
   noShow: {
-    floor: 10,    // Reducing below this requires operational, not software, change
-    median: 15,   // AmSpa
-    ceiling: 25,  // Outlier territory
+    // Comparison point and default are the same published figure.
+    // Excess below this is 0, so a 4% default cannot show a negative loss.
+    floor: 4,     // Zenoti 2025 medspa no-show median
+    median: 4,    // Zenoti 2025 medspa no-show median
   },
   utilization: {
-    median: 62,    // Zenoti Benchmark (median across medspa segment)
-    topDecile: 80, // Zenoti Benchmark (top decile)
+    median: 38,    // Zenoti 2025 medspa staff utilization, median business
+    topDecile: 80, // Zenoti 2025, 90th percentile
   },
   rebooking: {
-    median: 48,     // Mindbody Wellness Index
-    topQuartile: 68,
+    median: 40,    // Zenoti 2024, rebooked within 24 hours, median business
+    topTen: 69,    // Zenoti 2024, top 10% rebooked within 24 hours
   },
   /** Share of inbound calls unanswered/after-hours (Marchex). */
   missedCallShare: 0.22,
@@ -82,7 +77,7 @@ export const RECOVERY = {
 
 export interface LeakageBreakdown {
   totalMonthlyRevenue: number;
-  /** Excess no-show loss (only the portion above the 10% floor). */
+  /** Excess no-show loss (only the portion above the Zenoti 2025 median). */
   noShowLoss: number;
   /** Utilization gap to industry median, valued at current ticket. */
   utilizationLoss: number;
@@ -125,12 +120,13 @@ export function computeLeakage(input: LeakageInput): LeakageBreakdown {
   const notes: string[] = [];
 
   // ── 1. Excess no-show loss ───────────────────────────────────────
-  // Only the portion above the 10% industry floor counts as recoverable.
+  // Only the share above the Zenoti 2025 median counts. Math.max keeps
+  // a rate at or below that median at zero, never negative.
   const excessNoShowPct = Math.max(0, noShowPct - BENCHMARKS.noShow.floor);
   const excessNoShowAppts = totalAppts * (excessNoShowPct / 100);
   const noShowLoss = Math.round(excessNoShowAppts * avgTicket);
   if (excessNoShowPct === 0) {
-    notes.push(`No-show rate at or below the ${BENCHMARKS.noShow.floor}% industry floor — no excess loss attributed.`);
+    notes.push(`No-show rate at or below the ${BENCHMARKS.noShow.floor}% Zenoti 2025 medspa median. No excess loss attributed.`);
   }
 
   // ── 2. Utilization gap to median ─────────────────────────────────
@@ -141,7 +137,7 @@ export function computeLeakage(input: LeakageInput): LeakageBreakdown {
     ? Math.round(totalMonthlyRevenue * (utilGapToMedian / utilizationPct))
     : 0;
   if (utilGapToMedian === 0) {
-    notes.push(`Utilization at or above the ${BENCHMARKS.utilization.median}% industry median — no utilization loss attributed.`);
+    notes.push(`Utilization at or above the ${BENCHMARKS.utilization.median}% Zenoti 2025 medspa median. No utilization loss attributed.`);
   }
 
   // ── 3. Rebooking gap to median ───────────────────────────────────
@@ -151,7 +147,7 @@ export function computeLeakage(input: LeakageInput): LeakageBreakdown {
   const missedRebookings = totalAppts * (rebookGapToMedian / 100);
   const rebookingLoss = Math.round(missedRebookings * avgTicket * 0.5);
   if (rebookGapToMedian === 0) {
-    notes.push(`Rebooking at or above the ${BENCHMARKS.rebooking.median}% industry median — no rebooking loss attributed.`);
+    notes.push(`Rebooking at or above the ${BENCHMARKS.rebooking.median}% Zenoti 2024 median for rebooking within 24 hours. No rebooking loss attributed.`);
   }
 
   // ── 4. Missed-call / after-hours loss ─────────────────────────────

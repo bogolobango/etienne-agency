@@ -36,7 +36,7 @@ const staticRoutes: Record<string, PageMeta> = {
   "/calculator": {
     title: "Revenue Gap Calculator for Multi-Location Medspas | Etienne",
     description:
-      "See how much revenue your medspa locations are losing to no-shows, utilization gaps, and missed rebookings. Free, based on AmSpa and Zenoti benchmarks.",
+      "See how much revenue your medspa locations are losing to no-shows, utilization gaps, and missed rebookings. Free, using Zenoti medspa medians (2025 no-show and utilization, 2024 rebooking within 24 hours).",
   },
   "/contact": {
     title: "Get in Touch | Etienne",

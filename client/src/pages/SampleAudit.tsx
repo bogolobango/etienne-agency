@@ -66,7 +66,7 @@ function Page1ExecutiveSummary() {
       impact: "$184K",
       severity: "high",
       complexity: "Low complexity",
-      note: "Thursdays average 41% utilization vs. 68% Wednesday benchmark. Scheduling gap, not demand problem.",
+      note: "Illustrative: Thursdays average 41% utilization vs. 68% on Wednesday in this sample. Scheduling gap, not a demand problem.",
     },
     {
       rank: 2,
@@ -74,7 +74,7 @@ function Page1ExecutiveSummary() {
       impact: "$112K",
       severity: "high",
       complexity: "Medium complexity",
-      note: "38% of inbound calls between 6-8 PM go unanswered. Industry median: 22%. Each missed call = ~$340 lost appointment.",
+      note: "Illustrative: 38% of inbound calls between 6-8 PM go unanswered in this sample. Not a published median.",
     },
     {
       rank: 3,
@@ -140,7 +140,7 @@ function Page1ExecutiveSummary() {
           Illustrative - this number is replaced with your real data once submitted
         </p>
         <p className="text-xs text-muted-foreground/60 mt-1">
-          Benchmark sources: AmSpa 2024 State of the Industry, Mindbody Wellness Index, Zenoti Medspa Report
+          No-show median: Zenoti 2025. Other figures on this page are illustrative.
         </p>
       </div>
 
@@ -337,11 +337,11 @@ function Page2LeakageMap() {
 
 function Page3BenchmarkComparison() {
   const metrics = [
-    { name: "No-show rate (illustrative)", yours: "23%", median: "4%", direction: "lower-better", status: "below" },
-    { name: "Provider utilization", yours: "54%", median: "62%", direction: "higher-better", status: "below" },
-    { name: "Rebooking at checkout", yours: "41%", median: "48%", direction: "higher-better", status: "below" },
-    { name: "Inbound call answer rate", yours: "62%", median: "78%", direction: "higher-better", status: "below" },
-    { name: "Cross-location variance", yours: "30 pts", median: "12 pts", direction: "lower-better", status: "below" },
+    { name: "No-show rate", yours: "23% (illustrative)", median: "4% (Zenoti, 2025)", status: "below" },
+    { name: "Staff utilization", yours: "54% (illustrative)", median: "38% (Zenoti, 2025)", status: "above" },
+    { name: "Rebooked within 24 hours", yours: "41% (illustrative)", median: "40% (Zenoti, 2024)", status: "above" },
+    { name: "Inbound call answer rate", yours: "62% (illustrative)", median: "Not published", status: "illustrative" },
+    { name: "Cross-location variance", yours: "30 pts (illustrative)", median: "Not published", status: "illustrative" },
   ];
 
   return (
@@ -366,7 +366,7 @@ function Page3BenchmarkComparison() {
       <div className="px-6 py-5">
         <PageLabel num="3" label="Benchmark Comparison" />
         <p className="text-xs font-semibold text-foreground mb-4">
-          Sample Medspa Co. vs. Industry Median
+          Illustrative sample vs. published medians where we have them
         </p>
 
         <div className="rounded-lg border border-border overflow-hidden mb-4">
@@ -375,16 +375,17 @@ function Page3BenchmarkComparison() {
               <tr className="bg-muted/50">
                 <th className="text-left px-3 py-2 font-semibold text-muted-foreground">Metric</th>
                 <th className="text-right px-3 py-2 font-semibold text-muted-foreground">Your Number</th>
-                <th className="text-right px-3 py-2 font-semibold text-muted-foreground">Industry Median</th>
+                <th className="text-right px-3 py-2 font-semibold text-muted-foreground">Published figure</th>
                 <th className="text-right px-3 py-2 font-semibold text-muted-foreground">Status</th>
               </tr>
             </thead>
             <tbody>
               {metrics.map((m, i) => {
                 const isAbove = m.status === "above";
-                const statusColor = isAbove ? "text-green-700" : "text-destructive";
-                const statusBg = isAbove ? "bg-green-500/10" : "bg-destructive/10";
-                const statusLabel = isAbove ? "Above median" : "Below median";
+                const isIllustrative = m.status === "illustrative";
+                const statusColor = isIllustrative ? "text-muted-foreground" : isAbove ? "text-green-700" : "text-destructive";
+                const statusBg = isIllustrative ? "bg-muted" : isAbove ? "bg-green-500/10" : "bg-destructive/10";
+                const statusLabel = isIllustrative ? "Illustrative" : isAbove ? "Above median" : "Below median";
 
                 return (
                   <tr key={i} className="border-t border-border">
@@ -406,7 +407,7 @@ function Page3BenchmarkComparison() {
         </div>
 
         <p className="text-[10px] text-muted-foreground/60 italic">
-          Illustrative sample. The 23% no-show figure is the sample group's number, not a benchmark. The 4% median is the 2025 Zenoti medspa no-show rate. Other rows are illustrative.
+          Illustrative sample. The group's own numbers are not benchmarks. Published medians: no-show 4% and staff utilization 38% are Zenoti 2025. Rebooked within 24 hours, 40%, is Zenoti 2024. Call answer and cross-location variance have no published median here.
         </p>
       </div>
 
@@ -448,7 +449,7 @@ function Page4RecoveryRoadmap() {
       steps: [
         "Enable after-hours voicemail-to-text in Zenoti. Route to front desk lead daily at 8 AM.",
         "Add an auto-reply SMS: \"We're closed but will call back by 10 AM tomorrow.\"",
-        "Track inbound call answer rate weekly. Target: 78% within 60 days.",
+        "Track inbound call answer rate weekly. There is no published medspa median for this row.",
       ],
     },
     {
@@ -623,7 +624,7 @@ export default function SampleAudit() {
       label: "Page 3 of 4",
       title: "Benchmark Comparison",
       description:
-        "Your five key metrics stacked against the industry median for multi-location operators. Red means money on the table.",
+        "An illustrative sample. No-show, utilization, and 24-hour rebooking are compared with Zenoti medians. Rows without a published median are marked illustrative.",
       preview: <Page3BenchmarkComparison />,
     },
     {

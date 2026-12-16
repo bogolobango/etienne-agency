@@ -49,6 +49,15 @@ describe("rebuilt homepage copy", () => {
     expect(valuation).toContain("not a promise of any sale price");
   });
 
+  it("cites Zenoti years on the calculator defaults", () => {
+    expect(home).toContain("no-show (Zenoti, 2025)");
+    expect(home).toContain("staff utilization (Zenoti, 2025)");
+    expect(home).toContain("rebooked within 24 hours (Zenoti, 2024)");
+    expect(home).toContain("$216, the Zenoti 2025 median");
+    expect(home).not.toContain("AmSpa, Zenoti, Mindbody");
+    expect(home).not.toContain("(industry medians)");
+  });
+
   it("states the 15% terms in the FAQ", () => {
     const faq = section(home, "faq");
     expect(faq).toContain("Why 15%?");

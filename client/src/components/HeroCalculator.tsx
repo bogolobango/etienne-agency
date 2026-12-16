@@ -72,7 +72,7 @@ export default function HeroCalculator() {
           Where we'd start
         </p>
         <span className="text-[10px] text-white/40 uppercase tracking-wide">
-          Industry-benchmark model
+          Zenoti medspa medians
         </span>
       </div>
 
@@ -118,9 +118,7 @@ export default function HeroCalculator() {
         <p className="text-xs text-white/50 mt-2 flex items-start gap-1.5">
           <Info className="w-3 h-3 flex-shrink-0 mt-0.5" aria-hidden="true" />
           <span>
-            Based on AmSpa, Zenoti, Mindbody, and Marchex industry benchmarks.
-            Range reflects 25-45% of total addressable gap. Your actuals depend
-            on specific operations.
+            No-show and utilization defaults are Zenoti 2025 medspa medians. Rebooking within 24 hours is the Zenoti 2024 median. Range reflects 25-45% of the modeled gap. Your actuals depend on your own operations.
           </span>
         </p>
         <p className="text-xs text-white/60 mt-3 border-t border-white/10 pt-3">
@@ -154,7 +152,7 @@ export default function HeroCalculator() {
       </div>
 
       <p className="text-[11px] text-white/40 mt-4 text-center">
-        Defaults: {BENCHMARKS.noShow.median}% no-show · {BENCHMARKS.utilization.median}% utilization · {BENCHMARKS.rebooking.median}% rebooking (industry medians). Refine on the full calculator.
+        Defaults: {BENCHMARKS.noShow.median}% no-show (Zenoti, 2025) · {BENCHMARKS.utilization.median}% staff utilization (Zenoti, 2025) · {BENCHMARKS.rebooking.median}% rebooked within 24 hours (Zenoti, 2024). Ticket starts at $216, the Zenoti 2025 median. Refine on the full calculator.
       </p>
     </div>
   );

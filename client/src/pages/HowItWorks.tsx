@@ -56,7 +56,7 @@ export default function HowItWorks() {
       price: "$7,500 base + 15% of measured recovery",
       title: "The Exit Engine",
       intro:
-        "The working relationship. Your team executes. We run the system that makes execution actually happen and gets counted against a locked baseline.",
+        "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline.",
       howItWorks: [
         "Weeks 1-2: We lock the baseline. Location by location, provider by provider, from your own booking data. This is the number every recovered dollar is measured against, and the first artifact in your future data room.",
         "Ongoing: The fix queue. Every leak from the Map becomes a scheduled fix with a named owner on your team and a date. We write the deposit policy, the rebooking script, the schedule change, word for word.",
@@ -72,7 +72,7 @@ export default function HowItWorks() {
         "Data room built as we go: fix log, SOPs, baseline, recovery statements",
       ],
       callout:
-        "You never pay performance on a dollar we can't show you against your own baseline. If the number doesn't move, you owe nothing beyond the base.",
+        "You never pay performance on a dollar we can't show you against your own baseline. If the number doesn't move, you owe nothing beyond the base. If the locked baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, we refund the full $7,500 base and part ways.",
     },
     {
       num: "03",
@@ -81,11 +81,11 @@ export default function HowItWorks() {
       price: "$3,500/month, group-wide",
       title: "The Operator's Desk",
       intro:
-        "The Engine ends. The cadence shouldn't. Available only after the Engine. Keeps the Monday numbers coming, the baseline current, and the data room warm.",
+        "The Engine ends. The cadence shouldn't. The Desk keeps the Monday numbers coming so recovered revenue doesn't slip back. Available only after the Engine.",
       howItWorks: [
         "Every Monday by 9am: Your numbers against baseline for every location on the Desk. What moved, what stalled, what needs attention.",
         "Once a month: A 60-minute operating review with Jim. We walk what recovered, what's still leaking, and what to prioritize next.",
-        "Every quarter: A refreshed exit-readiness snapshot. Where you sit on the 3x-to-10x curve now, and what closes the remaining gap.",
+        "Every quarter: An exit-readiness refresh of the baseline, the fix log, and the weekly numbers.",
       ],
       whatYouGet: [
         "Weekly numbers against baseline, every Monday by 9am",

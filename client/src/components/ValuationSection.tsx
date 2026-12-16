@@ -15,9 +15,9 @@ const BRAND_TEAL = "#00D4AA";
 const MUTED_BAR = "#8B92A8";
 
 const data = [
-  { tier: "Single location", multiple: 5, range: "3 to 6x EBITDA" },
-  { tier: "Multi-location, decentralized", multiple: 6, range: "5 to 7x EBITDA" },
-  { tier: "Multi-location with centralized intelligence", multiple: 10, range: "8 to 12x EBITDA" },
+  { tier: "Single location", multiple: 6, range: "3 to 6x EBITDA" },
+  { tier: "Multi-location, centralized", multiple: 12, range: "7 to 12x EBITDA" },
+  { tier: "Platform-quality", multiple: 14, range: "10 to 14x EBITDA" },
 ];
 
 export default function ValuationSection() {
@@ -37,9 +37,9 @@ export default function ValuationSection() {
             inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <p className="section-label">THE EXIT MATH</p>
+          <p className="section-label">IF YOU PLAN TO SELL</p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-foreground leading-[1.1] mb-6">
-            Recovered revenue is the small win. The multiple is the big one.
+            Planning to sell one day? The same 90 days build the paper trail a buyer asks for.
           </h2>
         </div>
 
@@ -52,13 +52,10 @@ export default function ValuationSection() {
           {/* Left: body copy */}
           <div className="space-y-5 text-base sm:text-lg text-muted-foreground leading-relaxed">
             <p>
+              A locked baseline, a fix log with owners and dates, weekly numbers showing each leak closed and staying closed, and SOPs your managers actually follow. Everything the Exit Engine produces is built to sit in a data room.
+            </p>
+            <p>
               A single-location medspa exits at 3 to 6x EBITDA. A multi-location group with centralized operations, consistent SOPs across sites, and a measurable operating cadence exits at 7 to 12x. Platform-quality groups clear 10 to 14x.
-            </p>
-            <p>
-              If you run $2M of EBITDA, the gap between "5 locations on Zenoti" and "5 locations run on systems" is roughly $10M of personal wealth at exit. PE buyers don't pay a premium for booking software. They pay a premium for proof the business runs without you in the room.
-            </p>
-            <p>
-              That proof doesn't come from a strategy document. It comes from a paper trail: a locked baseline, a fix log with owners and dates, weekly numbers showing each leak closed and staying closed, SOPs your managers actually follow. Everything the Exit Engine produces is built to sit in a data room. The same 90 days that recover $300K of leakage are the 90 days that move you from 5x to 9x when the buyer walks in.
             </p>
           </div>
 
@@ -69,10 +66,10 @@ export default function ValuationSection() {
                 <BarChart
                   data={data}
                   layout="vertical"
-                  margin={{ top: 4, right: 72, bottom: 4, left: 0 }}
+                  margin={{ top: 4, right: 120, bottom: 4, left: 0 }}
                   barCategoryGap={18}
                 >
-                  <XAxis type="number" domain={[0, 14]} hide />
+                  <XAxis type="number" domain={[0, 18]} hide />
                   <YAxis
                     type="category"
                     dataKey="tier"
@@ -139,7 +136,7 @@ export default function ValuationSection() {
               href="/#early-adopter-section"
               className="text-primary underline underline-offset-2 hover:text-[#00BF99] transition-colors"
             >
-              The Exit Engine builds the paper trail that moves the number &rarr;
+              The Exit Engine builds the paper trail that sits in the data room.
             </a>
           </p>
         </div>

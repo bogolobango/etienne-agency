@@ -15,7 +15,6 @@ import { Button } from "@/components/ui/button";
 import { trackCTAClick } from "@/lib/analytics";
 import HeroCalculator from "@/components/HeroCalculator";
 import FloatingDustMotes from "@/components/FloatingDustMotes";
-import { CALENDLY_URL } from "@/const";
 
 // Stagger delays for the three hero reveal blocks.
 // Edit here to retune all at once; references --stagger-step (150ms) from CSS tokens.
@@ -44,33 +43,44 @@ export default function Hero() {
           }`}
           style={{ transitionDelay: `${HERO_STAGGER_MS[0]}ms` }}
         >
+          <p className="text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] text-primary mb-5">
+            Revenue recovery for multi-location medspas on Zenoti, Boulevard, or Mangomint
+          </p>
+
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white leading-[1.05] mb-6 tracking-tight">
-            Your group is worth 4x EBITDA today.{" "}
-            <span className="text-primary">Run on systems, the same business sells for 9x. We close that gap in 90 days.</span>
+            Find the revenue your locations are leaking.{" "}
+            <span className="text-primary">Get it back in 90 days.</span>
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-white/70 leading-relaxed max-w-3xl mx-auto mb-6">
-            For owners of 5 to 25 location medspas on Zenoti, Boulevard, or Mangomint. We find the $200K to $500K a year you're leaking, put the fixes in your team's hands week by week, and turn every fix into the paper trail a PE buyer pays a premium for. Your people run the business. We make sure it runs on systems.
+            For owners of multi-location medspas. Send one CSV and, within 48 hours, get a free Leakage Map that ranks every dollar leak across every location by size and names the cause. If you want the leaks closed, our 90-day Exit Engine writes every fix for your team, gives each one an owner and a date, and checks the numbers every Monday. You pay 15% only on recovery we can show against your locked baseline.
           </p>
 
-          <div className="flex flex-col items-center gap-2 mb-10">
-            <div className="flex flex-col items-center gap-1">
-              <a
-                href={CALENDLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+          <div className="flex flex-col items-center gap-3 mb-10">
+            <a href="#final-cta-section">
+              <Button
+                className="rounded-full px-8 py-4 text-base sm:text-lg font-semibold bg-primary text-primary-foreground hover:bg-[#00BF99] shadow-lg shadow-primary/25 btn-primary-pill transition-colors"
+                onClick={() => trackCTAClick("Get my free Leakage Map", "Hero", "primary")}
               >
-                <Button
-                  className="rounded-full px-8 py-4 text-base sm:text-lg font-semibold bg-primary text-primary-foreground hover:bg-[#00BF99] shadow-lg shadow-primary/25 btn-primary-pill transition-colors"
-                  onClick={() => trackCTAClick("Get Your Free Leakage Map", "Hero", "primary")}
-                >
-                  Get Your Free Leakage Map
-                </Button>
+                Get my free Leakage Map
+              </Button>
+            </a>
+            <Link href="/how-it-works">
+              <span
+                className="inline-block px-3 py-3 text-sm text-white/70 hover:text-white underline-offset-4 hover:underline cursor-pointer"
+                onClick={() => trackCTAClick("See how the 90 days work", "Hero", "secondary")}
+              >
+                See how the 90 days work
+              </span>
+            </Link>
+            <p className="text-xs sm:text-sm text-white/60">
+              One CSV export. Nothing to install. No call. No pitch.
+            </p>
+            <p className="text-sm text-white/70 max-w-xl">
+              Run 2 to 4 locations and still doing the follow-ups, rebooking, and end-of-day numbers by hand?{" "}
+              <a href="#two-to-four" className="text-primary hover:text-white underline underline-offset-4">
+                See the path for 2 to 4 locations.
               </a>
-              <span className="text-xs text-white/50 mt-0.5">48-hour delivery. No call required. Yours to keep either way.</span>
-            </div>
-            <p className="text-xs text-white/50">
-              Works with Zenoti, Boulevard, and Mangomint. One CSV export. Nothing to install.
             </p>
           </div>
         </div>
@@ -84,10 +94,10 @@ export default function Hero() {
         >
           <div className="max-w-2xl mx-auto text-center mb-5">
             <h2 className="font-display text-2xl sm:text-3xl text-white mb-2">
-              Two minutes. Three numbers. The size of your gap.
+              Two minutes. Three numbers. A first look at your leak.
             </h2>
             <p className="text-sm text-white/60">
-              Punch in your last 30 days. This is the same benchmark model a buyer's diligence team will run on you. Better you see the number first.
+              Punch in your last 30 days. This is an estimate from industry benchmarks. Your Leakage Map replaces it with your exact number, broken down by location, provider, and day of week. Free.
             </p>
           </div>
           <HeroCalculator />

@@ -1,0 +1,111 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { render } from "../entry-prerender";
+import { getPageMeta } from "@shared/seoMeta";
+
+function section(html: string, id: string): string {
+  const marker = `id="${id}"`;
+  const start = html.indexOf(marker);
+  expect(start, id).toBeGreaterThan(-1);
+  const end = html.indexOf("</section>", start);
+  expect(end, id).toBeGreaterThan(start);
+  return html.slice(start, end);
+}
+
+describe("rebuilt homepage copy", () => {
+  const home = render("/");
+
+  it("uses the rebuilt hero and keeps the 2 to 4 anchor", () => {
+    expect(home).toContain("Find the revenue your locations are leaking.");
+    expect(home).toContain("Get it back in 90 days.");
+    expect(home).toContain("Get my free Leakage Map");
+    expect(home).toContain('href="#two-to-four"');
+    expect(home).toContain("See the path for 2 to 4 locations.");
+    expect(home).not.toContain("7x multiple");
+    expect(home).not.toContain("Your group is worth 4x EBITDA today.");
+  });
+
+  it("leaves the flagged no-show comparison in place", () => {
+    expect(home).toContain("23");
+    expect(home).toContain("Industry-average no-show rate");
+  });
+
+  it("puts FAQ answers in the served HTML, not only in JSON-LD", () => {
+    const faq = section(home, "faq");
+    expect(faq).toContain("What is the Etienne Leakage Map?");
+    expect(faq).toContain(
+      "The Leakage Map is a free report that shows a multi-location medspa, spa, or salon group where it is losing revenue."
+    );
+    expect(faq).toContain("<details");
+  });
+
+  it("publishes the three-step offer in JSON-LD and leaves the 2 to 4 path out of the catalog", () => {
+    const match = home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    expect(match).toBeTruthy();
+    const data = JSON.parse(match![1]);
+    const catalog = data["@graph"].find((node: { "@type"?: string }) => node["@type"] === "OfferCatalog");
+    const names = catalog.itemListElement.map((item: { name: string }) => item.name);
+    expect(names).toEqual([
+      "The 48-Hour Leakage Map",
+      "The Exit Engine",
+      "The Operator's Desk",
+    ]);
+    expect(JSON.stringify(catalog)).not.toContain("Process Map");
+    expect(JSON.stringify(catalog)).not.toContain("starting at");
+
+    const faq = data["@graph"].find((node: { "@type"?: string }) => node["@type"] === "FAQPage");
+    expect(faq.mainEntity.length).toBeGreaterThanOrEqual(15);
+    const twoToFour = faq.mainEntity.find(
+      (q: { name: string }) => q.name === "I run 2 to 4 locations. Is there a path for us?"
+    );
+    expect(twoToFour.acceptedAnswer.text).not.toMatch(/\$\d/);
+    expect(twoToFour.acceptedAnswer.text.toLowerCase()).not.toContain("starting at");
+  });
+
+  it("shows no price, range, or starting-at on the 2 to 4 path", () => {
+    const block = section(home, "two-to-four");
+    expect(block).toContain("Get my free Process Map");
+    expect(block).toContain("Book a call with Jim");
+    expect(block).not.toContain("$");
+    expect(block.toLowerCase()).not.toContain("starting at");
+    expect(block).not.toMatch(/\$\s?\d/);
+    expect(block).not.toContain("—");
+  });
+});
+
+describe("related page copy", () => {
+  it("uses the proposed titles and descriptions", () => {
+    expect(getPageMeta("/").title).toBe(
+      "Revenue Recovery for Multi-Location Medspas | Free Leakage Map | Etienne"
+    );
+    expect(getPageMeta("/med-spas").title).toBe(
+      "Multi-Location Med Spa Consulting That Recovers Lost Revenue | Etienne"
+    );
+    expect(getPageMeta("/industries").description).toContain("$7,500 plus 15% of measured recovery");
+    expect(getPageMeta("/how-it-works").title).toContain("Operator's Desk");
+    for (const path of ["/", "/med-spas", "/industries", "/how-it-works"]) {
+      expect(getPageMeta(path).description.toLowerCase()).not.toContain("starting at");
+    }
+  });
+
+  it("keeps the unverified How It Works recovery range", () => {
+    const html = render("/how-it-works");
+    expect(html).toContain(
+      "Most Maps surface between $80,000 and $220,000 in annual recoverable revenue per location."
+    );
+  });
+});
+
+describe("llms.txt", () => {
+  const text = readFileSync(path.resolve(__dirname, "../../public/llms.txt"), "utf8");
+
+  it("lists the three prices and does not price the 2 to 4 path", () => {
+    expect(text).toContain("$7,500");
+    expect(text).toContain("$3,500");
+    const pathCopy = text.slice(text.indexOf("## 2 to 4 locations"));
+    expect(pathCopy).not.toContain("$");
+    expect(pathCopy.toLowerCase()).not.toContain("starting at");
+    expect(text).not.toContain("—");
+  });
+});

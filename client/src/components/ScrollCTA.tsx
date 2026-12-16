@@ -66,7 +66,7 @@ export default function ScrollCTA() {
             Get your free Leakage Map. 48-hour delivery.
           </p>
           <div className="flex items-center gap-3 flex-shrink-0">
-            <a href="#hero-calculator">
+            <a href="#final-cta-section">
               <Button
                 className="rounded-full px-4 py-2 h-auto text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm inline-flex items-center gap-1.5"
                 onClick={() => trackCTAClick('Start', 'ScrollCTA', 'primary')}

@@ -1,0 +1,30 @@
+# Etienne
+
+Etienne is a revenue recovery service for multi-location medspa groups that run on Zenoti, Boulevard, or Mangomint. It starts with a free 48-Hour Leakage Map: the group exports one CSV, and Etienne returns every dollar leak across every location, ranked by size, with the cause named. The paid 90-day Exit Engine costs $7,500 plus 15% of measured recovery. Measured recovery is revenue above a baseline locked from the group's own booking data in the first two weeks. Two guarantees apply to the Engine: the $50K Floor refunds the $7,500 base if the baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within 30 days, and the Zero-Movement Clause means no 15% fee if the number doesn't move. After the Engine, the Operator's Desk costs $3,500 per month, group-wide. Etienne is a service run by founder Jim Stephen, not software. Multi-location membership spas, day spas, and larger salon groups on the same booking systems can also request the Leakage Map.
+
+Canonical: https://www.etienneagency.com
+
+## Offers
+
+### The 48-Hour Leakage Map
+Price: $0. Free. No commitment.
+You export one CSV from Zenoti, Boulevard, or Mangomint. Within 48 hours Etienne sends the Leakage Map: every dollar leak across every location, ranked by size, with the cause named, your numbers against the AmSpa median and top-quartile operators, and a 2-minute Loom from Jim on the top 3 leaks. No call. No pitch. Yours to keep.
+48-Hour Promise: if the Leakage Map is not in the inbox in 48 hours, Etienne will never send a follow-up email.
+
+### The Exit Engine
+Price: $7,500 plus 15% of measured recovery. 90 days.
+Your team executes. Etienne writes every fix word for word, gives each fix a named owner and a date, and checks the numbers every Monday at 9am against a baseline locked by location, provider, and day of week.
+$50K Floor: if the locked baseline does not surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, Etienne refunds the full $7,500 base.
+Zero-Movement Clause: the 15% applies only to measured recovery above the locked baseline. If the number does not move, you owe nothing beyond the base.
+
+### The Operator's Desk
+Price: $3,500 per month, group-wide. Available only after the Exit Engine.
+Weekly numbers against baseline every Monday by 9am, a monthly 60-minute operating review with Jim, a quarterly exit-readiness refresh, and a direct Slack channel with a one-business-day response.
+
+## Measured recovery
+
+Measured recovery is the revenue your locations bring in above the baseline locked in the first two weeks, shown in your own booking data, month over month. The baseline is set by location, provider, and day of week. You see the math in a monthly recovered-revenue statement before any performance invoice. Gains from outside the fix queue, like opening a new location, are excluded. The measurement rules are written into the agreement in plain English.
+
+## 2 to 4 locations
+
+Operators with 2 to 4 locations can start with a free Process Map of the manual work across those locations: follow-up, rebooking, no-show recovery, counts, and end-of-day reporting. The map can arrive without a call. If they want the first process taken off the team and kept running, Jim walks through the scope and the price on a live call after the map. The price for this path is not listed. It is not part of the offer catalog above.

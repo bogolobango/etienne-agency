@@ -91,7 +91,7 @@ function AuditPDFPreview() {
   const findings = [
     { rank: 1, label: "No-show rate at Williamsburg", impact: "$34K/mo", severity: "high", note: "28% vs. 14% group benchmark. Deposit policy gap." },
     { rank: 2, label: "Utilization below 60% on 3 locations", impact: "$21K/mo", severity: "high", note: "Tribeca, White Plains, and Midtown running under threshold." },
-    { rank: 3, label: "Rebooking rate below 50%", impact: "$12K/mo", severity: "medium", note: "Industry leaders hit 65-70%. Post-visit follow-up gap." },
+    { rank: 3, label: "Rebooking rate below 50%", impact: "$12K/mo", severity: "medium", note: "Top-earning medspas rebook 69% within 24 hours (Zenoti). Post-visit follow-up gap." },
     { rank: 4, label: "Provider schedule gaps on Tuesdays", impact: "$7K/mo", severity: "medium", note: "Alex T. under 40% utilization for 3 consecutive weeks." },
   ];
 

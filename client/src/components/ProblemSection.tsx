@@ -7,19 +7,23 @@
  */
 
 import { BarChart, Bar, XAxis, YAxis, Cell, ResponsiveContainer, LabelList } from "recharts";
-import { BENCHMARKS, formatCurrencyCompact } from "@shared/leakage";
+import { formatCurrencyCompact } from "@shared/leakage";
 import { useCalculator } from "@/context/CalculatorContext";
 import CountUp from "@/components/CountUp";
 import { useRevealAnimation } from "@/hooks/useRevealAnimation";
 
 interface ComparisonStat {
   label: string;
-  /** Representative "average med spa" value (from industry research). */
+  /** Median (or average, where Zenoti reports it that way). Hardcoded so the calculator model stays unchanged. */
   typical: number;
-  /** Top-performer value — what's possible. */
+  /** Top-performer numeric value used for the bar. */
   topPerformer: number;
   /** Unit suffix, e.g. "%" */
   unit: string;
+  /** Shown in place of typical + unit when the figure is not a plain number. */
+  typicalDisplay?: string;
+  /** Shown in place of topPerformer + unit, e.g. "under 10%". */
+  topDisplay?: string;
   /** Optional red tint for the "typical" bar (bad number). */
   typicalIsBad: boolean;
   /** One-line description of why this gap matters. */
@@ -28,31 +32,32 @@ interface ComparisonStat {
 
 const stats: ComparisonStat[] = [
   {
-    label: "No-show rate",
-    typical: 23,
-    topPerformer: BENCHMARKS.noShow.floor,
+    label: "Cancellation rate",
+    typical: 14,
+    topPerformer: 10,
     unit: "%",
+    topDisplay: "under 10%",
     typicalIsBad: true,
     description:
-      "Industry-average no-show rate. A 5-location practice at $425/visit loses ~$40K/month to empty chairs.",
+      "The average medspa had 14% of appointments cancelled in 2025, plus 4% no-shows. Zenoti puts top performers under 10%. The biggest leak is the first rebook: 37% of them cancel.",
   },
   {
-    label: "Room utilization",
-    typical: BENCHMARKS.utilization.median,
-    topPerformer: BENCHMARKS.utilization.topDecile,
+    label: "Staff utilization",
+    typical: 38,
+    topPerformer: 80,
     unit: "%",
     typicalIsBad: false,
     description:
-      "Median treatment-room utilization vs. top-decile operators. The gap is invisible without cross-location data.",
+      "The median medspa used 38% of provider time in 2025. The top 10% used 80%. That is the widest gap of any metric Zenoti tracks.",
   },
   {
-    label: "Rebooking rate",
-    typical: BENCHMARKS.rebooking.median,
-    topPerformer: BENCHMARKS.rebooking.topQuartile,
+    label: "Rebooked within 24 hours",
+    typical: 40,
+    topPerformer: 69,
     unit: "%",
     typicalIsBad: false,
     description:
-      "Industry median rebooking rate vs. top-quartile groups. A 20-point gap on $5M+ in visits is worth finding.",
+      "The median medspa rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
   },
 ];
 
@@ -129,7 +134,7 @@ export default function ProblemSection() {
         )}
 
         <p className="text-center text-xs text-muted-foreground/60 italic mt-8 max-w-2xl mx-auto">
-          Benchmarks sourced from AmSpa, Mindbody Wellness Index, and Zenoti industry data. Typical values are the median of published ranges; top-performer values reflect top-decile or top-quartile operators.
+          Source: Zenoti Beauty and Wellness Benchmark Reports. Cancellation, no-show and utilization figures are 2025 data (2026 Medspa Edition). Rebooking figures are 2024 data (2025 report). Typical means the median business. Top performer means the top 10% by revenue per location, except cancellations, where it is Zenoti's top-performing tier.
         </p>
       </div>
     </section>
@@ -166,13 +171,11 @@ function ComparisonCard({ stat, visible, delayMs }: ComparisonCardProps) {
         </p>
         <p className="font-display text-2xl sm:text-3xl text-foreground leading-tight">
           <span className={stat.typicalIsBad ? "text-[#FF6B6B]" : "text-foreground"}>
-            {stat.typical}
-            {stat.unit}
+            {stat.typicalDisplay ?? `${stat.typical}${stat.unit}`}
           </span>
           <span className="text-muted-foreground/50 text-lg sm:text-xl mx-2">vs</span>
           <span className="text-primary">
-            {stat.topPerformer}
-            {stat.unit}
+            {stat.topDisplay ?? `${stat.topPerformer}${stat.unit}`}
           </span>
         </p>
       </div>
@@ -182,19 +185,19 @@ function ComparisonCard({ stat, visible, delayMs }: ComparisonCardProps) {
           <BarChart
             data={data}
             layout="vertical"
-            margin={{ top: 2, right: 40, bottom: 2, left: 0 }}
+            margin={{ top: 2, right: 72, bottom: 2, left: 0 }}
             barCategoryGap={10}
           >
             <XAxis type="number" domain={[0, domainMax]} hide />
             <YAxis
               type="category"
               dataKey="label"
-              width={90}
+              width={100}
               tick={{ fill: "#4A5568", fontSize: 11 }}
               axisLine={false}
               tickLine={false}
             />
-            <Bar dataKey="value" radius={[0, 4, 4, 0]} isAnimationActive={visible}>
+            <Bar dataKey="value" radius={[0, 4, 4, 0]} isAnimationActive={false}>
               {data.map((row) => (
                 <Cell
                   key={row.kind}
@@ -203,9 +206,33 @@ function ComparisonCard({ stat, visible, delayMs }: ComparisonCardProps) {
               ))}
               <LabelList
                 dataKey="value"
-                position="right"
-                formatter={(v: number) => `${v}${stat.unit}`}
-                style={{ fill: "#0A0F1C", fontSize: 12, fontWeight: 600 }}
+                content={(props) => {
+                  const { x = 0, y = 0, width = 0, height = 0, value } = props as {
+                    x?: number;
+                    y?: number;
+                    width?: number;
+                    height?: number;
+                    value?: number;
+                  };
+                  const text =
+                    stat.topDisplay && value === stat.topPerformer
+                      ? stat.topDisplay
+                      : stat.typicalDisplay && value === stat.typical
+                        ? stat.typicalDisplay
+                        : `${value}${stat.unit}`;
+                  return (
+                    <text
+                      x={Number(x) + Number(width) + 6}
+                      y={Number(y) + Number(height) / 2}
+                      fill="#0A0F1C"
+                      fontSize={12}
+                      fontWeight={600}
+                      dominantBaseline="middle"
+                    >
+                      {text}
+                    </text>
+                  );
+                }}
               />
             </Bar>
           </BarChart>

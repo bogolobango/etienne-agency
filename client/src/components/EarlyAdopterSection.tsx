@@ -45,7 +45,7 @@ const steps: Step[] = [
     ctaHref: "#final-cta-section",
     bonuses: [
       "The Leakage Map, dollar-ranked by location, provider, and day of week",
-      "Your numbers against the AmSpa median and top-quartile operators",
+      "Your numbers against published medspa medians and top-25% operators (Zenoti, AmSpa)",
       "A 2-minute Loom from Jim walking your top 3 leaks",
     ],
     guarantees: [

@@ -78,11 +78,11 @@ function Page1ExecutiveSummary() {
     },
     {
       rank: 3,
-      label: "No-show rate above 15% median",
+      label: "Illustrative no-show rate",
       impact: "$58K",
       severity: "high",
       complexity: "Low complexity",
-      note: "Group average 23% vs. 15% peer median. No deposit or reminder SMS policy in place.",
+      note: "Illustrative group average 23% vs. 4% medspa median (Zenoti, 2025). No deposit or reminder SMS policy in place.",
     },
     {
       rank: 4,
@@ -337,7 +337,7 @@ function Page2LeakageMap() {
 
 function Page3BenchmarkComparison() {
   const metrics = [
-    { name: "No-show rate", yours: "23%", median: "15%", direction: "lower-better", status: "below" },
+    { name: "No-show rate (illustrative)", yours: "23%", median: "4%", direction: "lower-better", status: "below" },
     { name: "Provider utilization", yours: "54%", median: "62%", direction: "higher-better", status: "below" },
     { name: "Rebooking at checkout", yours: "41%", median: "48%", direction: "higher-better", status: "below" },
     { name: "Inbound call answer rate", yours: "62%", median: "78%", direction: "higher-better", status: "below" },
@@ -406,8 +406,7 @@ function Page3BenchmarkComparison() {
         </div>
 
         <p className="text-[10px] text-muted-foreground/60 italic">
-          Benchmark sources: AmSpa 2024 State of the Industry, Mindbody Wellness Index, Zenoti Medspa Report.
-          Industry median calculated from operators with 5 to 25 locations.
+          Illustrative sample. The 23% no-show figure is the sample group's number, not a benchmark. The 4% median is the 2025 Zenoti medspa no-show rate. Other rows are illustrative.
         </p>
       </div>
 
@@ -453,7 +452,7 @@ function Page4RecoveryRoadmap() {
       ],
     },
     {
-      title: "No-show rate above 15%",
+      title: "Illustrative no-show rate",
       impact: "$58K/yr",
       steps: [
         "Add a $50 deposit policy for all new appointments over $200. Implement via Zenoti deposit flow.",

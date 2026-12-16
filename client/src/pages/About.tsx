@@ -129,7 +129,7 @@ export default function About() {
                 There is no platform to log into. No dashboard to learn. No account manager who hands you off to a success team. When you hire Etienne, you hire Jim. He locks the baseline, writes the fixes, runs the Monday numbers, and asks why any fix that stalled, stalled.
               </p>
               <p>
-                Your booking software is good at what it does. Etienne handles what it was never designed to do: turn the same operations that recover $300K/year of leakage into the operating cadence PE buyers pay a premium for.
+                Your booking software is good at what it does. Etienne handles what it was never designed to do: turn the same operations that recover leaked revenue into the operating cadence PE buyers pay a premium for.
               </p>
             </div>
           </div>

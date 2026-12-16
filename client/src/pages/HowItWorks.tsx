@@ -37,17 +37,19 @@ export default function HowItWorks() {
         "Send us one CSV from your booking system. We do the analysis. Your Leakage Map comes back in 48 hours. Yours to keep. No call required.",
       howItWorks: [
         "Export your last 90 days of appointment data from Zenoti, Boulevard, or Mangomint. Takes about 2 minutes. We have a short Loom showing exactly which fields to include.",
-        "We run your numbers against the AmSpa median and top-quartile operators. Every dollar leak is ranked by location, provider, and day of week. Every cause is named.",
+        "We run your numbers against published medspa benchmarks: the median and top 25% from Zenoti's benchmark report, and AmSpa revenue figures. Every dollar leak is ranked by location, provider, and day of week. Every cause is named.",
         "You get your Leakage Map within 48 hours, plus a 2-minute Loom from Jim walking your top three leaks.",
       ],
       pdfContents: [
         "Every dollar leak, ranked by size, per location and per provider",
-        "Your numbers against the AmSpa median and top-quartile benchmarks",
+        "Your numbers against published medspa medians and top-25% operators (Zenoti, AmSpa)",
         "The cause behind each leak, drawn from your own CSV data",
         "A 2-minute Loom from Jim walking your top three findings",
       ],
       callout:
-        "Most Maps surface between $80,000 and $220,000 in annual recoverable revenue per location. That number comes from your data, not an industry estimate.",
+        "Your Map shows a recoverable number for each of your locations, from your own data. We don't quote a typical range, because no published study measures one. For scale: the median medspa location on Zenoti brought in $1.86M in 2025, so every 1% recovered is about $18,600 a year per location.",
+      calloutSource:
+        "Revenue figure: Zenoti 2026 Beauty and Wellness Benchmark Report, Medspa Edition (2025 data, median business).",
     },
     {
       num: "02",
@@ -227,6 +229,11 @@ export default function HowItWorks() {
                       <p className="text-sm text-foreground/80 leading-relaxed">
                         {step.callout}
                       </p>
+                      {"calloutSource" in step && step.calloutSource ? (
+                        <p className="text-xs text-muted-foreground/70 italic mt-3 leading-relaxed">
+                          {step.calloutSource}
+                        </p>
+                      ) : null}
                     </div>
                   </div>
 

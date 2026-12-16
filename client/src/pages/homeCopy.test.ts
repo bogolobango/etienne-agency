@@ -26,9 +26,27 @@ describe("rebuilt homepage copy", () => {
     expect(home).not.toContain("Your group is worth 4x EBITDA today.");
   });
 
-  it("leaves the flagged no-show comparison in place", () => {
-    expect(home).toContain("23");
-    expect(home).toContain("Industry-average no-show rate");
+  it("uses sourced Zenoti problem cards and sourced exit multiples", () => {
+    const problem = section(home, "problem-section");
+    expect(problem).toContain("Cancellation rate");
+    expect(problem).toContain("under 10%");
+    expect(problem).toContain("Staff utilization");
+    expect(problem).toContain("38%");
+    expect(problem).toContain("80%");
+    expect(problem).toContain("Rebooked within 24 hours");
+    expect(problem).toContain("40%");
+    expect(problem).toContain("69%");
+    expect(problem).toContain("Zenoti Beauty and Wellness Benchmark Reports");
+    expect(problem).not.toContain("Industry-average no-show rate");
+    expect(problem).not.toContain("$40K/month");
+    expect(problem).not.toContain("$425");
+
+    const valuation = section(home, "valuation-section");
+    expect(valuation).toContain("3.5 to 5x EBITDA");
+    expect(valuation).toContain("6 to 6.5x");
+    expect(valuation).toContain("7 to 12x");
+    expect(valuation).not.toContain("10 to 14x");
+    expect(valuation).toContain("not a promise of any sale price");
   });
 
   it("puts FAQ answers in the served HTML, not only in JSON-LD", () => {
@@ -89,11 +107,20 @@ describe("related page copy", () => {
     }
   });
 
-  it("keeps the unverified How It Works recovery range", () => {
+  it("replaces the unverified How It Works recovery range with the Zenoti scale callout", () => {
     const html = render("/how-it-works");
     expect(html).toContain(
-      "Most Maps surface between $80,000 and $220,000 in annual recoverable revenue per location."
+      "Your Map shows a recoverable number for each of your locations, from your own data."
     );
+    expect(html).toContain("$1.86M in 2025");
+    expect(html).toContain("$18,600 a year per location");
+    expect(html).toContain(
+      "Revenue figure: Zenoti 2026 Beauty and Wellness Benchmark Report, Medspa Edition (2025 data, median business)."
+    );
+    expect(html).toContain("$50,000 per location");
+    expect(html).not.toContain("$80,000");
+    expect(html).not.toContain("$220,000");
+    expect(html).not.toContain("AmSpa median and top-quartile");
   });
 });
 

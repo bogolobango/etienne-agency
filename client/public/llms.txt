@@ -8,7 +8,7 @@ Canonical: https://www.etienneagency.com
 
 ### The 48-Hour Leakage Map
 Price: $0. Free. No commitment.
-You export one CSV from Zenoti, Boulevard, or Mangomint. Within 48 hours Etienne sends the Leakage Map: every dollar leak across every location, ranked by size, with the cause named, your numbers against the AmSpa median and top-quartile operators, and a 2-minute Loom from Jim on the top 3 leaks. No call. No pitch. Yours to keep.
+You export one CSV from Zenoti, Boulevard, or Mangomint. Within 48 hours Etienne sends the Leakage Map: every dollar leak across every location, ranked by size, with the cause named, your numbers against published medspa medians and top-25% operators (Zenoti, AmSpa), and a 2-minute Loom from Jim on the top 3 leaks. No call. No pitch. Yours to keep.
 48-Hour Promise: if the Leakage Map is not in the inbox in 48 hours, Etienne will never send a follow-up email.
 
 ### The Exit Engine

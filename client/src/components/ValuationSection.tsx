@@ -15,10 +15,28 @@ const BRAND_TEAL = "#00D4AA";
 const MUTED_BAR = "#8B92A8";
 
 const data = [
-  { tier: "Single location", multiple: 6, range: "3 to 6x EBITDA" },
-  { tier: "Multi-location, centralized", multiple: 12, range: "7 to 12x EBITDA" },
-  { tier: "Platform-quality", multiple: 14, range: "10 to 14x EBITDA" },
+  {
+    tier: "Single location, owner is main provider",
+    multiple: 5,
+    range: "3.5 to 5x (Breakwater)",
+  },
+  {
+    tier: "Two or more locations, management layer",
+    multiple: 6.5,
+    range: "6 to 6.5x (Breakwater)",
+  },
+  {
+    tier: "Established regional platform",
+    multiple: 12,
+    range: "7 to 12x (FOCUS)",
+  },
 ];
+
+const tierLines: Record<string, [string, string]> = {
+  "Single location, owner is main provider": ["Single location,", "owner is main provider"],
+  "Two or more locations, management layer": ["Two or more locations,", "management layer"],
+  "Established regional platform": ["Established", "regional platform"],
+};
 
 export default function ValuationSection() {
   const { ref, inView } = useRevealAnimation<HTMLElement>({ threshold: 0.2 });
@@ -55,21 +73,21 @@ export default function ValuationSection() {
               A locked baseline, a fix log with owners and dates, weekly numbers showing each leak closed and staying closed, and SOPs your managers actually follow. Everything the Exit Engine produces is built to sit in a data room.
             </p>
             <p>
-              A single-location medspa exits at 3 to 6x EBITDA. A multi-location group with centralized operations, consistent SOPs across sites, and a measurable operating cadence exits at 7 to 12x. Platform-quality groups clear 10 to 14x.
+              Buyers pay more for a medspa that runs without its owner. For practices earning $1M to $3M in EBITDA, Breakwater M&amp;A puts a single location where the owner is the main provider at 3.5 to 5x EBITDA, and two or more locations with a real management layer at 6 to 6.5x. FOCUS Investment Banking puts established regional platforms at 7 to 12x. Both name the same drivers: less owner dependency, recurring revenue, and records a buyer can check. Breakwater calls memberships and rebooking data a seller's best exhibits.
             </p>
           </div>
 
           {/* Right: chart */}
           <div>
-            <div className="h-[220px] w-full">
+            <div className="h-[280px] w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart
                   data={data}
                   layout="vertical"
-                  margin={{ top: 4, right: 120, bottom: 4, left: 0 }}
-                  barCategoryGap={18}
+                  margin={{ top: 4, right: 176, bottom: 4, left: 0 }}
+                  barCategoryGap={22}
                 >
-                  <XAxis type="number" domain={[0, 18]} hide />
+                  <XAxis type="number" domain={[0, 16]} hide />
                   <YAxis
                     type="category"
                     dataKey="tier"
@@ -82,11 +100,12 @@ export default function ValuationSection() {
                     isAnimationActive={inView}
                     label={({ x, y, width, height, index }: { x: number; y: number; width: number; height: number; index: number }) => {
                       const row = data[index];
+                      const [line1, line2] = tierLines[row.tier];
                       return (
                         <g>
                           <text
                             x={x + width + 8}
-                            y={y + height / 2 - 7}
+                            y={y + height / 2 - 14}
                             fill="#0A0F1C"
                             fontSize={12}
                             fontWeight={700}
@@ -96,12 +115,21 @@ export default function ValuationSection() {
                           </text>
                           <text
                             x={x + width + 8}
-                            y={y + height / 2 + 9}
+                            y={y + height / 2 + 1}
                             fill="#8B92A8"
                             fontSize={11}
                             dominantBaseline="middle"
                           >
-                            {row.tier}
+                            {line1}
+                          </text>
+                          <text
+                            x={x + width + 8}
+                            y={y + height / 2 + 14}
+                            fill="#8B92A8"
+                            fontSize={11}
+                            dominantBaseline="middle"
+                          >
+                            {line2}
                           </text>
                         </g>
                       );
@@ -119,7 +147,7 @@ export default function ValuationSection() {
             </div>
 
             <p className="text-xs italic text-muted-foreground/70 mt-4 leading-relaxed">
-              Multiples sourced from Breakwater M&amp;A 2026 valuations and FOCUS Investment Banking medspa deal flow.
+              Sources: Breakwater M&amp;A, Medical Spa Valuation Multiples 2026 (Feb 2026), for practices with $1M to $3M EBITDA; FOCUS Investment Banking, Medspa Valuation Multiples Dashboard (2026 update). Published ranges, not a promise of any sale price.
             </p>
           </div>
         </div>

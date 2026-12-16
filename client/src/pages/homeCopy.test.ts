@@ -53,7 +53,9 @@ describe("rebuilt homepage copy", () => {
     const faq = section(home, "faq");
     expect(faq).toContain("Why 15%?");
     expect(faq).toContain("you keep 85 cents of every recovered dollar");
-    expect(faq).toContain("The 15% is invoiced once, at day 90, and it stops there.");
+    expect(faq).toContain("measured recovery is paid monthly");
+    expect(faq).toContain("The 15% stops at day 90.");
+    expect(faq).not.toContain("invoiced once");
     expect(faq).toContain("your number wins for that month");
     expect(faq).toContain("same month last year");
     expect(faq).toContain("price increases, unless they came from a fix in the queue");
@@ -131,7 +133,9 @@ describe("related page copy", () => {
     );
     expect(html).toContain("$50,000 per location");
     expect(html).toContain("not from those two weeks alone");
-    expect(html).toContain("invoiced once, at day 90");
+    expect(html).toContain("paid monthly");
+    expect(html).toContain("The 15% stops at day 90.");
+    expect(html).not.toContain("invoiced once");
     expect(html).not.toContain("That's what the performance fee is calculated on");
     expect(html).not.toContain("$80,000");
     expect(html).not.toContain("$220,000");

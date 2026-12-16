@@ -53,7 +53,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-white/70 leading-relaxed max-w-3xl mx-auto mb-6">
-            For owners of multi-location medspas. Send one CSV and, within 48 hours, get a free Leakage Map that ranks every dollar leak across every location by size and names the cause. If you want the leaks closed, our 90-day Exit Engine writes every fix for your team, gives each one an owner and a date, and checks the numbers every Monday. You pay 15% only on recovery we can show against your locked baseline. The 15% is invoiced once, at day 90, and it stops there.
+            For owners of multi-location medspas. Send one CSV and, within 48 hours, get a free Leakage Map that ranks every dollar leak across every location by size and names the cause. If you want the leaks closed, our 90-day Exit Engine writes every fix for your team, gives each one an owner and a date, and checks the numbers every Monday. You pay 15% only on recovery we can show against your locked baseline. The 15% on each month's measured recovery is paid monthly, and it stops at day 90.
           </p>
 
           <div className="flex flex-col items-center gap-3 mb-10">

@@ -58,12 +58,12 @@ export default function HowItWorks() {
       price: "$7,500 base + 15% of measured recovery",
       title: "The Exit Engine",
       intro:
-        "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline. It is invoiced once, at day 90, and it stops there.",
+        "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.",
       howItWorks: [
         "Weeks 1-2: We set the baseline from your past booking data, not from those two weeks alone, by location, provider, and day of week. If you have 12 months or more of history, each month is compared with the same month last year, adjusted for your trend before the Engine started. If you have less history, we agree the seasonal adjustment in writing before the Engine starts. This is the number every recovered dollar is measured against, and the first artifact in your future data room.",
         "Ongoing: The fix queue. Every leak from the Map becomes a scheduled fix with a named owner on your team and a date. We write the deposit policy, the rebooking script, the schedule change, word for word. Gains from outside the fix queue are excluded: new locations, new providers hired after the baseline, and price increases, unless they came from a fix in the queue.",
         "Every Monday by 9am: The numbers against baseline. What moved, what didn't, which location skipped the fix. We get on the call and ask why.",
-        "Every month: A recovered-revenue statement measured against baseline, so you see the running total. If we can't agree on a number from your own booking data, your number wins for that month. The 15% is invoiced once, at day 90, and it stops there. After day 90, what you keep recovering is yours. The statement is also the document a diligence team asks for.",
+        "Every month: You get that month's recovered-revenue statement, and the 15% on that month's measured recovery is paid monthly. If we can't agree on a number from your own booking data, your number wins for that month. The 15% stops at day 90. After day 90, what you keep recovering is yours. The statement is also the document a diligence team asks for.",
       ],
       whatYouGet: [
         "Locked baseline (first artifact in your data room)",
@@ -74,7 +74,7 @@ export default function HowItWorks() {
         "Data room built as we go: fix log, SOPs, baseline, recovery statements",
       ],
       callout:
-        "You never pay performance on a dollar we can't show you against your own baseline. If the number doesn't move, you owe nothing beyond the base. The 15% is invoiced once, at day 90, and it stops there. After day 90, what you keep recovering is yours. If the locked baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, we refund the full $7,500 base and part ways.",
+        "You never pay performance on a dollar we can't show you against your own baseline. If the number doesn't move, you owe nothing beyond the base. The 15% on that month's measured recovery is paid monthly, and it stops at day 90. After day 90, what you keep recovering is yours. If the locked baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, we refund the full $7,500 base and part ways.",
     },
     {
       num: "03",

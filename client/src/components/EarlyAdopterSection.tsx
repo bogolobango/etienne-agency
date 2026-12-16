@@ -61,7 +61,7 @@ const steps: Step[] = [
     name: "The Exit Engine",
     priceLabel: "$7,500 + 15%",
     priceSublabel: "of measured recovery. 90-day engagement.",
-    body: "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline. It is invoiced once, at day 90, and it stops there.",
+    body: "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.",
     ctaLabel: "Get my free Leakage Map",
     ctaHref: "#final-cta-section",
     bonuses: [
@@ -69,7 +69,7 @@ const steps: Step[] = [
       "Fix queue: every leak becomes a scheduled fix with a named owner on your team and a date",
       "Weekly Monday 9am numbers against baseline: what moved, what didn't, which location skipped",
       "Locked baseline by location, provider, and day of week",
-      "Monthly recovered-revenue statement, so you see the running total before the day-90 invoice",
+      "That month's recovered-revenue statement, with the 15% on that month's measured recovery paid monthly",
       "Data room built as we go: fix log, SOPs, baseline, recovery statements",
     ],
     guarantees: [
@@ -79,7 +79,7 @@ const steps: Step[] = [
       },
       {
         title: "The Zero-Movement Clause",
-        body: "The 15% applies only to measured recovery above your locked baseline, shown in your own booking data. It is invoiced once, at day 90, and it stops there. If the number doesn't move, you owe nothing beyond the base.",
+        body: "The 15% applies only to measured recovery above your locked baseline, shown in your own booking data. It is paid monthly on that month's measured recovery, and it stops at day 90. If the number doesn't move, you owe nothing beyond the base.",
       },
     ],
     highlighted: true,
@@ -154,7 +154,7 @@ export default function EarlyAdopterSection() {
               <p className="text-sm text-foreground leading-relaxed mt-4">
                 From the numbers you entered, the first look is about{" "}
                 {formatCurrencyCompact(result.recoveryAnnual.low)} to{" "}
-                {formatCurrencyCompact(result.recoveryAnnual.high)} a year. The Engine costs $7,500 plus 15% of what we can show came back, measured against your locked baseline. The 15% is invoiced once, at day 90, and it stops there.
+                {formatCurrencyCompact(result.recoveryAnnual.high)} a year. The Engine costs $7,500 plus 15% of what we can show came back, measured against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.
               </p>
             )}
           </div>

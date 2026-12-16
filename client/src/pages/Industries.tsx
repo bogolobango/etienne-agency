@@ -50,7 +50,7 @@ export default function Industries() {
       label: "90-day engagement",
       price: "$7,500 base + 15% of measured recovery",
       title: "The Exit Engine",
-      desc: "The working relationship. Your team executes. We set the baseline from your past booking data, write the fixes, run the Monday numbers, and count the money against your own booking data. You pay the 15% only on dollars we can show. It is invoiced once, at day 90, and it stops there.",
+      desc: "The working relationship. Your team executes. We set the baseline from your past booking data, write the fixes, run the Monday numbers, and count the money against your own booking data. You pay the 15% only on dollars we can show. It is paid monthly on that month's measured recovery, and it stops at day 90.",
     },
     {
       label: "Continuity",

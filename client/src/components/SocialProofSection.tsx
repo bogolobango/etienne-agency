@@ -44,7 +44,7 @@ export default function SocialProofSection() {
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {[
             { title: "No integration required", description: "A CSV export from your booking system is all we need. Nothing to install. No API access." },
-            { title: "Benchmarked against real data", description: "We compare your numbers to AmSpa, Mindbody, and Zenoti benchmarks for your market segment." },
+            { title: "Benchmarked against real data", description: "Cancellations, no-shows, utilization, and rebooking are compared with Zenoti's published medspa benchmarks. Revenue is compared with AmSpa's." },
             { title: "We do the analysis", description: "You export the file. We rank every leak by size, name the cause, and hand you back a Leakage Map you can act on." },
           ].map((f, i) => (
             <div
@@ -91,7 +91,7 @@ function AuditPDFPreview() {
   const findings = [
     { rank: 1, label: "No-show rate at Williamsburg", impact: "$34K/mo", severity: "high", note: "28% vs. 14% group benchmark. Deposit policy gap." },
     { rank: 2, label: "Utilization below 60% on 3 locations", impact: "$21K/mo", severity: "high", note: "Tribeca, White Plains, and Midtown running under threshold." },
-    { rank: 3, label: "Rebooking rate below 50%", impact: "$12K/mo", severity: "medium", note: "Industry leaders hit 65-70%. Post-visit follow-up gap." },
+    { rank: 3, label: "Rebooking rate below 50%", impact: "$12K/mo", severity: "medium", note: "Top-earning medspas rebook 69% within 24 hours (Zenoti). Post-visit follow-up gap." },
     { rank: 4, label: "Provider schedule gaps on Tuesdays", impact: "$7K/mo", severity: "medium", note: "Alex T. under 40% utilization for 3 consecutive weeks." },
   ];
 
@@ -123,7 +123,7 @@ function AuditPDFPreview() {
           <p className="text-sm text-muted-foreground">per month across 5 locations</p>
         </div>
         <p className="text-xs text-muted-foreground/60 mt-2">
-          Benchmark sources: AmSpa 2024 State of the Industry, Mindbody Wellness Index, Zenoti Medspa Report
+          Illustrative sample. The 69% rebooking figure is Zenoti 2024, top earners, within 24 hours. Other figures on this sample are not published benchmarks.
         </p>
       </div>
 

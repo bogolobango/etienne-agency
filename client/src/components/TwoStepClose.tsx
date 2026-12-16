@@ -100,7 +100,7 @@ export default function TwoStepClose() {
 
           {state !== "success" && (
             <p className="text-base sm:text-lg text-white/70 leading-relaxed max-w-2xl mx-auto mb-10">
-              Enter your email. We send a 2-minute Loom showing the export, you reply with the CSV, and your Leakage Map lands in 48 hours. No call required. What you do with it after that is up to you.
+              Enter your email. We send a 2-minute Loom showing the export, you reply with the CSV, and your Leakage Map lands in 48 hours. No call required.
             </p>
           )}
 

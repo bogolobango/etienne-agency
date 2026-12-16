@@ -14,29 +14,29 @@ export interface PageMeta {
 
 const staticRoutes: Record<string, PageMeta> = {
   "/": {
-    title: "Exit-Ready Operations for Multi-Location Medspas | Etienne",
+    title: "Revenue Recovery for Multi-Location Medspas | Free Leakage Map | Etienne",
     description:
-      "Etienne finds the $200K to $500K/yr your medspa group is leaking, runs the 90-day system that closes it with your team, and builds the paper trail PE buyers pay a premium for. Free 48-hour Leakage Map.",
+      "Find the revenue your medspa locations are leaking. Free 48-hour Leakage Map from one Zenoti, Boulevard, or Mangomint CSV. Then a 90-day engine that gets it back, with 15% only on measured recovery, paid monthly through day 90.",
   },
   "/how-it-works": {
-    title: "How Etienne Works | Exit-Ready Ops for Medspas",
+    title: "How Etienne Works: Free Leakage Map, 90-Day Exit Engine, Operator's Desk",
     description:
-      "Three tiers: free 48-hour Leakage Map, the 90-day Exit Engine, and the Operator's Desk for continuity. Your team executes. We run the system that makes execution happen.",
+      "Three steps. Free 48-hour Leakage Map from one CSV. 90-day Exit Engine at $7,500 plus 15% of measured recovery, paid monthly through day 90. Operator's Desk at $3,500 a month after the Engine. Your team executes; we make sure it happens and gets counted.",
   },
   "/med-spas": {
-    title: "Built for Multi-Location Medspas | Etienne",
+    title: "Multi-Location Med Spa Consulting That Recovers Lost Revenue | Etienne",
     description:
-      "Running 5 to 25 medspa locations? Etienne finds every dollar leak, closes it with your team in 90 days, and builds the operating cadence PE buyers pay a premium for.",
+      "For multi-location medspa groups on Zenoti, Boulevard, or Mangomint. Free Leakage Map in 48 hours, then a 90-day Exit Engine: $7,500 plus 15% of measured recovery, paid monthly through day 90, with a $50K floor and no performance fee if nothing moves.",
   },
   "/industries": {
-    title: "Built for Multi-Location Medspas | Etienne",
+    title: "Multi-Location Med Spa Consulting That Recovers Lost Revenue | Etienne",
     description:
-      "Running 5 to 25 medspa locations? Etienne finds every dollar leak, closes it with your team in 90 days, and builds the operating cadence PE buyers pay a premium for.",
+      "For multi-location medspa groups on Zenoti, Boulevard, or Mangomint. Free Leakage Map in 48 hours, then a 90-day Exit Engine: $7,500 plus 15% of measured recovery, paid monthly through day 90, with a $50K floor and no performance fee if nothing moves.",
   },
   "/calculator": {
     title: "Revenue Gap Calculator for Multi-Location Medspas | Etienne",
     description:
-      "See how much revenue your medspa locations are losing to no-shows, utilization gaps, and missed rebookings. Free, based on AmSpa and Zenoti benchmarks.",
+      "See how much revenue your medspa locations are losing to no-shows, utilization gaps, and missed rebookings. Free, using Zenoti medspa medians (2025 no-show and utilization, 2024 rebooking within 24 hours).",
   },
   "/contact": {
     title: "Get in Touch | Etienne",

@@ -26,7 +26,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-              Revenue recovery and exit readiness for multi-location medspas. Your team runs it. We make sure it runs on systems.
+              We find the revenue your locations are leaking, put the fixes in your team's hands, and count what comes back against a locked baseline.
             </p>
           </div>
 

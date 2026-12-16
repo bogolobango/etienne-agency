@@ -31,7 +31,6 @@ import {
 } from "@shared/leakage";
 import { useCalculator } from "@/context/CalculatorContext";
 import MagneticButton from "@/components/MagneticButton";
-import { CALENDLY_URL } from "@/const";
 
 export default function HeroCalculator() {
   const { locations, apptsPerLocation, avgTicket, hasInteracted, setInputs } = useCalculator();
@@ -60,13 +59,12 @@ export default function HeroCalculator() {
 
   const annualLow = result.recoveryAnnual.low;
   const annualHigh = result.recoveryAnnual.high;
-  const ctaLabel = hasInteracted
-    ? "Claim Your Free Map"
-    : "Get Your Free Leakage Map";
+  const ctaLabel = "Get my free Leakage Map";
 
   return (
     <div
       className="max-w-2xl mx-auto rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-sm p-5 sm:p-7 shadow-2xl shadow-black/30"
+      id="hero-calculator"
       data-testid="hero-calculator"
     >
       <div className="flex items-center justify-between mb-4">
@@ -74,7 +72,7 @@ export default function HeroCalculator() {
           Where we'd start
         </p>
         <span className="text-[10px] text-white/40 uppercase tracking-wide">
-          Industry-benchmark model
+          Zenoti medspa medians
         </span>
       </div>
 
@@ -120,13 +118,8 @@ export default function HeroCalculator() {
         <p className="text-xs text-white/50 mt-2 flex items-start gap-1.5">
           <Info className="w-3 h-3 flex-shrink-0 mt-0.5" aria-hidden="true" />
           <span>
-            Based on AmSpa, Zenoti, Mindbody, and Marchex industry benchmarks.
-            Range reflects 25-45% of total addressable gap. Your actuals depend
-            on specific operations.
+            No-show and utilization defaults are Zenoti 2025 medspa medians. Rebooking within 24 hours is the Zenoti 2024 median. Range reflects 25-45% of the modeled gap. Your actuals depend on your own operations.
           </span>
-        </p>
-        <p className="text-xs text-white/60 mt-3">
-          That's the annual leak. At a 7x multiple, it's also roughly the lift to your exit price.
         </p>
         <p className="text-xs text-white/60 mt-3 border-t border-white/10 pt-3">
           And it's an estimate. Send us one CSV and we'll show you the exact number, broken down by location, provider, and day of week. Free.
@@ -137,12 +130,7 @@ export default function HeroCalculator() {
       <div className="flex flex-col sm:flex-row items-center gap-3">
         <MagneticButton className="w-full sm:w-auto sm:flex-1">
           <div className="flex flex-col items-center gap-1 w-full">
-            <a
-              href={CALENDLY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block w-full"
-            >
+            <a href="#final-cta-section" className="block w-full">
               <Button
                 className="w-full rounded-full px-6 py-6 h-auto text-base sm:text-lg font-semibold bg-primary text-primary-foreground hover:bg-[#00BF99] shadow-lg shadow-primary/25 btn-primary-pill"
                 onClick={() => trackCTAClick(ctaLabel, "Hero Calculator", "primary")}
@@ -151,7 +139,6 @@ export default function HeroCalculator() {
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
             </a>
-            <span className="text-xs text-white/50">Jim takes 4 Maps per week. 2 slots left this week.</span>
           </div>
         </MagneticButton>
         <Link href="/calculator">
@@ -165,7 +152,7 @@ export default function HeroCalculator() {
       </div>
 
       <p className="text-[11px] text-white/40 mt-4 text-center">
-        Defaults: {BENCHMARKS.noShow.median}% no-show · {BENCHMARKS.utilization.median}% utilization · {BENCHMARKS.rebooking.median}% rebooking (industry medians). Refine on the full calculator.
+        Defaults: {BENCHMARKS.noShow.median}% no-show (Zenoti, 2025) · {BENCHMARKS.utilization.median}% staff utilization (Zenoti, 2025) · {BENCHMARKS.rebooking.median}% rebooked within 24 hours (Zenoti, 2024). Ticket starts at $216, the Zenoti 2025 median. Refine on the full calculator.
       </p>
     </div>
   );

@@ -183,13 +183,13 @@ export default function Header() {
             </nav>
 
             {/* Desktop CTA Button */}
-            <a href="#hero-calculator">
+            <a href="/#final-cta-section">
               <Button
                 className="hidden md:inline-flex rounded-full px-6 bg-primary text-primary-foreground hover:bg-primary/90 font-semibold"
                 size="default"
-                onClick={() => trackCTAClick('Get Your Free Leakage Map', 'Header', 'primary')}
+                onClick={() => trackCTAClick('Get my free Leakage Map', 'Header', 'primary')}
               >
-                Get Your Free Leakage Map
+                Get my free Leakage Map
               </Button>
             </a>
 
@@ -284,13 +284,13 @@ export default function Header() {
           </nav>
 
           <div className="p-6 border-t border-border">
-            <a href="#hero-calculator" onClick={handleLinkClick}>
+            <a href="/#final-cta-section" onClick={handleLinkClick}>
               <Button
                 className="w-full rounded-full bg-primary text-primary-foreground hover:bg-primary/90 font-semibold"
                 size="lg"
-                onClick={() => trackCTAClick('Get Your Free Leakage Map', 'Header', 'primary')}
+                onClick={() => trackCTAClick('Get my free Leakage Map', 'Header', 'primary')}
               >
-                Get Your Free Leakage Map
+                Get my free Leakage Map
               </Button>
             </a>
           </div>

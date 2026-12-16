@@ -53,14 +53,13 @@ export default function Calculator() {
   const inView = true;
   const [showResults, setShowResults] = useState(false);
 
-  // Inputs — defaults chosen as industry medians so the result is meaningful
-  // on first paint even before the visitor adjusts anything.
+  // Defaults are the published Zenoti medians. At those rates the gap to the median is zero.
   const [locations, setLocations] = useState<number>(3);
   const [monthlyAppts, setMonthlyAppts] = useState<number>(250);
-  const [avgTicket, setAvgTicket] = useState<number>(425);
-  const [noShowPct, setNoShowPct] = useState<number>(18);
+  const [avgTicket, setAvgTicket] = useState<number>(216);
+  const [noShowPct, setNoShowPct] = useState<number>(BENCHMARKS.noShow.median);
   const [utilizationPct, setUtilizationPct] = useState<number>(BENCHMARKS.utilization.median);
-  const [rebookPct, setRebookPct] = useState<number>(BENCHMARKS.rebooking.median - 5);
+  const [rebookPct, setRebookPct] = useState<number>(BENCHMARKS.rebooking.median);
 
   // ── Leakage model (shared source of truth — client/src/lib/leakage.ts)
   const result = computeLeakage({
@@ -180,7 +179,7 @@ export default function Calculator() {
                     onChange={(e) => setAvgTicket(Math.max(1, parseInt(e.target.value) || 1))}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
-                  <p className="text-xs text-muted-foreground mt-1">Average revenue per appointment (industry avg: $350–$500)</p>
+                  <p className="text-xs text-muted-foreground mt-1">Default $216 is the Zenoti 2025 medspa median ticket.</p>
                 </div>
 
                 {/* No-Show Rate */}
@@ -191,7 +190,7 @@ export default function Calculator() {
                   <input
                     id="noshow-pct"
                     type="range"
-                    min={5}
+                    min={0}
                     max={40}
                     step={1}
                     value={noShowPct}
@@ -199,8 +198,8 @@ export default function Calculator() {
                     className="w-full accent-primary h-2 rounded-lg cursor-pointer"
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
-                    <span>5%</span>
-                    <span>Industry avg: 15–28%</span>
+                    <span>0%</span>
+                    <span>Zenoti 2025 median: 4%</span>
                     <span>40%</span>
                   </div>
                 </div>
@@ -222,7 +221,7 @@ export default function Calculator() {
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>30%</span>
-                    <span>Top quartile: 80%</span>
+                    <span>Zenoti 2025 median: 38%</span>
                     <span>85%</span>
                   </div>
                 </div>
@@ -244,7 +243,7 @@ export default function Calculator() {
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>20%</span>
-                    <span>Benchmark: 72%</span>
+                    <span>Zenoti 2024 median: 40%</span>
                     <span>80%</span>
                   </div>
                 </div>
@@ -291,7 +290,7 @@ export default function Calculator() {
                     </div>
                     <p className="text-xs text-muted-foreground mb-1">Utilization Gap</p>
                     <p className="font-display text-2xl text-foreground">{fmt(utilGap)}</p>
-                    <p className="text-xs text-muted-foreground mt-1">{utilGapPct}pts below {BENCHMARKS.utilization.median}% median</p>
+                    <p className="text-xs text-muted-foreground mt-1">{utilGapPct}pts below the {BENCHMARKS.utilization.median}% Zenoti 2025 median</p>
                   </div>
                 ) : (
                   <div className="card-on-alt p-5 text-center">
@@ -301,7 +300,7 @@ export default function Calculator() {
                     <p className="text-xs text-muted-foreground mb-1">No-Show Loss</p>
                     <p className="font-display text-2xl text-foreground">{fmt(noShowLoss)}</p>
                     <p className="text-xs text-muted-foreground mt-1">
-                      {noShowCount} excess no-shows/mo above {BENCHMARKS.noShow.floor}% floor
+                      {noShowCount} excess no-shows/mo above the {BENCHMARKS.noShow.floor}% Zenoti 2025 median
                     </p>
                   </div>
                 )}
@@ -312,7 +311,7 @@ export default function Calculator() {
                   </div>
                   <p className="text-xs text-muted-foreground mb-1">Rebooking Gap</p>
                   <p className="font-display text-2xl text-foreground">{fmt(rebookGap)}</p>
-                  <p className="text-xs text-muted-foreground mt-1">{rebookGapPct}pts below {BENCHMARKS.rebooking.median}% median</p>
+                  <p className="text-xs text-muted-foreground mt-1">{rebookGapPct}pts below the {BENCHMARKS.rebooking.median}% Zenoti 2024 median</p>
                 </div>
 
                 <div className="card-on-alt p-5 text-center">
@@ -321,7 +320,7 @@ export default function Calculator() {
                   </div>
                   <p className="text-xs text-muted-foreground mb-1">Missed-Call Loss</p>
                   <p className="font-display text-2xl text-foreground">{fmt(afterHoursLoss)}</p>
-                  <p className="text-xs text-muted-foreground mt-1">After-hours + unanswered calls (Marchex data)</p>
+                  <p className="text-xs text-muted-foreground mt-1">Missed calls use a Marchex figure. Not a Zenoti median.</p>
                 </div>
               </div>
 
@@ -407,7 +406,7 @@ export default function Calculator() {
                     </div>
                   </div>
                   <p className="text-[11px] text-muted-foreground/70 mt-4 leading-relaxed">
-                    Benchmarks from AmSpa, Mindbody Wellness Index, Zenoti, and Marchex. Losses computed against industry median (not top-decile). No-show and utilization losses deduplicated to avoid double-counting.
+                    No-show (4%) and staff utilization (38%) are Zenoti 2025 medspa medians. Rebooking within 24 hours (40%) is the Zenoti 2024 median. Loss is the gap to those medians. No-show and utilization losses are deduplicated. Missed-call dollars use a Marchex figure and are not a Zenoti median.
                   </p>
                 </div>
               </div>

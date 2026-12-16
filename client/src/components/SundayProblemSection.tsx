@@ -11,7 +11,6 @@
  */
 
 import { useEffect, useRef } from "react";
-import { Link } from "wouter";
 import { useRevealAnimation } from "@/hooks/useRevealAnimation";
 
 export default function SundayProblemSection() {
@@ -102,19 +101,8 @@ export default function SundayProblemSection() {
               Williamsburg is down. You can feel it. You just can't prove it without exporting the no-show data, crossing it against rebooking, and squinting at a pivot your booking system was never designed to build.
             </p>
             <p>
-              Here's the part that should bother you more than the lost Sunday: a PE associate will find that number in twenty minutes during diligence. And every month it sat unfixed, it wasn't just costing you revenue. It was proof, on paper, that the business runs on you instead of on systems.
+              And every month it sits unfixed, it keeps costing you revenue.
             </p>
-            <p className="text-white font-semibold text-lg sm:text-xl font-display leading-snug mt-8">
-              That proof is the difference between a 4x offer and a 9x offer.
-            </p>
-          </div>
-
-          <div className="mt-10">
-            <Link href="#valuation-section">
-              <span className="text-sm text-primary/90 hover:text-primary cursor-pointer link-underline">
-                See the exit math &darr;
-              </span>
-            </Link>
           </div>
         </div>
       </div>

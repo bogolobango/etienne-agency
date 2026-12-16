@@ -37,17 +37,19 @@ export default function HowItWorks() {
         "Send us one CSV from your booking system. We do the analysis. Your Leakage Map comes back in 48 hours. Yours to keep. No call required.",
       howItWorks: [
         "Export your last 90 days of appointment data from Zenoti, Boulevard, or Mangomint. Takes about 2 minutes. We have a short Loom showing exactly which fields to include.",
-        "We run your numbers against the AmSpa median and top-quartile operators. Every dollar leak is ranked by location, provider, and day of week. Every cause is named.",
+        "We run your numbers against published medspa benchmarks: the median and top 25% from Zenoti's benchmark report, and AmSpa revenue figures. Every dollar leak is ranked by location, provider, and day of week. Every cause is named.",
         "You get your Leakage Map within 48 hours, plus a 2-minute Loom from Jim walking your top three leaks.",
       ],
       pdfContents: [
         "Every dollar leak, ranked by size, per location and per provider",
-        "Your numbers against the AmSpa median and top-quartile benchmarks",
+        "Your numbers against published medspa medians and top-25% operators (Zenoti, AmSpa)",
         "The cause behind each leak, drawn from your own CSV data",
         "A 2-minute Loom from Jim walking your top three findings",
       ],
       callout:
-        "Most Maps surface between $80,000 and $220,000 in annual recoverable revenue per location. That number comes from your data, not an industry estimate.",
+        "Your Map shows a recoverable number for each of your locations, from your own data. We don't quote a typical range, because no published study measures one. For scale: the median medspa location on Zenoti brought in $1.86M in 2025, so every 1% recovered is about $18,600 a year per location.",
+      calloutSource:
+        "Revenue figure: Zenoti 2026 Beauty and Wellness Benchmark Report, Medspa Edition (2025 data, median business).",
     },
     {
       num: "02",
@@ -56,12 +58,12 @@ export default function HowItWorks() {
       price: "$7,500 base + 15% of measured recovery",
       title: "The Exit Engine",
       intro:
-        "The working relationship. Your team executes. We run the system that makes execution actually happen and gets counted against a locked baseline.",
+        "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.",
       howItWorks: [
-        "Weeks 1-2: We lock the baseline. Location by location, provider by provider, from your own booking data. This is the number every recovered dollar is measured against, and the first artifact in your future data room.",
-        "Ongoing: The fix queue. Every leak from the Map becomes a scheduled fix with a named owner on your team and a date. We write the deposit policy, the rebooking script, the schedule change, word for word.",
+        "Weeks 1-2: We set the baseline from your past booking data, not from those two weeks alone, by location, provider, and day of week. If you have 12 months or more of history, each month is compared with the same month last year, adjusted for your trend before the Engine started. If you have less history, we agree the seasonal adjustment in writing before the Engine starts. This is the number every recovered dollar is measured against, and the first artifact in your future data room.",
+        "Ongoing: The fix queue. Every leak from the Map becomes a scheduled fix with a named owner on your team and a date. We write the deposit policy, the rebooking script, the schedule change, word for word. Gains from outside the fix queue are excluded: new locations, new providers hired after the baseline, and price increases, unless they came from a fix in the queue.",
         "Every Monday by 9am: The numbers against baseline. What moved, what didn't, which location skipped the fix. We get on the call and ask why.",
-        "Every month: A recovered-revenue statement measured against baseline. That's what the performance fee is calculated on, and it's the exact document a diligence team asks for.",
+        "Every month: You get that month's recovered-revenue statement, and the 15% on that month's measured recovery is paid monthly. If we can't agree on a number from your own booking data, your number wins for that month. The 15% stops at day 90. After day 90, what you keep recovering is yours. The statement is also the document a diligence team asks for.",
       ],
       whatYouGet: [
         "Locked baseline (first artifact in your data room)",
@@ -72,7 +74,7 @@ export default function HowItWorks() {
         "Data room built as we go: fix log, SOPs, baseline, recovery statements",
       ],
       callout:
-        "You never pay performance on a dollar we can't show you against your own baseline. If the number doesn't move, you owe nothing beyond the base.",
+        "You never pay performance on a dollar we can't show you against your own baseline. If the number doesn't move, you owe nothing beyond the base. The 15% on that month's measured recovery is paid monthly, and it stops at day 90. After day 90, what you keep recovering is yours. If the locked baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, we refund the full $7,500 base and part ways.",
     },
     {
       num: "03",
@@ -81,11 +83,11 @@ export default function HowItWorks() {
       price: "$3,500/month, group-wide",
       title: "The Operator's Desk",
       intro:
-        "The Engine ends. The cadence shouldn't. Available only after the Engine. Keeps the Monday numbers coming, the baseline current, and the data room warm.",
+        "The Engine ends. The cadence shouldn't. The Desk keeps the Monday numbers coming so recovered revenue doesn't slip back. Available only after the Engine.",
       howItWorks: [
         "Every Monday by 9am: Your numbers against baseline for every location on the Desk. What moved, what stalled, what needs attention.",
         "Once a month: A 60-minute operating review with Jim. We walk what recovered, what's still leaking, and what to prioritize next.",
-        "Every quarter: A refreshed exit-readiness snapshot. Where you sit on the 3x-to-10x curve now, and what closes the remaining gap.",
+        "Every quarter: An exit-readiness refresh of the baseline, the fix log, and the weekly numbers.",
       ],
       whatYouGet: [
         "Weekly numbers against baseline, every Monday by 9am",
@@ -227,6 +229,11 @@ export default function HowItWorks() {
                       <p className="text-sm text-foreground/80 leading-relaxed">
                         {step.callout}
                       </p>
+                      {"calloutSource" in step && step.calloutSource ? (
+                        <p className="text-xs text-muted-foreground/70 italic mt-3 leading-relaxed">
+                          {step.calloutSource}
+                        </p>
+                      ) : null}
                     </div>
                   </div>
 

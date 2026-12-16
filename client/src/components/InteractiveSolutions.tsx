@@ -42,9 +42,9 @@ const steps: Step[] = [
     icon: BarChart3,
     isometricName: "analyze",
     label: "Step 2: We analyze + benchmark",
-    title: "We run your numbers against industry benchmarks",
+    title: "We run your numbers against Zenoti's medspa benchmarks",
     description:
-      "Within 48 hours we analyze your data against multi-location medspa benchmarks from AmSpa, Mindbody, and Zenoti. We find the leaks worth chasing: no-show rate gaps, utilization holes, rebooking rate drops. Every finding is dollar-quantified.",
+      "Within 48 hours we compare your cancellations, no-shows, utilization, and rebooking with Zenoti's published medspa benchmarks, and revenue with AmSpa's. We find the leaks worth chasing. Every finding is dollar-quantified.",
     timeframe: "48 hours",
     subNote: "From receiving your CSV to delivering your Leakage Map.",
   },

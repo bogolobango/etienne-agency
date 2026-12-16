@@ -50,7 +50,7 @@ export default function Industries() {
       label: "90-day engagement",
       price: "$7,500 base + 15% of measured recovery",
       title: "The Exit Engine",
-      desc: "The working relationship. Your team executes. We lock the baseline, write the fixes, run the Monday numbers, and count the money against your own booking data. You pay performance only on dollars we can prove.",
+      desc: "The working relationship. Your team executes. We set the baseline from your past booking data, write the fixes, run the Monday numbers, and count the money against your own booking data. You pay the 15% only on dollars we can show. It is paid monthly on that month's measured recovery, and it stops at day 90.",
     },
     {
       label: "Continuity",
@@ -139,6 +139,13 @@ export default function Industries() {
                 </ul>
               </div>
             </div>
+
+            <p className="text-sm text-muted-foreground text-center mt-8 max-w-2xl mx-auto leading-relaxed">
+              Operators with 2 to 4 locations have a separate path. It starts with a free Process Map of the manual work across those locations.{" "}
+              <a href="/#two-to-four" className="text-[#0B6E5A] font-medium underline underline-offset-2 hover:text-[#085445]">
+                See the path for 2 to 4 locations.
+              </a>
+            </p>
           </div>
         </div>
       </section>

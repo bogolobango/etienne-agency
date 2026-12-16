@@ -7,10 +7,10 @@
  */
 
 export const QUOTABLE_SUMMARY =
-  "Etienne is a revenue recovery service for multi-location medspa groups that run on Zenoti, Boulevard, or Mangomint. It starts with a free 48-Hour Leakage Map: the group exports one CSV, and Etienne returns every dollar leak across every location, ranked by size, with the cause named. The paid 90-day Exit Engine costs $7,500 plus 15% of measured recovery. Measured recovery is revenue above a baseline locked from the group's own booking data in the first two weeks. Two guarantees apply to the Engine: the $50K Floor refunds the $7,500 base if the baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within 30 days, and the Zero-Movement Clause means no 15% fee if the number doesn't move. After the Engine, the Operator's Desk costs $3,500 per month, group-wide. Etienne is a service run by founder Jim Stephen, not software. Multi-location membership spas, day spas, and larger salon groups on the same booking systems can also request the Leakage Map.";
+  "Etienne is a revenue recovery service for multi-location medspa groups that run on Zenoti, Boulevard, or Mangomint. It starts with a free 48-Hour Leakage Map: the group exports one CSV, and Etienne returns every dollar leak across every location, ranked by size, with the cause named. The paid 90-day Exit Engine costs $7,500 plus 15% of measured recovery. Measured recovery is revenue above a baseline set in the first two weeks from the group's past booking data. The 15% is invoiced once, at day 90, and it stops there. Two guarantees apply to the Engine: the $50K Floor refunds the $7,500 base if the baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within 30 days, and the Zero-Movement Clause means no 15% fee if the number doesn't move. After the Engine, the Operator's Desk costs $3,500 per month, group-wide. Etienne is a service run by founder Jim Stephen, not software. Multi-location membership spas, day spas, and larger salon groups on the same booking systems can also request the Leakage Map.";
 
 export const MEASURED_RECOVERY_ON_CARD =
-  "Measured recovery is the revenue your locations bring in above the baseline we lock in the first two weeks, shown in your own booking data, month over month. The baseline is set by location, provider, and day of week. Each month we send a recovered-revenue statement showing the difference, and you see the math before any performance invoice. Gains that came from something outside the fix queue, like opening a new location, are excluded. The full measurement rules are written into the agreement in plain English.";
+  "Measured recovery is the revenue your locations bring in above a baseline we set in the first two weeks from your past booking data. If you have 12 months or more of history, each month is compared with the same month last year, adjusted for your trend before the Engine started, so a normal busy or slow season doesn't count as recovery or as a loss. If you have less history, we agree the seasonal adjustment in writing before the Engine starts. Gains from outside the fix queue are excluded: new locations, new providers hired after the baseline, and price increases, unless they came from a fix in the queue. Each month you get a recovered-revenue statement. If we can't agree on a number from your own booking data, your number wins for that month. The 15% is invoiced once, at day 90, and it stops there. After day 90, what you keep recovering is yours.";
 
 export interface FaqEntry {
   q: string;
@@ -40,11 +40,15 @@ export const HOMEPAGE_FAQS: FaqEntry[] = [
   },
   {
     q: "What does the Exit Engine do?",
-    a: "Over 90 days, the Exit Engine locks a baseline from your booking data, turns every leak into a scheduled fix with a named owner and a date, writes each fix word for word, reports your numbers against baseline every Monday by 9am, sends a monthly recovered-revenue statement, and builds a data room as it goes.",
+    a: "Over 90 days, the Exit Engine sets a baseline from your past booking data, turns every leak into a scheduled fix with a named owner and a date, writes each fix word for word, reports your numbers against baseline every Monday by 9am, sends a monthly recovered-revenue statement, and builds a data room as it goes. The 15% is invoiced once, at day 90, and it stops there.",
   },
   {
     q: "What does \"measured recovery\" mean?",
-    a: "Measured recovery is the revenue your locations bring in above the baseline locked in the first two weeks, shown in your own booking data, month over month. You see the math in a monthly statement before any performance invoice. Gains from outside the fix queue, like opening a new location, are excluded. The measurement rules are written into the agreement.",
+    a: MEASURED_RECOVERY_ON_CARD,
+  },
+  {
+    q: "Why 15%?",
+    a: "The 15% applies only to revenue above your own locked baseline, so you keep 85 cents of every recovered dollar. After day 90, everything you keep recovering is yours.",
   },
   {
     q: "What is the $50K Floor?",
@@ -52,7 +56,7 @@ export const HOMEPAGE_FAQS: FaqEntry[] = [
   },
   {
     q: "What is the Zero-Movement Clause?",
-    a: "For the Exit Engine: the 15% fee applies only to measured recovery above your locked baseline. If the number doesn't move, you owe nothing beyond the $7,500 base.",
+    a: "For the Exit Engine: the 15% fee applies only to measured recovery above your locked baseline. It is invoiced once, at day 90, and it stops there. If the number doesn't move, you owe nothing beyond the $7,500 base.",
   },
   {
     q: "What is the 48-Hour Promise?",
@@ -111,7 +115,7 @@ export const homeJsonLd = {
           name: "The Exit Engine",
           priceCurrency: "USD",
           description:
-            "90-day engagement. $7,500 base plus 15% of measured recovery above a locked baseline. $50K Floor and Zero-Movement Clause apply.",
+            "90-day engagement. $7,500 base plus 15% of measured recovery above a locked baseline. The 15% is invoiced once, at day 90, and it stops there. $50K Floor and Zero-Movement Clause apply.",
           priceSpecification: {
             "@type": "PriceSpecification",
             price: "7500",

@@ -49,6 +49,18 @@ describe("rebuilt homepage copy", () => {
     expect(valuation).toContain("not a promise of any sale price");
   });
 
+  it("states the 15% terms in the FAQ", () => {
+    const faq = section(home, "faq");
+    expect(faq).toContain("Why 15%?");
+    expect(faq).toContain("you keep 85 cents of every recovered dollar");
+    expect(faq).toContain("The 15% is invoiced once, at day 90, and it stops there.");
+    expect(faq).toContain("your number wins for that month");
+    expect(faq).toContain("same month last year");
+    expect(faq).toContain("price increases, unless they came from a fix in the queue");
+    expect(faq).not.toContain("before any performance invoice");
+    expect(faq).not.toContain("20% to 30%");
+  });
+
   it("puts FAQ answers in the served HTML, not only in JSON-LD", () => {
     const faq = section(home, "faq");
     expect(faq).toContain("What is the Etienne Leakage Map?");
@@ -118,6 +130,9 @@ describe("related page copy", () => {
       "Revenue figure: Zenoti 2026 Beauty and Wellness Benchmark Report, Medspa Edition (2025 data, median business)."
     );
     expect(html).toContain("$50,000 per location");
+    expect(html).toContain("not from those two weeks alone");
+    expect(html).toContain("invoiced once, at day 90");
+    expect(html).not.toContain("That's what the performance fee is calculated on");
     expect(html).not.toContain("$80,000");
     expect(html).not.toContain("$220,000");
     expect(html).not.toContain("AmSpa median and top-quartile");

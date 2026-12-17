@@ -22,8 +22,9 @@ const DIST = path.resolve(ROOT, "dist", "public");
 // ---------------------------------------------------------------------------
 const {
   render,
-  getPageMeta,
-  getBreadcrumbJsonLd,
+  getRouteMeta,
+  getRouteBreadcrumbJsonLd,
+  insightPrerenderPaths,
   BASE_URL,
   OG_IMAGE,
 } = await import(path.resolve(ROOT, "dist", "prerender", "entry-prerender.js"));
@@ -45,6 +46,8 @@ const routes = [
   "/contact",
   "/privacy",
   "/terms",
+  ...insightPrerenderPaths(),
+  "/blog",
 ];
 
 // ---------------------------------------------------------------------------
@@ -71,9 +74,11 @@ for (const route of routes) {
     const appHtml = render(route);
 
     // Get route-specific SEO metadata
-    const meta = getPageMeta(route);
-    const canonicalUrl = `${BASE_URL}${route === "/" ? "" : route}`;
+    const meta = getRouteMeta(route);
+    const canonicalRoute = meta.canonicalPath ?? route;
+    const canonicalUrl = `${BASE_URL}${canonicalRoute === "/" ? "" : canonicalRoute}`;
     const ogImage = meta.ogImage || OG_IMAGE;
+    const ogType = meta.ogType || "website";
 
     let html = template;
 
@@ -112,6 +117,10 @@ for (const route of routes) {
       /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/,
       `<meta property="og:image" content="${esc(ogImage)}" />`
     );
+    html = html.replace(
+      /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/,
+      `<meta property="og:type" content="${esc(ogType)}" />`
+    );
 
     // --- Twitter Card ---
     html = html.replace(
@@ -134,11 +143,24 @@ for (const route of routes) {
     );
 
     // --- BreadcrumbList JSON-LD ---
-    const breadcrumb = getBreadcrumbJsonLd(route);
+    const breadcrumb = getRouteBreadcrumbJsonLd(route);
     if (breadcrumb) {
       html = html.replace(
         "</head>",
         `  <script type="application/ld+json">${JSON.stringify(breadcrumb)}</script>\n  </head>`
+      );
+    }
+
+    // Legacy /blog URL. Vercel redirects before this file is served.
+    // The file is still written so a static host has a real redirect.
+    if (route === "/blog") {
+      html = html.replace(
+        /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/,
+        `<meta name="robots" content="noindex, follow" />`
+      );
+      html = html.replace(
+        "</head>",
+        `  <meta http-equiv="refresh" content="0;url=/insights" />\n  </head>`
       );
     }
 
@@ -157,9 +179,31 @@ for (const route of routes) {
     successCount++;
     console.log(`  ✓ ${route}`);
   } catch (err) {
-    // Log but don't fail the build — the SPA fallback still works
-    console.error(`  ✗ ${route} — ${err.message}`);
+    // Log but don't fail the build. The SPA fallback still works.
+    console.error(`  x ${route}: ${err.message}`);
   }
 }
 
-console.log(`\n[prerender] Done — ${successCount}/${routes.length} routes.\n`);
+syncInsightSitemap(insightPrerenderPaths());
+
+console.log(`\n[prerender] Done. ${successCount}/${routes.length} routes.\n`);
+
+function syncInsightSitemap(insightRoutes) {
+  const sitemapPath = path.join(DIST, "sitemap.xml");
+  if (!fs.existsSync(sitemapPath)) return;
+  let xml = fs.readFileSync(sitemapPath, "utf-8");
+  const additions = [];
+  for (const route of insightRoutes) {
+    const loc = `https://etienneagency.com${route}`;
+    if (xml.includes(`<loc>${loc}</loc>`)) continue;
+    const priority = route === "/insights" ? "0.8" : "0.7";
+    const changefreq = route === "/insights" ? "weekly" : "monthly";
+    additions.push(
+      `  <url><loc>${loc}</loc><priority>${priority}</priority><changefreq>${changefreq}</changefreq></url>`
+    );
+  }
+  if (additions.length === 0) return;
+  xml = xml.replace("</urlset>", `${additions.join("\n")}\n</urlset>`);
+  fs.writeFileSync(sitemapPath, xml, "utf-8");
+  console.log(`[prerender] Added ${additions.length} insight URL(s) to sitemap.xml`);
+}

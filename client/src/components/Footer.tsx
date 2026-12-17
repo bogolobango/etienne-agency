@@ -1,5 +1,5 @@
 /**
- * Footer Component — Exit-ready operations positioning
+ * Footer Component: exit-ready operations positioning
  * Product, Company, Connect columns
  */
 
@@ -45,7 +45,7 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-foreground font-sans">Company</h3>
             <ul className="space-y-3">
               <li><Link href="/about" onClick={() => trackNavigationClick('About', '/about', 'footer')}><span className="text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">About</span></Link></li>
-              <li><span className="text-sm text-muted-foreground">Blog (coming soon)</span></li>
+              <li><Link href="/insights" onClick={() => trackNavigationClick('Insights', '/insights', 'footer')}><span className="text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">Insights</span></Link></li>
             </ul>
           </div>
 

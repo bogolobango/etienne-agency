@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
@@ -49,10 +50,10 @@
 }
 
 :root {
-  /* Etienne Teal — Light marketing site with teal accents */
+  /* Etienne Teal: light marketing site with teal accents */
   --header-height: 68px;
 
-  /* Motion tokens — single source of truth for animation timing.
+  /* Motion tokens: single source of truth for animation timing.
      Swap durations here to retune all reveal animations at once.
      Quick: hover/micro feedback. Reveal: section enter. Slow: large editorial panels.
      Stagger-step: per-item offset in list reveals. */
@@ -172,7 +173,7 @@ html {
     line-height: 1.2;
     font-weight: 600;
   }
-  /* Display headings (h1, h2) use Playfair Display — editorial serif pairing
+  /* Display headings (h1, h2) use Playfair Display, an editorial serif pairing
      sourced from the ui-ux-pro-max skill typography database (entry #1:
      "Classic Elegant", best-for explicitly lists spa/beauty/editorial). */
   h1, h2 {
@@ -306,8 +307,8 @@ html {
   }
 
   /* Dark section for hero, product preview, CTA.
-     Now includes a subtle editorial grid underlay (barely perceptible —
-     evokes data-product precision without overpowering content). */
+     Now includes a subtle editorial grid underlay (barely perceptible,
+     and meant to evoke data-product precision without overpowering content). */
   .section-dark {
     background-color: #0A0F1C;
     background-image:
@@ -643,4 +644,16 @@ html {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Unlayered so these beat the typography plugin's heading font. */
+.insight-prose.prose :where(h2) {
+  font-family: 'Playfair Display', 'DM Sans', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--foreground);
+}
+.insight-prose.prose :where(h3, h4) {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--foreground);
 }

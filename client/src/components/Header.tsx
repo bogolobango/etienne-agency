@@ -1,5 +1,5 @@
 /**
- * Header Component — Exit-ready operations positioning
+ * Header Component: exit-ready operations positioning
  * Minimal sticky nav: Logo | How It Works · Med Spas · About | [Get Your Free Leakage Map]
  */
 
@@ -143,7 +143,7 @@ export default function Header() {
             </Link>
 
             {/* Desktop Navigation */}
-            <nav className="hidden md:flex items-center gap-8">
+            <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
               <Link href="/how-it-works">
                 <span
                   className={`text-sm font-medium transition-colors cursor-pointer ${
@@ -168,6 +168,18 @@ export default function Header() {
                   Med Spas
                 </span>
               </Link>
+              <Link href="/insights">
+                <span
+                  className={`text-sm font-medium transition-colors cursor-pointer ${
+                    overDark
+                      ? "text-white/70 hover:text-white"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                  onClick={() => trackNavigationClick('Insights', '/insights', 'header')}
+                >
+                  Insights
+                </span>
+              </Link>
               <Link href="/about">
                 <span
                   className={`text-sm font-medium transition-colors cursor-pointer ${
@@ -185,7 +197,7 @@ export default function Header() {
             {/* Desktop CTA Button */}
             <a href="/#final-cta-section">
               <Button
-                className="hidden md:inline-flex rounded-full px-6 bg-primary text-primary-foreground hover:bg-primary/90 font-semibold"
+                className="hidden lg:inline-flex rounded-full px-6 bg-primary text-primary-foreground hover:bg-primary/90 font-semibold"
                 size="default"
                 onClick={() => trackCTAClick('Get my free Leakage Map', 'Header', 'primary')}
               >
@@ -195,7 +207,7 @@ export default function Header() {
 
             {/* Mobile Menu Button */}
             <button
-              className={`md:hidden p-3 -mr-1 transition-colors ${overDark ? "text-white" : "text-foreground"}`}
+              className={`lg:hidden p-3 -mr-1 transition-colors ${overDark ? "text-white" : "text-foreground"}`}
               onClick={() => setMobileMenuOpen(true)}
               aria-label="Open menu"
             >
@@ -219,7 +231,7 @@ export default function Header() {
 
       {/* Mobile Menu Overlay */}
       <div
-        className={`fixed inset-0 bg-black/20 z-[60] transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 bg-black/20 z-[60] transition-opacity duration-300 lg:hidden ${
           mobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
         }`}
         onClick={() => setMobileMenuOpen(false)}
@@ -233,7 +245,7 @@ export default function Header() {
         aria-modal="true"
         aria-label="Navigation menu"
         aria-hidden={!mobileMenuOpen}
-        className={`fixed top-0 right-0 bottom-0 w-full max-w-sm bg-background z-[70] transition-transform duration-300 ease-out md:hidden ${
+        className={`fixed top-0 right-0 bottom-0 w-full max-w-sm bg-background z-[70] transition-transform duration-300 ease-out lg:hidden ${
           mobileMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -270,6 +282,13 @@ export default function Header() {
                 <Link href="/med-spas" onClick={() => { handleLinkClick(); trackNavigationClick('Med Spas', '/med-spas', 'mobile_menu'); }}>
                   <span className="block px-4 py-3 text-base font-medium text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer">
                     Med Spas
+                  </span>
+                </Link>
+              </li>
+              <li>
+                <Link href="/insights" onClick={() => { handleLinkClick(); trackNavigationClick('Insights', '/insights', 'mobile_menu'); }}>
+                  <span className="block px-4 py-3 text-base font-medium text-foreground hover:bg-muted rounded-lg transition-colors cursor-pointer">
+                    Insights
                   </span>
                 </Link>
               </li>

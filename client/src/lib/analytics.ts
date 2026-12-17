@@ -118,7 +118,7 @@ export function trackFormFieldFocus(
 export function trackNavigationClick(
   linkText: string,
   linkDestination: string,
-  navigationType: 'header' | 'footer' | 'mobile_menu' = 'header'
+  navigationType: 'header' | 'footer' | 'mobile_menu' | 'breadcrumb' | 'insights_featured' | 'insights_grid' = 'header'
 ) {
   trackEvent('navigation_click', {
     link_text: linkText,

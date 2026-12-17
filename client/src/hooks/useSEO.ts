@@ -1,5 +1,11 @@
 import { useEffect } from "react";
-import { BASE_URL, OG_IMAGE, SITE_NAME, getPageMeta } from "@shared/seoMeta";
+import { BASE_URL, OG_IMAGE, SITE_NAME, getPageMeta, type PageMeta } from "@shared/seoMeta";
+
+export interface SeoOverride extends Partial<PageMeta> {
+  ogType?: "website" | "article";
+  /** When set, canonical and og:url use this path instead of `path`. */
+  canonicalPath?: string;
+}
 
 /**
  * Sets document title, meta description, canonical URL, Open Graph, and
@@ -7,10 +13,21 @@ import { BASE_URL, OG_IMAGE, SITE_NAME, getPageMeta } from "@shared/seoMeta";
  * sync with the server-injected meta tags so Google's JS renderer and
  * social-media crawlers always see accurate metadata.
  */
-export function useSEO(path: string) {
+export function useSEO(path: string, override?: SeoOverride) {
+  const title = override?.title;
+  const description = override?.description;
+  const ogImage = override?.ogImage;
+  const ogType = override?.ogType ?? "website";
+  const canonicalPath = override?.canonicalPath;
+
   useEffect(() => {
-    const meta = getPageMeta(path);
-    const url = `${BASE_URL}${path}`;
+    const base = getPageMeta(path);
+    const meta: PageMeta = {
+      title: title ?? base.title,
+      description: description ?? base.description,
+      ogImage: ogImage ?? base.ogImage,
+    };
+    const url = `${BASE_URL}${canonicalPath ?? path}`;
 
     // Title
     document.title = meta.title;
@@ -43,7 +60,7 @@ export function useSEO(path: string) {
     setMeta("property", "og:description", meta.description);
     setMeta("property", "og:url", url);
     setMeta("property", "og:image", meta.ogImage || OG_IMAGE);
-    setMeta("property", "og:type", "website");
+    setMeta("property", "og:type", ogType);
     setMeta("property", "og:site_name", SITE_NAME);
 
     // Twitter Card
@@ -51,5 +68,5 @@ export function useSEO(path: string) {
     setMeta("name", "twitter:description", meta.description);
     setMeta("name", "twitter:image", meta.ogImage || OG_IMAGE);
     setMeta("name", "twitter:card", "summary_large_image");
-  }, [path]);
+  }, [path, title, description, ogImage, ogType, canonicalPath]);
 }

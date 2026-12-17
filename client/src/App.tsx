@@ -20,6 +20,9 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const Privacy = lazy(() => import("./pages/Privacy"));
 const Terms = lazy(() => import("./pages/Terms"));
 const SampleAudit = lazy(() => import("./pages/SampleAudit"));
+const InsightsIndex = lazy(() => import("./pages/InsightsIndex"));
+const InsightArticle = lazy(() => import("./pages/InsightArticle"));
+const BlogRedirect = lazy(() => import("./pages/BlogRedirect"));
 
 function PageLoader() {
   return (
@@ -44,6 +47,9 @@ function Router() {
         <Route path="/privacy" component={Privacy} />
         <Route path="/terms" component={Terms} />
         <Route path="/sample-audit" component={SampleAudit} />
+        <Route path="/insights/:slug" component={InsightArticle} />
+        <Route path="/insights" component={InsightsIndex} />
+        <Route path="/blog" component={BlogRedirect} />
         <Route path={"/404"} component={NotFound} />
         {/* Final fallback route */}
         <Route component={NotFound} />

@@ -7,7 +7,7 @@ import { renderToString } from "react-dom/server";
 import { Router, Route, Switch } from "wouter";
 import { ThemeProvider } from "./contexts/ThemeContext";
 
-// Direct imports — no lazy loading for SSR
+// Direct imports, no lazy loading for SSR
 import Home from "./pages/Home";
 import HowItWorks from "./pages/HowItWorks";
 import Industries from "./pages/Industries";
@@ -15,10 +15,14 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
+import InsightsIndex from "./pages/InsightsIndex";
+import InsightArticle from "./pages/InsightArticle";
+import BlogRedirect from "./pages/BlogRedirect";
 
 // Re-export SEO utilities so the prerender script can use them
 // from the single SSR bundle without needing tsx or extra tooling.
 export { getPageMeta, getBreadcrumbJsonLd, BASE_URL, OG_IMAGE, SITE_NAME } from "@shared/seoMeta";
+export { getRouteMeta, getRouteBreadcrumbJsonLd, insightPrerenderPaths } from "@/content/insights/seo";
 
 /**
  * Render the app for a given URL path and return the HTML string.
@@ -36,6 +40,9 @@ export function render(url: string): string {
           <Route path="/contact" component={Contact} />
           <Route path="/privacy" component={Privacy} />
           <Route path="/terms" component={Terms} />
+          <Route path="/insights/:slug" component={InsightArticle} />
+          <Route path="/insights" component={InsightsIndex} />
+          <Route path="/blog" component={BlogRedirect} />
         </Switch>
       </ThemeProvider>
     </Router>

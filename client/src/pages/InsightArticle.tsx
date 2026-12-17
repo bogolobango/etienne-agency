@@ -1,6 +1,6 @@
 /**
  * Single insight article. Reading column plus a sticky table of contents
- * and paid audit call on desktop. One column on small screens.
+ * and a 20-minute walkthrough card on desktop. One column on small screens.
  */
 
 import { useMemo } from "react";
@@ -104,8 +104,8 @@ function ArticleView({ post }: { post: InsightPost }) {
             </div>
 
             <aside className="hidden lg:block">
-              <div className="sticky top-[4.75rem] flex max-h-[calc(100vh-5.75rem)] flex-col gap-3">
-                <div className="min-h-0 overflow-y-auto rounded-2xl border border-border bg-card p-3">
+              <div className="sticky top-[4.75rem] flex max-h-[calc(100svh-9rem)] min-h-0 flex-col gap-2 overflow-hidden">
+                <div className="min-h-0 flex-1 overflow-y-auto rounded-2xl border border-border bg-card p-3">
                   <TableOfContents items={post.toc} activeId={activeId} dense />
                 </div>
                 <AuditCallCta placement="sidebar" />

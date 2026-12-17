@@ -21,7 +21,7 @@ export interface RouteMeta extends PageMeta {
 export const INSIGHTS_INDEX_META: RouteMeta = {
   title: "Insights | Multi-Location Medspa Benchmarks | Etienne",
   description:
-    "Field notes for multi-location medspa, spa, and salon operators. Anonymized benchmarks from Etienne Process Maps, with the leaks named.",
+    "Public audits of multi-location medspas, spas, and salons. I name the leaks and leave every practice unnamed.",
   ogType: "website",
 };
 

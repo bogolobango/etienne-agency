@@ -30,11 +30,11 @@ export default function InsightsIndex() {
         <div className="container">
           <p className="section-label">Insights</p>
           <h1 className="max-w-3xl font-display text-4xl text-foreground sm:text-5xl md:text-6xl">
-            Field notes from the Process Maps
+            What I found in the audits
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Anonymized operating benchmarks for multi-location medspas, spas, and salons.
-            Counts from real Process Maps, with every practice left unnamed.
+            Public audits of multi-location medspas, spas, and salons. I name the leaks and
+            leave every practice unnamed.
           </p>
         </div>
       </section>

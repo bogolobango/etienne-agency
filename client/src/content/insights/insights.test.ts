@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "@/entry-prerender";
@@ -103,13 +103,14 @@ describe("insights markdown parser", () => {
 describe("flagship insight post", () => {
   const post = getInsight("six-operational-leaks");
 
-  it("loads the anonymized 154-map benchmark as the featured flagship", () => {
-    expect(getAllInsights().length).toBeGreaterThanOrEqual(1);
+  it("loads the 154-group benchmark as the featured flagship", () => {
+    expect(getAllInsights().length).toBeGreaterThanOrEqual(2);
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);
     expect(post?.title).toBe(
-      "We Audited 154 Multi-Location Medspas, Spas, and Salons: The 6 Operational Leaks Costing Them Revenue"
+      "What I Found Auditing 154 Multi-Location Medspas, Spas, and Salons"
     );
+    expect(post?.description.startsWith("I audited 154")).toBe(true);
     expect(post?.readTime).toMatch(/^\d+ min read$/);
   });
 
@@ -127,16 +128,30 @@ describe("flagship insight post", () => {
       "20 of 154",
     ]);
     expect(post?.toc.map((item) => item.text)).toEqual([
-      "How to read these rates",
-      "Phone-only booking and rescheduling",
-      "Front-desk follow-up and scheduling breakdowns",
-      "Membership, credit, and loyalty-point expiry",
-      "Unanswered low-star reviews on secondary locations",
-      "Expired promos and stale seasonal pages",
-      "Broken booking links, raw form code, and wrong portals",
-      "A self-audit for this week",
-      "What the paid audit call is for",
+      "How I ran the audit",
+      "The six leaks across 154 groups",
+      "1. Phone-only friction: 72 of 154 groups (about 47%)",
+      "2. Front-desk follow-up and scheduling gaps: 54 of 154 groups (about 35%)",
+      "3. Membership, credit, and points expiry: 53 of 154 groups (about 34%)",
+      "4. Unanswered low-star reviews on secondary locations: 39 of 154 groups (about 25%)",
+      "5. Expired promos and stale pages still indexed: 32 of 154 groups (about 21%)",
+      "6. Broken booking links, forms, or wrong portals: 20 of 154 groups (about 13%)",
+      "What this means",
+      "A quick self-audit for your group",
+      "Next step",
     ]);
+  });
+});
+
+describe("phone-only rescheduling post", () => {
+  const post = getInsight("phone-only-rescheduling");
+
+  it("loads under the flagship in the grid", () => {
+    expect(post?.featured).toBe(false);
+    expect(post?.slug).toBe("phone-only-rescheduling");
+    expect(post?.title).toContain("Force Clients to Call to Reschedule");
+    expect(getAllInsights().some((item) => item.slug === "phone-only-rescheduling")).toBe(true);
+    expect(getFlagshipInsight()?.slug).not.toBe("phone-only-rescheduling");
   });
 });
 
@@ -144,6 +159,7 @@ describe("insights routes and prerender", () => {
   it("registers the index and every slug, and keeps homepage meta intact", () => {
     expect(insightPrerenderPaths()).toContain("/insights");
     expect(insightPrerenderPaths()).toContain("/insights/six-operational-leaks");
+    expect(insightPrerenderPaths()).toContain("/insights/phone-only-rescheduling");
     expect(getRouteMeta("/").title).toBe(getPageMeta("/").title);
     expect(getRouteMeta("/insights").title).toContain("Insights");
     expect(getRouteMeta("/insights/six-operational-leaks").ogType).toBe("article");
@@ -160,19 +176,29 @@ describe("insights routes and prerender", () => {
 
   it("prerenders the index, the flagship article, and the /blog redirect", () => {
     const index = render("/insights");
-    expect(index).toContain("Field notes from the Process Maps");
-    expect(index).toContain("We Audited 154");
+    expect(index).toContain("What I found in the audits");
+    expect(index).toContain("What I Found Auditing 154");
+    expect(index).toContain("Force Clients to Call to Reschedule");
     expect(index).toContain('"@type":"Article"');
 
     const article = render("/insights/six-operational-leaks");
     expect(article).toContain("72 of 154");
-    expect(article).toContain("Phone-only booking");
+    expect(article).toContain("Phone-only friction");
     expect(article).toContain("Self-audit checklist");
-    expect(article).toContain("Book a paid 20-minute audit call");
-    expect(article).toContain("utm_campaign=paid_audit_call");
+    expect(article).toContain("Book a 20-minute walkthrough");
+    expect(article).toContain("Book the 20-minute call");
+    expect(article).toContain("The call is free.");
+    expect(article).toContain("Fixes are paid.");
+    expect(article).toContain("utm_campaign=twenty_minute_call");
     expect(article).toContain('"@type":"Article"');
-    expect(article.toLowerCase()).not.toContain("free audit");
-    expect(article.toLowerCase()).not.toContain("free fix");
+    assertOffer(article);
+
+    const followUp = render("/insights/phone-only-rescheduling");
+    expect(followUp).toContain("72 groups");
+    expect(followUp).toContain("Book the 20-minute call");
+    expect(followUp).toContain("The call is free.");
+    assertOffer(followUp);
+    expect(followUp).toContain('"@type":"Article"');
     expect(JSON.stringify(articleJsonLd(getInsight("six-operational-leaks")!))).toContain(
       '"@type":"Article"'
     );
@@ -184,14 +210,80 @@ describe("insights routes and prerender", () => {
   });
 
   it("keeps em dashes out of the insight copy and rendered pages", () => {
-    const markdown = readFileSync(
-      path.resolve(__dirname, "six-operational-leaks.md"),
-      "utf8"
-    );
-    expect(markdown).not.toContain("\u2014");
-    expect(markdown).not.toContain("&" + "mdash;");
+    for (const file of markdownFiles()) {
+      const markdown = readFileSync(file, "utf8");
+      expect(markdown).not.toContain("\u2014");
+      expect(markdown).not.toContain("&" + "mdash;");
+    }
     expect(render("/insights")).not.toContain("\u2014");
     expect(render("/insights/six-operational-leaks")).not.toContain("\u2014");
+    expect(render("/insights/phone-only-rescheduling")).not.toContain("\u2014");
     expect(render("/blog")).not.toContain("\u2014");
   });
 });
+
+describe("insights voice and labels", () => {
+  const pages = [
+    "/insights",
+    "/insights/six-operational-leaks",
+    "/insights/phone-only-rescheduling",
+    "/blog",
+  ];
+
+  it("keeps first person, and drops internal labels, from markdown, UI, SEO, and rendered pages", () => {
+    for (const file of voiceFiles()) {
+      assertVoice(path.basename(file), readFileSync(file, "utf8"));
+    }
+
+    for (const route of pages) {
+      const meta = getRouteMeta(route);
+      assertVoice(`${route} title`, meta.title);
+      assertVoice(`${route} description`, meta.description);
+      assertVoice(route, insightsSurface(render(route)));
+    }
+  });
+});
+
+function markdownFiles(): string[] {
+  return readdirSync(__dirname)
+    .filter((name) => name.endsWith(".md"))
+    .map((name) => path.join(__dirname, name));
+}
+
+function voiceFiles(): string[] {
+  const components = path.resolve(__dirname, "../../components/insights");
+  return [
+    ...markdownFiles(),
+    path.join(__dirname, "seo.ts"),
+    path.resolve(__dirname, "../../pages/InsightsIndex.tsx"),
+    path.resolve(__dirname, "../../pages/InsightArticle.tsx"),
+    path.resolve(__dirname, "../../pages/BlogRedirect.tsx"),
+    ...readdirSync(components)
+      .filter((name) => name.endsWith(".ts") || name.endsWith(".tsx"))
+      .map((name) => path.join(components, name)),
+  ];
+}
+
+function insightsSurface(html: string): string {
+  return html
+    .replace(/<header\b[\s\S]*?<\/header>/gi, "")
+    .replace(/<footer\b[\s\S]*?<\/footer>/gi, "");
+}
+
+function assertVoice(label: string, text: string) {
+  const voice = text.match(/\b(we|us|our)\b/gi);
+  expect(voice, label).toBeNull();
+  expect(text.toLowerCase(), label).not.toContain("batch 1");
+  expect(text.toLowerCase(), label).not.toMatch(/\bmuse\b/);
+  expect(text, label).not.toContain("\u2014");
+  assertOffer(text);
+}
+
+function assertOffer(text: string) {
+  const lower = text.toLowerCase();
+  expect(lower).not.toContain("free audit");
+  expect(lower).not.toContain("free fix");
+  expect(lower).not.toContain("free implementation");
+  expect(lower).not.toContain("paid call");
+  expect(lower).not.toContain("paid 20-minute");
+}

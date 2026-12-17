@@ -1,16 +1,19 @@
 import { CALENDLY_URL } from "@/const";
 import { trackCTAClick } from "@/lib/analytics";
 
-export function paidAuditUrl(placement: "article" | "sidebar"): string {
+export function walkthroughUrl(placement: "article" | "sidebar"): string {
   const url = new URL(CALENDLY_URL);
   url.searchParams.set("utm_source", "site");
   url.searchParams.set("utm_medium", "insights");
-  url.searchParams.set("utm_campaign", "paid_audit_call");
+  url.searchParams.set("utm_campaign", "twenty_minute_call");
   url.searchParams.set("utm_content", placement);
   return url.toString();
 }
 
-const CTA_TEXT = "Book a paid 20-minute audit call";
+const CTA_HEADING = "Book a 20-minute walkthrough";
+const CTA_BODY =
+  "I'll check your booking and follow-up across your locations against these six leaks and show you what I'd fix. The call is free. Fixes are paid.";
+const CTA_TEXT = "Book the 20-minute call";
 
 export function AuditCallCta({ placement }: { placement: "article" | "sidebar" }) {
   const compact = placement === "sidebar";
@@ -18,11 +21,11 @@ export function AuditCallCta({ placement }: { placement: "article" | "sidebar" }
     <div
       className={
         compact
-          ? "shrink-0 rounded-2xl border border-border bg-card p-4 shadow-sm"
+          ? "shrink-0 rounded-2xl border border-border bg-card p-3 shadow-sm"
           : "not-prose mt-10 rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8"
       }
     >
-      <p className="section-label mb-2">Paid session</p>
+      <p className={compact ? "section-label mb-1" : "section-label mb-2"}>Walkthrough</p>
       <p
         className={
           compact
@@ -30,13 +33,19 @@ export function AuditCallCta({ placement }: { placement: "article" | "sidebar" }
             : "font-display text-3xl leading-tight text-foreground"
         }
       >
-        {compact ? "20-minute audit call" : CTA_TEXT}
+        {CTA_HEADING}
       </p>
-      <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-        Jim walks these leaks against your locations. This call is paid.
+      <p
+        className={
+          compact
+            ? "mt-2 text-sm leading-snug text-muted-foreground"
+            : "mt-3 text-sm leading-relaxed text-muted-foreground"
+        }
+      >
+        {CTA_BODY}
       </p>
       <a
-        href={paidAuditUrl(placement)}
+        href={walkthroughUrl(placement)}
         target="_blank"
         rel="noopener noreferrer"
         onClick={() =>
@@ -46,8 +55,8 @@ export function AuditCallCta({ placement }: { placement: "article" | "sidebar" }
             "primary"
           )
         }
-        className={`mt-4 flex min-h-11 items-center justify-center rounded-full bg-primary px-3 py-2 text-center text-[13px] font-semibold leading-snug text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ${
-          compact ? "w-full" : "w-full text-sm sm:w-auto sm:px-6"
+        className={`flex min-h-11 items-center justify-center rounded-full bg-primary px-3 py-2 text-center text-[13px] font-semibold leading-snug text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 ${
+          compact ? "mt-2 w-full" : "mt-4 w-full text-sm sm:w-auto sm:px-6"
         }`}
       >
         {CTA_TEXT}

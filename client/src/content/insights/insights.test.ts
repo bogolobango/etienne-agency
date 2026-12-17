@@ -3,7 +3,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "@/entry-prerender";
 import { formatInsightDate } from "@/content/insights/format";
-import { getAllInsights, getFlagshipInsight, getInsight } from "@/content/insights/loadInsights";
+import { getAllInsights, getFlagshipInsight, getInsight, getInsightGrid } from "@/content/insights/loadInsights";
 import { buildToc, parseInsight } from "@/content/insights/parseInsight";
 import { getPageMeta } from "@shared/seoMeta";
 import {
@@ -104,7 +104,7 @@ describe("flagship insight post", () => {
   const post = getInsight("six-operational-leaks");
 
   it("loads the 154-group benchmark as the featured flagship", () => {
-    expect(getAllInsights().length).toBeGreaterThanOrEqual(2);
+    expect(getAllInsights()).toHaveLength(7);
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);
     expect(post?.title).toBe(
@@ -155,11 +155,38 @@ describe("phone-only rescheduling post", () => {
   });
 });
 
+describe("approved follow-up posts", () => {
+  const slugs = [
+    "membership-credit-expiry",
+    "front-desk-follow-up",
+    "secondary-location-reviews",
+    "expired-promos-stale-pages",
+    "broken-booking-links-self-audit",
+  ];
+
+  it("keeps posts 3 to 7 in the grid under the flagship", () => {
+    expect(getAllInsights().filter((post) => post.featured).map((post) => post.slug)).toEqual([
+      "six-operational-leaks",
+    ]);
+    for (const slug of slugs) {
+      const post = getInsight(slug);
+      expect(post?.featured).toBe(false);
+      expect(post?.title.length).toBeGreaterThan(20);
+      expect(getInsightGrid().some((item) => item.slug === slug)).toBe(true);
+    }
+  });
+});
+
 describe("insights routes and prerender", () => {
   it("registers the index and every slug, and keeps homepage meta intact", () => {
     expect(insightPrerenderPaths()).toContain("/insights");
     expect(insightPrerenderPaths()).toContain("/insights/six-operational-leaks");
     expect(insightPrerenderPaths()).toContain("/insights/phone-only-rescheduling");
+    expect(insightPrerenderPaths()).toContain("/insights/membership-credit-expiry");
+    expect(insightPrerenderPaths()).toContain("/insights/front-desk-follow-up");
+    expect(insightPrerenderPaths()).toContain("/insights/secondary-location-reviews");
+    expect(insightPrerenderPaths()).toContain("/insights/expired-promos-stale-pages");
+    expect(insightPrerenderPaths()).toContain("/insights/broken-booking-links-self-audit");
     expect(getRouteMeta("/").title).toBe(getPageMeta("/").title);
     expect(getRouteMeta("/insights").title).toContain("Insights");
     expect(getRouteMeta("/insights/six-operational-leaks").ogType).toBe("article");
@@ -215,20 +242,14 @@ describe("insights routes and prerender", () => {
       expect(markdown).not.toContain("\u2014");
       expect(markdown).not.toContain("&" + "mdash;");
     }
-    expect(render("/insights")).not.toContain("\u2014");
-    expect(render("/insights/six-operational-leaks")).not.toContain("\u2014");
-    expect(render("/insights/phone-only-rescheduling")).not.toContain("\u2014");
-    expect(render("/blog")).not.toContain("\u2014");
+    for (const route of ["/blog", ...insightPrerenderPaths()]) {
+      expect(render(route), route).not.toContain("\u2014");
+    }
   });
 });
 
 describe("insights voice and labels", () => {
-  const pages = [
-    "/insights",
-    "/insights/six-operational-leaks",
-    "/insights/phone-only-rescheduling",
-    "/blog",
-  ];
+  const pages = ["/blog", ...insightPrerenderPaths()];
 
   it("keeps first person, and drops internal labels, from markdown, UI, SEO, and rendered pages", () => {
     for (const file of voiceFiles()) {

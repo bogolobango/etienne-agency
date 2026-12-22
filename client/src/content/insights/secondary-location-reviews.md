@@ -1,5 +1,5 @@
 ---
-title: "Why 25% of Multi-Location Spas and Salons Leave Low-Star Reviews Unanswered on Secondary Locations"
+title: "Unanswered Low-Star Reviews on Your Other Locations Send New Clients Elsewhere (39 of 154 Groups)"
 description: "Across 154 multi-location groups I audited, 39 left low-star reviews unanswered on a secondary Google listing."
 slug: secondary-location-reviews
 date: 2026-12-17
@@ -8,17 +8,22 @@ author: "Jim Stephen"
 featured: false
 excerpt: "Across 154 groups I audited, 39 left one-star and two-star reviews sitting unanswered away from the flagship."
 ---
-Across 154 multi-location medspas, spas, and salons I audited, 39 groups (about 25%, or 25.3%) had unanswered low-star reviews sitting on their secondary Google listings.
 
-One in four multi-location groups looks attentive at its flagship clinic and completely absent at its other locations.
+Picture a new client searching Google Maps for a medspa near her. She opens the listing for your second location.
 
-## What this leak looks like
+At the top sits a one-star complaint about an unexpected fee, with no reply from you. She does not call to ask for your side. She backs out and clicks the next clinic on the map.
+
+Across 154 multi-location medspas, spas, and salons I audited, 39 groups (about 25%) had unanswered low-star reviews sitting on their secondary Google listings. One in four looks attentive at its flagship clinic and completely absent at its other locations.
+
+If you run several locations, there is a good chance one of your listings away from the flagship has a complaint sitting unanswered today.
+
+## What this looks like on Google Maps
 
 When I check a multi-location group on Google Maps, a clear pattern appears right away.
 
 The original location has high review volume and thoughtful owner replies on almost every recent review. Then I open the second, third, or fifth location. Recent reviews sit with zero owner replies, including one-star and two-star complaints about billing, cancellations, wait times, or service quality.
 
-## Why those unanswered reviews become what prospects see first
+## Why an unanswered review becomes the first impression
 
 Most new clients do not start on your website. They search on Google Maps for a medspa, spa, or salon near them and click the listing for the closest location.
 
@@ -26,7 +31,7 @@ Google listings surface a handful of prominent and recent reviews right at the t
 
 An unanswered one-star complaint about an unexpected fee or a canceled appointment reads like an admission that nobody is minding the store. Even a short, calm, factual reply shows prospective clients that management is active and handles issues. Silence does the opposite.
 
-## Anonymized patterns from the audits
+## What I found on live listings
 
 The same split showed up across groups of every size:
 
@@ -35,7 +40,7 @@ The same split showed up across groups of every size:
 - One four-location group on Zenoti had zero owner replies across the top reviews shown at three of its four clinics, including a recent one-star review sitting unanswered at the top of one listing.
 - One two-location group on Boulevard answered every top review at one studio while leaving almost all top reviews unanswered at its busier second studio.
 
-## Why this happens in multi-location groups
+## Why reviews slip at newer locations
 
 Review management almost always starts as a founder habit.
 
@@ -43,27 +48,31 @@ When you own one clinic, you see every Google alert and reply yourself. When you
 
 One manager cares and replies every week. Another gets busy and stops checking. From the outside, your brand looks inconsistent from one neighborhood to the next.
 
-## What it actually costs you
+## What unanswered reviews cost you
 
 You are paying to acquire local demand through rent, signage, referrals, and search visibility at every location.
 
 When a prospect clicks your secondary listing and sees unanswered one-star and two-star reviews, she does not call to ask for your side of the story. She backs out and clicks the next clinic on the map.
 
-You never see that lost prospect in your booking software or your ad dashboard. The leak happens before she ever reaches your site.
+You never see that lost prospect in your booking software or your ad dashboard. The leak happens before she ever reaches your site, so it never shows up as a missed booking you can count.
 
-## A quick self-audit for your Google listings
+## Check your Google listings
 
 Run these six yes/no checks across every location you operate.
 
-1. Are all of your Google Business Profiles managed under one central group account rather than scattered across individual manager logins?
-2. Does someone own a weekly review check across every single location, not just the flagship?
-3. Have all recent one-star and two-star reviews across every location received a calm, professional owner reply?
-4. Do you alert the right clinic manager automatically the same day a low-star review posts?
-5. When a review mentions a billing, membership, or cancellation problem, do you fix the underlying operational snag instead of only posting a reply?
-6. If a prospective client opened your newest or smallest location on Google Maps today, would the top reviews look as well-managed as your flagship?
+```checklist
+- Are all of your Google Business Profiles managed under one central group account rather than scattered across individual manager logins?
+- Does someone own a weekly review check across every single location, not just the flagship?
+- Have all recent one-star and two-star reviews across every location received a calm, professional owner reply?
+- Do you alert the right clinic manager automatically the same day a low-star review posts?
+- When a review mentions a billing, membership, or cancellation problem, do you fix the underlying operational snag instead of only posting a reply?
+- If a prospective client opened your newest or smallest location on Google Maps today, would the top reviews look as well-managed as your flagship?
+```
 
 If you answered no to two or more, your secondary locations are quietly losing local search traffic before prospects ever see your website.
 
-## Next step
+## See what new clients see on your Google listings
 
-Book a 20-minute call. I will walk through your Google listings and review coverage across every location and show you what I would fix. The call is free. Fixes are paid.
+Book a 20-minute walkthrough. I will open your Google listings for every location and show you where unanswered reviews are turning new clients away.
+
+The call is free. Fixes are paid.

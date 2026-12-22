@@ -57,7 +57,7 @@ Here is what that looked like on live pages:
 - One dermatology group charges $400 for a new patient cosmetic consultation and states that rescheduling or cancelling with less than 48 hours notice forfeits the full deposit.
 - One salon group requires full prepayment for online bookings, while phone bookings only need a card on file. Booking online is the harder path.
 
-I covered how written policies break down at the desk in [Why Written Cancellation Policies Fail at the Front Desk](/insights/why-written-cancellation-policies-fail-at-the-front-desk).
+I covered how written policies break down at the desk in [Why Your Written Cancellation Policy Still Loses Fees at the Front Desk](/insights/why-written-cancellation-policies-fail-at-the-front-desk).
 
 ## 2. Booking split across locations: 81 of 169 (48%)
 

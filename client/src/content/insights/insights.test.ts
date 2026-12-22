@@ -108,7 +108,7 @@ describe("flagship insight post", () => {
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);
     expect(post?.title).toBe(
-      "What I Found Auditing 154 Multi-Location Medspas, Spas, and Salons"
+      "Six Places Your Locations Are Quietly Losing Bookings (Proof From 154 Audits)"
     );
     expect(post?.description.startsWith("I audited 154")).toBe(true);
     expect(post?.readTime).toMatch(/^\d+ min read$/);
@@ -128,17 +128,16 @@ describe("flagship insight post", () => {
       "20 of 154",
     ]);
     expect(post?.toc.map((item) => item.text)).toEqual([
-      "How I ran the audit",
       "The six leaks across 154 groups",
-      "1. Phone-only friction: 72 of 154 groups (about 47%)",
-      "2. Front-desk follow-up and scheduling gaps: 54 of 154 groups (about 35%)",
-      "3. Membership, credit, and points expiry: 53 of 154 groups (about 34%)",
-      "4. Unanswered low-star reviews on secondary locations: 39 of 154 groups (about 25%)",
-      "5. Expired promos and stale pages still indexed: 32 of 154 groups (about 21%)",
-      "6. Broken booking links, forms, or wrong portals: 20 of 154 groups (about 13%)",
-      "What this means",
-      "A quick self-audit for your group",
-      "Next step",
+      "1. Clients have to call to move or cancel a visit: 72 of 154 groups (about 47%)",
+      "2. Ready-to-book clients wait for a callback: 54 of 154 groups (about 35%)",
+      "3. Membership credits expire without a warning: 53 of 154 groups (about 34%)",
+      "4. Low-star reviews sit unanswered at your other locations: 39 of 154 groups (about 25%)",
+      "5. Expired promos and stale pages are still live: 32 of 154 groups (about 21%)",
+      "6. Booking links break or open the wrong portal: 20 of 154 groups (about 13%)",
+      "Why this adds up across locations",
+      "Check your own locations",
+      "See what a new client sees across your locations",
     ]);
   });
 });
@@ -149,7 +148,7 @@ describe("phone-only rescheduling post", () => {
   it("loads under the flagship in the grid", () => {
     expect(post?.featured).toBe(false);
     expect(post?.slug).toBe("phone-only-rescheduling");
-    expect(post?.title).toContain("Force Clients to Call to Reschedule");
+    expect(post?.title).toContain("Making Clients Call to Reschedule");
     expect(getAllInsights().some((item) => item.slug === "phone-only-rescheduling")).toBe(true);
     expect(getFlagshipInsight()?.slug).not.toBe("phone-only-rescheduling");
   });
@@ -204,8 +203,8 @@ describe("insights routes and prerender", () => {
   it("prerenders the index, the flagship article, and the /blog redirect", () => {
     const index = render("/insights");
     expect(index).toContain("What I found in the audits");
-    expect(index).toContain("What I Found Auditing 154");
-    expect(index).toContain("Force Clients to Call to Reschedule");
+    expect(index).toContain("Six Places Your Locations Are Quietly Losing Bookings");
+    expect(index).toContain("Making Clients Call to Reschedule");
     expect(index).toContain('"@type":"Article"');
 
     const article = render("/insights/six-operational-leaks");

@@ -1,5 +1,5 @@
 ---
-title: "Why 21% of Multi-Location Spas and Salons Still Have Expired Promos and Stale Pages Indexed"
+title: "Expired Promos Still on Your Site Start Price Fights at the Desk (32 of 154 Groups)"
 description: "Across 154 multi-location groups I audited, 32 still had expired promotions, past events, or stale offer pages live."
 slug: expired-promos-stale-pages
 date: 2026-12-17
@@ -8,11 +8,16 @@ author: "Jim Stephen"
 featured: false
 excerpt: "Across 154 groups I audited, 32 still had an expired promo, a past event, or a stale offer page indexed."
 ---
-Across 154 multi-location medspas, spas, and salons I audited, 32 groups (about 21%, or 20.8%) still had expired promotions, past events, or stale offer pages live on their websites or inside their booking flows.
 
-More than one in five multi-location groups is actively advertising deals that ended months or even years ago.
+Picture a new client searching for a deal at one of your locations. She finds an old blog post with last year's pricing and calls to book it.
 
-## What this leak looks like
+The desk tells her the deal ended years ago. She leaves annoyed, and your staff just spent time explaining a promotion nobody meant to keep live.
+
+Across 154 multi-location medspas, spas, and salons I audited, 32 groups (about 21%) still had expired promotions, past events, or stale offer pages live on their websites or inside their booking flows. More than one in five is advertising deals that ended months or even years ago.
+
+If you run several locations, there is a good chance an old offer is still live somewhere on your site or in your booking menu.
+
+## Where old offers stay live
 
 Promotional pages rarely get cleaned up after a campaign ends.
 
@@ -25,7 +30,7 @@ Across the 154 audits, stale pages showed up in four common places:
 3. **Old blog and news posts still ranking.** Offer posts from prior years remain live with outdated unit pricing and expired promo terms.
 4. **Closed or outdated location buttons.** A location page still shows a booking button for a site that is no longer listed among the group's active addresses.
 
-## Anonymized patterns from the audits
+## What I found on live sites
 
 These were all visible on live sites during the audit:
 
@@ -43,7 +48,7 @@ Agencies, designers, and clinic managers are rewarded for publishing new campaig
 
 Because Google keeps old URLs indexed, prospects keep finding them long after the team forgot they existed.
 
-## What it actually costs you
+## What stale pages cost you
 
 Stale promo pages hurt in three plain ways.
 
@@ -53,19 +58,23 @@ Second, they waste front-desk time. Staff answer calls about expired bonuses, cl
 
 Third, they undercut brand trust. Medspas, spas, and salons sell precision and attention to detail. A homepage promoting a holiday event from months ago tells a new client that nobody is paying attention.
 
-## A quick self-audit for stale pages and promos
+## Check your promos and old pages
 
 Run these six yes/no checks across your site and booking system.
 
-1. Are every homepage banner, pop-up, and specials page currently active for this month?
-2. Does your online booking menu contain only current services and upcoming events, with zero past dates?
-3. When you search Google for your brand name plus "specials", "offers", or "promotions", do only current pages show up?
-4. Do all seasonal and event landing pages have an automatic end date or a calendar owner assigned to unpublish them?
-5. Do all event and promo buttons open live forms or live booking flows rather than closed forms?
-6. Does every location button on your site match an active clinic with a current address?
+```checklist
+- Are every homepage banner, pop-up, and specials page currently active for this month?
+- Does your online booking menu contain only current services and upcoming events, with zero past dates?
+- When you search Google for your brand name plus "specials", "offers", or "promotions", do only current pages show up?
+- Do all seasonal and event landing pages have an automatic end date or a calendar owner assigned to unpublish them?
+- Do all event and promo buttons open live forms or live booking flows rather than closed forms?
+- Does every location button on your site match an active clinic with a current address?
+```
 
 If you answered no to two or more, old campaigns are quietly creating desk friction and weakening first impressions.
 
-## Next step
+## See which old offers are still live on your site
 
-Book a 20-minute call. I will walk through your live promo pages, booking menus, and indexed offers across every location and show you what I would fix. The call is free. Fixes are paid.
+Book a 20-minute walkthrough. I will open your live promo pages, booking menus, and indexed offers for every location and show you which old deals clients can still find.
+
+The call is free. Fixes are paid.

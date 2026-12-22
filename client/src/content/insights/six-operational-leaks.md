@@ -1,5 +1,5 @@
 ---
-title: "What I Found Auditing 154 Multi-Location Medspas, Spas, and Salons"
+title: "Six Places Your Locations Are Quietly Losing Bookings (Proof From 154 Audits)"
 description: "I audited 154 multi-location medspa, spa, and salon groups from the outside. Six leaks showed up in the same places."
 slug: six-operational-leaks
 date: 2026-12-17
@@ -9,21 +9,13 @@ featured: true
 excerpt: "I audited 154 multi-location groups from the outside. Phone-only friction showed up in 72. Broken booking links showed up in 20."
 ---
 
-I audited 154 multi-location medspa, spa, and salon groups from the outside.
+Picture a new client on your website at 9 PM. She wants an appointment at one of your locations.
 
-Every group had two or more locations. Many ran on Zenoti, Boulevard, or Mangomint. Almost all had busy calendars and real demand.
+She taps Book and lands on a request form. Or she needs to move tomorrow's visit and is told to call during business hours. Or the booking link opens an error page. In each case, she may book somewhere else.
 
-Almost all were also leaking booked revenue in the same six places.
+I audited 154 multi-location medspa, spa, and salon groups from the outside. Almost all were leaking booked revenue in the same six places. Phone-only friction showed up in 72 of them. Broken booking links showed up in 20. The other four leaks sit between those two.
 
-## How I ran the audit
-
-I audited 154 multi-location groups.
-
-For each group, I checked only what a client sees in public: live websites, booking flows, cancellation and membership policies, specials pages, and public Google Maps listings. I did not submit forms, place calls, or log into any back office.
-
-Every finding had to be visible on a live page or listing.
-
-Categories overlap because one group can have several leaks at once. Do not add the percentages together. Each share is that leak's count divided by 154.
+If you run several locations, there is a good chance at least one of the six problems below is on your site today.
 
 ## The six leaks across 154 groups
 
@@ -46,9 +38,7 @@ Stale promo pages | 21 | 32 of 154
 Broken booking links | 13 | 20 of 154
 ```
 
-Exact shares: 72/154 is 46.8%, 54/154 is 35.1%, 53/154 is 34.4%, 39/154 is 25.3%, 32/154 is 20.8%, and 20/154 is 13.0%.
-
-### 1. Phone-only friction: 72 of 154 groups (about 47%)
+### 1. Clients have to call to move or cancel a visit: 72 of 154 groups (about 47%)
 
 ```callout
 kicker: 72 of 154
@@ -61,9 +51,12 @@ Nearly half the groups audited push appointment changes, cancellations, or late-
 
 When moving a visit takes a daytime phone call, clients put it off. Some forget and no-show. Others cancel outright instead of moving to an open slot the next week. Meanwhile, the front desk burns hours on routine calendar moves.
 
-Anonymized pattern: one multi-location group on Zenoti tells clients on its policies page to call a toll-free line or text a second number to reschedule or cancel. Another multi-location group on Boulevard takes cancellations by text, email, or phone, forcing staff to watch three channels by hand.
+Here is what that looked like on live pages:
 
-### 2. Front-desk follow-up and scheduling gaps: 54 of 154 groups (about 35%)
+- One multi-location group on Zenoti tells clients on its policies page to call a toll-free line or text a second number to reschedule or cancel.
+- Another multi-location group on Boulevard takes cancellations by text, email, or phone, forcing staff to watch three channels by hand.
+
+### 2. Ready-to-book clients wait for a callback: 54 of 154 groups (about 35%)
 
 ```callout
 kicker: 54 of 154
@@ -78,9 +71,12 @@ A client clicks a booking button and lands on a request form promising a callbac
 
 Every hour of delay drops conversion. Prospects check two or three practices at once. The practice that lets them pick a time immediately wins the visit. The one that makes them wait for a call pays for the traffic and loses the booking.
 
-Anonymized pattern: one multi-location group links live booking from its homepage, yet its dedicated booking pages collect a form so staff can reach out later. Another warns on its request form that a team member will respond within two business days.
+Here is what that looked like on live pages:
 
-### 3. Membership, credit, and points expiry: 53 of 154 groups (about 34%)
+- One multi-location group links live booking from its homepage, yet its dedicated booking pages collect a form so staff can reach out later.
+- Another warns on its request form that a team member will respond within two business days.
+
+### 3. Membership credits expire without a warning: 53 of 154 groups (about 34%)
 
 ```callout
 kicker: 53 of 154
@@ -93,11 +89,14 @@ About a third of the groups run membership, credit, deposit, or loyalty rules th
 
 Unused monthly services lapse with no rollover. Deposits and loyalty points expire with no visible reminder. Membership cancellations require a phone call or a callback while billing keeps running.
 
-On paper, expired credits look like margin. In reality, they trigger chargebacks, angry reviews, and churn among your best repeat clients.
+On paper, expired credits look like margin. In reality, they trigger chargebacks, angry reviews, and churn among your best repeat clients. Staff also spend checkout time sorting out balances that should have been clear.
 
-Anonymized pattern: one multi-location group states that unused monthly services expire after a short renewal window and do not roll over. Another tells members a cancellation is not complete until staff email confirmation, with billing during the wait marked non-refundable.
+Here is what that looked like on live pages:
 
-### 4. Unanswered low-star reviews on secondary locations: 39 of 154 groups (about 25%)
+- One multi-location group states that unused monthly services expire after a short renewal window and do not roll over.
+- Another tells members a cancellation is not complete until staff email confirmation, with billing during the wait marked non-refundable.
+
+### 4. Low-star reviews sit unanswered at your other locations: 39 of 154 groups (about 25%)
 
 ```callout
 kicker: 39 of 154
@@ -112,9 +111,11 @@ The flagship replies to recent reviews. Secondary locations leave one-star and t
 
 Clients judge your brand by the location nearest them, not by your flagship. An unanswered low-star review signals nobody is watching that clinic, cutting local search conversion before the prospect ever clicks your website.
 
-Anonymized pattern: one four-location group replies to all top reviews shown on one Google listing and zero across its other three listings, including a recent one-star review.
+Here is what that looked like on live pages:
 
-### 5. Expired promos and stale pages still indexed: 32 of 154 groups (about 21%)
+- One four-location group replies to all top reviews shown on one Google listing and zero across its other three listings, including a recent one-star review.
+
+### 5. Expired promos and stale pages are still live: 32 of 154 groups (about 21%)
 
 ```callout
 kicker: 32 of 154
@@ -127,9 +128,12 @@ Roughly one in five groups still has expired specials, past events, or prior-yea
 
 Clients find those pages in search, expect the price, and tie up the desk asking about deals that ended months or years ago. It also makes a premium brand look neglected.
 
-Anonymized pattern: one three-location group still had past-month events listed as current inside its online scheduler with live booking buttons. Another still had prior-year holiday specials live on its promotions page.
+Here is what that looked like on live pages:
 
-### 6. Broken booking links, forms, or wrong portals: 20 of 154 groups (about 13%)
+- One three-location group still had past-month events listed as current inside its online scheduler with live booking buttons.
+- Another still had prior-year holiday specials live on its promotions page.
+
+### 6. Booking links break or open the wrong portal: 20 of 154 groups (about 13%)
 
 ```callout
 kicker: 20 of 154
@@ -144,19 +148,22 @@ Booking links open an error page. A location page shows placeholder text where t
 
 This is the cleanest loss in the audit. The client already decided to book, clicked, hit a wall, and left.
 
-Anonymized pattern: one two-location group on Zenoti had direct booking links on its consultation and service pages opening a page that said the page was down. Another had membership graphics pointing to a dead store on an old platform while adjacent buttons went to the new system.
+Here is what that looked like on live pages:
 
-## What this means
+- One two-location group on Zenoti had direct booking links on its consultation and service pages opening a page that said the page was down.
+- Another had membership graphics pointing to a dead store on an old platform while adjacent buttons went to the new system.
+
+## Why this adds up across locations
 
 None of these leaks is a marketing problem. Higher ad spend will not fix a dead booking link or a phone-only reschedule rule.
 
-These are multi-location operating leaks. They creep in as a group grows from one clinic to several and the owner can no longer inspect every page, policy, and Google listing by hand.
+Each one shows up as a lost booking, an empty chair, a missed rebooking, or a front desk call that did not need to happen.
 
-They also affect what a business sells for. Buyers do not just price revenue. They price how cleanly the operation runs without front-desk heroics. Manual callbacks, phone-only changes, broken portals, and neglected listings signal that the business will strain when you add the next clinic.
+These are multi-location operating leaks. They creep in as a group grows from one clinic to several and the owner can no longer inspect every page, policy, and Google listing by hand.
 
 Every leak above is visible from the outside and fixable without replacing your software. Most groups already pay for the tools they need. They just never finished configuring them across every location.
 
-## A quick self-audit for your group
+## Check your own locations
 
 Run these eight yes/no checks across every location in under an hour.
 
@@ -173,8 +180,8 @@ Run these eight yes/no checks across every location in under an hour.
 
 If you answered no to two or more, you are leaking booked revenue every week.
 
-## Next step
+## See what a new client sees across your locations
 
-If you want me to check your locations against these six leaks and show you what I would fix first, book a 20-minute walkthrough.
+Book a 20-minute walkthrough. I will open your live sites, booking flows, and Google listings for every location, check them against these six leaks, and show you where bookings are slipping away.
 
-The call is free. Fixes are paid. No pitch deck and no fluff. I will walk through what is broken across your sites, booking flows, and Google listings, and lay out what to change first.
+The call is free. Fixes are paid.

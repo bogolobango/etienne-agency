@@ -287,7 +287,7 @@ async function startServer() {
     // Respond immediately — don't block on email/Airtable
     res.json({
       success: true,
-      message: "Thank you! We'll reach out within 2 hours.",
+      message: "Thank you! I'll reach out within 2 hours.",
     });
 
     logger.info("Contact submission processed", {

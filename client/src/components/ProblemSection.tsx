@@ -86,7 +86,7 @@ export default function ProblemSection() {
         >
           <div className="space-y-5 text-base sm:text-lg text-muted-foreground leading-relaxed">
             <p>
-              Every multi-location operator we talk to already suspects where the money goes. No-shows at one location. A provider whose Tuesdays are half empty. Rebooking that died when a front desk lead left. The problem isn't awareness.
+              Every multi-location operator I talk to already suspects where the money goes. No-shows at one location. A provider whose Tuesdays are half empty. Rebooking that died when a front desk lead left. The problem isn't awareness.
             </p>
             <p>
               The problem is that nobody owns the fix. The deposit policy never gets written. The rebooking script never gets enforced. The number never gets checked the following Monday, so nobody knows if the fix worked, and by next quarter the leak is back and bigger.
@@ -99,7 +99,7 @@ export default function ProblemSection() {
 
         <div className="max-w-5xl mx-auto mb-8 text-center">
           <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-            The three leaks we close first
+            The three leaks I close first
           </p>
         </div>
 
@@ -121,7 +121,7 @@ export default function ProblemSection() {
             <div className="inline-flex items-center gap-3 px-5 py-3 rounded-full border border-primary/30 bg-primary/[0.04]">
               <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
               <p className="text-sm sm:text-base text-foreground">
-                For a {locations}-location group like yours, we project roughly{" "}
+                For a {locations}-location group like yours, I project roughly{" "}
                 <CountUp
                   value={result.totalAnnualGap}
                   format={(n) => formatCurrencyCompact(n)}

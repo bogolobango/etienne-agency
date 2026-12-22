@@ -26,7 +26,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-              We find the revenue your locations are leaking, put the fixes in your team's hands, and count what comes back against a locked baseline.
+              I find the revenue your locations are leaking, put the fixes in your team's hands, and count what comes back against a locked baseline.
             </p>
           </div>
 
@@ -56,11 +56,6 @@ export default function Footer() {
               <li>
                 <a href="mailto:jim@etienneagency.com" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
                   jim@etienneagency.com
-                </a>
-              </li>
-              <li>
-                <a href="https://www.linkedin.com/in/jim-stephen-32024a41" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-                  LinkedIn
                 </a>
               </li>
             </ul>

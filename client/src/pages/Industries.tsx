@@ -44,13 +44,13 @@ export default function Industries() {
       label: "Free",
       price: "$0",
       title: "The 48-Hour Leakage Map",
-      desc: "Send us one CSV from your booking system. We run the analysis. Your Leakage Map comes back in 48 hours: every dollar leak across every location, ranked by size, with the cause named. No call required. Yours to keep.",
+      desc: "Send me one CSV from your booking system. I run the analysis. Your Leakage Map comes back in 48 hours: every dollar leak across every location, ranked by size, with the cause named. No call required. Yours to keep.",
     },
     {
       label: "90-day engagement",
       price: "$7,500 base + 15% of measured recovery",
       title: "The Exit Engine",
-      desc: "The working relationship. Your team executes. We set the baseline from your past booking data, write the fixes, run the Monday numbers, and count the money against your own booking data. You pay the 15% only on dollars we can show. It is paid monthly on that month's measured recovery, and it stops at day 90.",
+      desc: "The working relationship. Your team executes. I set the baseline from your past booking data, write the fixes, run the Monday numbers, and count the money against your own booking data. You pay the 15% only on dollars I can show. It is paid monthly on that month's measured recovery, and it stops at day 90.",
     },
     {
       label: "Continuity",
@@ -85,7 +85,7 @@ export default function Industries() {
               Exit-ready operations for multi-location medspas
             </h1>
             <p className="text-base sm:text-lg md:text-xl text-white/70 leading-relaxed max-w-3xl mx-auto mb-10">
-              Built for owners of 5 to 25 location medspas running Zenoti, Boulevard, or Mangomint. Your team executes. We run the system that makes execution happen and gets counted.
+              Built for owners of 5 to 25 location medspas running Zenoti, Boulevard, or Mangomint. Your team executes. I run the system that makes execution happen and gets counted.
             </p>
             <a href="/#early-adopter-section">
               <Button
@@ -222,10 +222,10 @@ export default function Industries() {
                 Important distinction
               </p>
               <p className="font-display text-xl md:text-2xl text-foreground mb-4">
-                We're an operating system, run by a person. Not a software product.
+                This is an operating system, run by a person. Not a software product.
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                There is no dashboard to log into. No platform to learn. Your team executes the fixes in their own locations. Jim locks the baseline, writes the fixes word for word, runs the Monday numbers, and asks why any fix that stalled, stalled. If you want a SaaS tool, this isn't it. If you want the accountability structure a diligence team will pay a premium for, that's what we do.
+                There is no dashboard to log into. No platform to learn. Your team executes the fixes in their own locations. I lock the baseline, write the fixes word for word, run the Monday numbers, and ask why any fix that stalled, stalled. If you want a SaaS tool, this isn't it. If you want the accountability structure a diligence team will pay a premium for, that's what I do.
               </p>
             </div>
           </div>

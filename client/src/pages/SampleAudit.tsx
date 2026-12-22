@@ -366,7 +366,7 @@ function Page3BenchmarkComparison() {
       <div className="px-6 py-5">
         <PageLabel num="3" label="Benchmark Comparison" />
         <p className="text-xs font-semibold text-foreground mb-4">
-          Illustrative sample vs. published medians where we have them
+          Illustrative sample vs. published medians where I have them
         </p>
 
         <div className="rounded-lg border border-border overflow-hidden mb-4">
@@ -477,9 +477,9 @@ function Page4RecoveryRoadmap() {
       num: "02",
       label: "Exit Engine",
       price: "$7,500 + 15%",
-      title: "We run the system with your team for 90 days",
+      title: "I run the system with your team for 90 days",
       description:
-        "We lock the baseline, write the fixes, and check the Monday numbers. Performance fee only on dollars we can show against baseline. Every artifact sits in your future data room.",
+        "I lock the baseline, write the fixes, and check the Monday numbers. Performance fee only on dollars I can show against baseline. Every artifact sits in your future data room.",
       featured: true,
     },
     {
@@ -793,19 +793,19 @@ export default function SampleAudit() {
             <h2
               className="font-display text-2xl sm:text-3xl text-foreground mb-6 text-center"
             >
-              What you send us
+              What you send me
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               {[
                 {
                   step: "1",
                   title: "A CSV export",
-                  body: "Last 90 days of appointment data from Zenoti, Boulevard, or Mangomint. A 2-minute export. We have a Loom showing exactly which fields to include.",
+                  body: "Last 90 days of appointment data from Zenoti, Boulevard, or Mangomint. A 2-minute export. I have a Loom showing exactly which fields to include.",
                 },
                 {
                   step: "2",
                   title: "Nothing else",
-                  body: "No API access. No integration. No login. Just the file. We handle everything from there.",
+                  body: "No API access. No integration. No login. Just the file. I handle everything from there.",
                 },
                 {
                   step: "3",

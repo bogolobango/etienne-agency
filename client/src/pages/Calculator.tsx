@@ -122,7 +122,7 @@ export default function Calculator() {
               <span className="text-primary">slipping away?</span>
             </h1>
             <p className="text-base sm:text-lg md:text-xl text-white/70 leading-relaxed max-w-3xl mx-auto">
-              Plug in your numbers. The same leakage model we use to find revenue gaps in real medspa data will estimate how much no-shows, utilization gaps, and missed rebookings are costing you each month.
+              Plug in your numbers. The same leakage model I use to find revenue gaps in real medspa data will estimate how much no-shows, utilization gaps, and missed rebookings are costing you each month.
             </p>
           </div>
         </div>
@@ -330,7 +330,7 @@ export default function Calculator() {
                   <div className="flex items-start gap-2">
                     <Info className="w-4 h-4 flex-shrink-0 mt-0.5 text-muted-foreground/70" />
                     <div>
-                      <p className="font-semibold text-foreground mb-1">How we computed this</p>
+                      <p className="font-semibold text-foreground mb-1">How I computed this</p>
                       <ul className="space-y-1">
                         {result.notes.map((note, i) => (
                           <li key={i}>• {note}</li>

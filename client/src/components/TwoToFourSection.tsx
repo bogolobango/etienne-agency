@@ -27,11 +27,11 @@ const steps = [
   },
   {
     label: "Step 2. One process, fixed and running",
-    body: "We take that first process off your team and leave it working the same way at every location, so your people stop rebuilding it by hand.",
+    body: "I take that first process off your team and leave it working the same way at every location, so your people stop rebuilding it by hand.",
   },
   {
     label: "Step 3. Keep it running",
-    body: "We keep that process working and take the next one off the list, so the fix doesn't slide back onto whoever has a free hour.",
+    body: "I keep that process working and take the next one off the list, so the fix doesn't slide back onto whoever has a free hour.",
   },
 ];
 
@@ -83,7 +83,7 @@ export default function TwoToFourSection() {
           </ol>
 
           <p className="text-base text-foreground leading-relaxed mb-5">
-            <span className="font-semibold">After the map:</span> We'll go through your Process Map, what we'd fix first, and the price, on a live call with Jim.
+            <span className="font-semibold">After the map:</span> I'll go through your Process Map, what I'd fix first, and the price, on a live call.
           </p>
           <a href={PROCESS_MAP_CALL} target="_blank" rel="noopener noreferrer" className="inline-block">
             <Button

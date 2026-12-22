@@ -33,18 +33,18 @@ const steps: Step[] = [
     label: "Step 1: Export the CSV",
     title: "Export the CSV in 5 minutes",
     description:
-      "We send you a 2-minute Loom showing exactly where the export button is in your booking system. Zenoti, Boulevard, Mangomint, or Mindbody. You install nothing. No API keys. No integration. Just a CSV.",
+      "I send you a 2-minute Loom showing exactly where the export button is in your booking system. Zenoti, Boulevard, Mangomint, or Mindbody. You install nothing. No API keys. No integration. Just a CSV.",
     timeframe: "5 minutes",
-    subNote: "From sending you the Loom to us having your CSV in hand.",
+    subNote: "From sending you the Loom to me having your CSV in hand.",
   },
   {
     id: "analyze",
     icon: BarChart3,
     isometricName: "analyze",
-    label: "Step 2: We analyze + benchmark",
-    title: "We run your numbers against Zenoti's medspa benchmarks",
+    label: "Step 2: I analyze + benchmark",
+    title: "I run your numbers against Zenoti's medspa benchmarks",
     description:
-      "Within 48 hours we compare your cancellations, no-shows, utilization, and rebooking with Zenoti's published medspa benchmarks, and revenue with AmSpa's. We find the leaks worth chasing. Every finding is dollar-quantified.",
+      "Within 48 hours I compare your cancellations, no-shows, utilization, and rebooking with Zenoti's published medspa benchmarks, and revenue with AmSpa's. I find the leaks worth chasing. Every finding is dollar-quantified.",
     timeframe: "48 hours",
     subNote: "From receiving your CSV to delivering your Leakage Map.",
   },

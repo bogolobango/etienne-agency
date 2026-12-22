@@ -43,9 +43,9 @@ export default function SocialProofSection() {
         {/* Feature callouts */}
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
           {[
-            { title: "No integration required", description: "A CSV export from your booking system is all we need. Nothing to install. No API access." },
+            { title: "No integration required", description: "A CSV export from your booking system is all I need. Nothing to install. No API access." },
             { title: "Benchmarked against real data", description: "Cancellations, no-shows, utilization, and rebooking are compared with Zenoti's published medspa benchmarks. Revenue is compared with AmSpa's." },
-            { title: "We do the analysis", description: "You export the file. We rank every leak by size, name the cause, and hand you back a Leakage Map you can act on." },
+            { title: "I do the analysis", description: "You export the file. I rank every leak by size, name the cause, and hand you back a Leakage Map you can act on." },
           ].map((f, i) => (
             <div
               key={i}

@@ -104,7 +104,7 @@ describe("flagship insight post", () => {
   const post = getInsight("six-operational-leaks");
 
   it("loads the 154-group benchmark as the featured flagship", () => {
-    expect(getAllInsights()).toHaveLength(10);
+    expect(getAllInsights()).toHaveLength(12);
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);
     expect(post?.title).toBe(

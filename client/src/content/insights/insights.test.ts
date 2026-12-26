@@ -196,7 +196,7 @@ describe("insights routes and prerender", () => {
   it("lists every insight path in the sitemap", () => {
     const xml = readFileSync(path.resolve(__dirname, "../../../public/sitemap.xml"), "utf8");
     for (const route of insightPrerenderPaths()) {
-      expect(xml).toContain(`https://etienneagency.com${route}`);
+      expect(xml).toContain(`https://www.etienneagency.com${route}`);
     }
   });
 

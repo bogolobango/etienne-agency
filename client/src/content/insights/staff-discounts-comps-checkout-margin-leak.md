@@ -57,7 +57,7 @@ Discounts also start before checkout, when a price or offer is unclear on the si
 
 When the rules for an offer are handled by hand, the desk has room to interpret them. Clear offer rules and a recorded reason for every discount leave less room.
 
-Stale offers create a similar problem at the desk. I covered that in [Expired Promos Still on Your Site Start Price Fights at the Desk](https://etienneagency.com/insights/expired-promos-stale-pages).
+Stale offers create a similar problem at the desk. I covered that in [Expired Promos Still on Your Site Start Price Fights at the Desk](https://www.etienneagency.com/insights/expired-promos-stale-pages).
 
 ## Set the standard in the system, not at the desk
 

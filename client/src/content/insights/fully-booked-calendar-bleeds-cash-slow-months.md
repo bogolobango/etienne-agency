@@ -39,7 +39,7 @@ Across 154 multi-location medspas, spas, and salons I audited from the outside, 
 
 When changes come in by phone, text, or email, staff have to see the message, find the booking, and move it. A message left after hours waits until the desk opens. By then, the open slot may be hours away.
 
-I covered that pattern in [Making Clients Call to Reschedule Turns Changes Into No-Shows](https://etienneagency.com/insights/phone-only-rescheduling).
+I covered that pattern in [Making Clients Call to Reschedule Turns Changes Into No-Shows](https://www.etienneagency.com/insights/phone-only-rescheduling).
 
 ## What I found on live booking and policy pages
 

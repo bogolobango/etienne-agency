@@ -194,7 +194,7 @@ function syncInsightSitemap(insightRoutes) {
   let xml = fs.readFileSync(sitemapPath, "utf-8");
   const additions = [];
   for (const route of insightRoutes) {
-    const loc = `https://etienneagency.com${route}`;
+    const loc = `https://www.etienneagency.com${route}`;
     if (xml.includes(`<loc>${loc}</loc>`)) continue;
     const priority = route === "/insights" ? "0.8" : "0.7";
     const changefreq = route === "/insights" ? "weekly" : "monthly";

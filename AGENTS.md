@@ -162,7 +162,7 @@ NOTIFY_EMAIL (internal notification recipient — Jim)
 AIRTABLE_PAT, AIRTABLE_BASE_ID, AIRTABLE_TABLE_ID
 
 # Analytics (hardcoded in index.html)
-GA4: G-BJCGLZ9EKT
+GA4: G-21PTTB1GCP
 Clarity: CLARITY_PROJECT_ID (placeholder — needs real ID)
 ```
 

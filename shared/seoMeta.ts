@@ -21,7 +21,7 @@ const staticRoutes: Record<string, PageMeta> = {
   "/how-it-works": {
     title: "How Etienne Works: Free Leakage Map, 90-Day Exit Engine, Operator's Desk",
     description:
-      "Three steps. Free 48-hour Leakage Map from one CSV. 90-day Exit Engine at $7,500 plus 15% of measured recovery, paid monthly through day 90. Operator's Desk at $3,500 a month after the Engine. Your team executes; we make sure it happens and gets counted.",
+      "Three steps. Free 48-hour Leakage Map from one CSV. 90-day Exit Engine at $7,500 plus 15% of measured recovery, paid monthly through day 90. Operator's Desk at $3,500 a month after the Engine. Your team executes; I make sure it happens and gets counted.",
   },
   "/med-spas": {
     title: "Multi-Location Med Spa Consulting That Recovers Lost Revenue | Etienne",
@@ -41,7 +41,7 @@ const staticRoutes: Record<string, PageMeta> = {
   "/contact": {
     title: "Get in Touch | Etienne",
     description:
-      "Talk to Jim. We'll walk you through what a free Leakage Map would surface from your booking data. No pitch deck. No commitment.",
+      "Talk to Jim. I'll walk you through what a free Leakage Map would surface from your booking data. No pitch deck. No commitment.",
   },
   "/about": {
     title: "About Etienne | Exit-Ready Operations for Medspas",
@@ -50,7 +50,7 @@ const staticRoutes: Record<string, PageMeta> = {
   },
   "/privacy": {
     title: "Privacy Policy | Etienne",
-    description: "Read the Etienne Agency privacy policy. Learn how we collect, use, and protect your data.",
+    description: "Read the Etienne Agency privacy policy. Learn how I collect, use, and protect your data.",
   },
   "/terms": {
     title: "Terms of Service | Etienne",

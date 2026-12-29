@@ -187,7 +187,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Respond immediately — don't block on email/Airtable
   res.json({
     success: true,
-    message: "Thank you! We'll reach out within 2 hours.",
+    message: "Thank you! I'll reach out within 2 hours.",
   });
 
   console.log(JSON.stringify({

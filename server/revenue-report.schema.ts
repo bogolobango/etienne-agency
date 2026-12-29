@@ -88,7 +88,7 @@ deduplicated. Missed-call dollars use a Marchex figure, not a Zenoti median.
 Ready to see your actual numbers from real booking data?
 Book a 20-minute call with Jim: https://calendly.com/jim-etienneagency/30min
 
-The Etienne team
+Jim Stephen
 `.trim();
 
   // HTML version
@@ -113,7 +113,7 @@ The Etienne team
         YOUR REVENUE GAP REPORT
       </p>
       <h1 style="font-family: Georgia, serif; font-size: 28px; line-height: 1.15; margin: 0 0 16px 0; color: #ffffff; font-weight: 700;">
-        Hi ${greeting}, here's what we estimate you're leaving on the table.
+        Hi ${greeting}, here's what I estimate you're leaving on the table.
       </h1>
       <p style="margin: 0; color: rgba(255,255,255,0.7); font-size: 14px; line-height: 1.55;">
         This is an industry-benchmark estimate using the same leakage model Etienne applies to real booking data.
@@ -192,7 +192,7 @@ The Etienne team
         </tr>
       </table>
 
-      ${noteItems ? `<div style="margin-top: 16px; padding: 12px 14px; background: #F3F4F8; border-radius: 8px; border-left: 3px solid #00D4AA;"><p style="margin: 0 0 4px 0; color: #0A0F1C; font-size: 12px; font-weight: 600;">How we computed this</p>${noteItems}</div>` : ""}
+      ${noteItems ? `<div style="margin-top: 16px; padding: 12px 14px; background: #F3F4F8; border-radius: 8px; border-left: 3px solid #00D4AA;"><p style="margin: 0 0 4px 0; color: #0A0F1C; font-size: 12px; font-weight: 600;">How I computed this</p>${noteItems}</div>` : ""}
     </div>
 
     <!-- CTA -->

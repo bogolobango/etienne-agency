@@ -69,7 +69,7 @@ export default function HeroCalculator() {
     >
       <div className="flex items-center justify-between mb-4">
         <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-          Where we'd start
+          Where I'd start
         </p>
         <span className="text-[10px] text-white/40 uppercase tracking-wide">
           Zenoti medspa medians
@@ -122,7 +122,7 @@ export default function HeroCalculator() {
           </span>
         </p>
         <p className="text-xs text-white/60 mt-3 border-t border-white/10 pt-3">
-          And it's an estimate. Send us one CSV and we'll show you the exact number, broken down by location, provider, and day of week. Free.
+          And it's an estimate. Send me one CSV and I'll show you the exact number, broken down by location, provider, and day of week. Free.
         </p>
       </div>
 

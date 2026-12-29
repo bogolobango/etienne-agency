@@ -100,7 +100,7 @@ export default function TwoStepClose() {
 
           {state !== "success" && (
             <p className="text-base sm:text-lg text-white/70 leading-relaxed max-w-2xl mx-auto mb-10">
-              Enter your email. We send a 2-minute Loom showing the export, you reply with the CSV, and your Leakage Map lands in 48 hours. No call required.
+              Enter your email. I send a 2-minute Loom showing the export, you reply with the CSV, and your Leakage Map lands in 48 hours. No call required.
             </p>
           )}
 
@@ -151,7 +151,7 @@ export default function TwoStepClose() {
                 <p className="mt-3 text-sm text-[#FCA5A5]">{errorMessage}</p>
               )}
               <p className="mt-4 text-xs text-white/40 text-center">
-                We'll email you from{" "}
+                I'll email you from{" "}
                 <span className="text-white/60">jim@etienneagency.com</span>.
                 No spam. No list. One email.
               </p>
@@ -199,11 +199,11 @@ const STEPS: { icon: WalkthroughIcon; title: string; description: string }[] = [
     icon: "email",
     title: "Submit your email",
     description:
-      "Enter your work email above. That's the only thing we ask right now.",
+      "Enter your work email above. That's the only thing I ask right now.",
   },
   {
     icon: "video",
-    title: "We send a 2-min Loom",
+    title: "I send a 2-min Loom",
     description:
       "A short screen recording showing exactly how to export your booking data CSV from your software.",
   },
@@ -238,7 +238,7 @@ function SuccessPanel({ result }: { result: ReturnType<typeof useCalculator>["re
           Loom on its way.
         </p>
         <p className="text-sm text-white/60">
-          Check your inbox. We'll send a 2-minute Loom showing how to export your CSV. Reply with the file and your Leakage Map arrives within 48 hours.
+          Check your inbox. I'll send a 2-minute Loom showing how to export your CSV. Reply with the file and your Leakage Map arrives within 48 hours.
         </p>
         {result.recoveryAnnual.expected > 0 && (
           <div className="mt-5 pt-5 border-t border-white/10 text-center">

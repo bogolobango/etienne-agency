@@ -32,7 +32,7 @@ export default function AdjacentSection() {
               The Leakage Map works the same way for multi-location membership spas, day spas, and larger salon groups. One CSV, 48 hours, every leak ranked by size, with the cause named. No-shows, cancellations, rebooking gaps, and uneven provider schedules show up in the same booking data.
             </p>
             <p>
-              Medspas are who we built this for. On a medspa Map, your cancellations, no-shows, rebooking and utilization are compared with Zenoti's published medspa benchmarks, and revenue with AmSpa's. For spas and salons, we use Zenoti's published benchmarks for your business type.
+              Medspas are who I built this for. On a medspa Map, your cancellations, no-shows, rebooking and utilization are compared with Zenoti's published medspa benchmarks, and revenue with AmSpa's. For spas and salons, I use Zenoti's published benchmarks for your business type.
             </p>
           </div>
           <a href="#final-cta-section">

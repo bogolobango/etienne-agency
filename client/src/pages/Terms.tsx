@@ -18,7 +18,7 @@ export default function Terms() {
             <h2 className="font-display text-2xl text-foreground mt-10 mb-4">1. Agreement to Terms</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               By accessing or using the Etienne Agency website, you agree to be bound by these Terms of Service.
-              If you do not agree, please do not use our website.
+              If you do not agree, please do not use this website.
             </p>
 
             <h2 className="font-display text-2xl text-foreground mt-10 mb-4">2. Services</h2>
@@ -35,25 +35,25 @@ export default function Terms() {
 
             <h2 className="font-display text-2xl text-foreground mt-10 mb-4">4. Intellectual Property</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              All content on this website — including text, graphics, logos, and software — is the property of
+              All content on this website, including text, graphics, logos, and software, is the property of
               Etienne Agency and protected by applicable intellectual property laws.
             </p>
 
             <h2 className="font-display text-2xl text-foreground mt-10 mb-4">5. Limitation of Liability</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               Etienne Agency is not liable for any indirect, incidental, or consequential damages arising from
-              your use of this website. Our total liability is limited to the amount you paid us, if any.
+              your use of this website. My total liability is limited to the amount you paid me, if any.
             </p>
 
             <h2 className="font-display text-2xl text-foreground mt-10 mb-4">6. Changes to Terms</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              We may update these terms from time to time. Continued use of the website after changes constitutes
+              I may update these terms from time to time. Continued use of the website after changes constitutes
               acceptance of the updated terms.
             </p>
 
             <h2 className="font-display text-2xl text-foreground mt-10 mb-4">7. Contact</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Questions about these Terms? Contact us at{" "}
+              Questions about these Terms? Contact me at{" "}
               <a href="mailto:jim@etienneagency.com" className="text-primary hover:text-primary/80">jim@etienneagency.com</a>.
             </p>
           </div>

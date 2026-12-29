@@ -40,7 +40,7 @@ const steps: Step[] = [
     name: "The 48-Hour Leakage Map",
     priceLabel: "$0",
     priceSublabel: "free, no commitment",
-    body: "You export one CSV from Zenoti, Boulevard, or Mangomint. We send back your Leakage Map in 48 hours: every dollar leak across every location, ranked by size, with the cause named. No call. No pitch. Yours to keep even if we never speak.",
+    body: "You export one CSV from Zenoti, Boulevard, or Mangomint. I send back your Leakage Map in 48 hours: every dollar leak across every location, ranked by size, with the cause named. No call. No pitch. Yours to keep even if I never speak with you.",
     ctaLabel: "Get my free Leakage Map",
     ctaHref: "#final-cta-section",
     bonuses: [
@@ -51,7 +51,7 @@ const steps: Step[] = [
     guarantees: [
       {
         title: "The 48-Hour Promise",
-        body: "If your Leakage Map isn't in your inbox in 48 hours, you'll never get a follow-up email from us.",
+        body: "If your Leakage Map isn't in your inbox in 48 hours, you'll never get a follow-up email from me.",
       },
     ],
     highlighted: false,
@@ -61,7 +61,7 @@ const steps: Step[] = [
     name: "The Exit Engine",
     priceLabel: "$7,500 + 15%",
     priceSublabel: "of measured recovery. 90-day engagement.",
-    body: "Your team executes. We write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery we can show against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.",
+    body: "Your team executes. I write every fix, give each one an owner and a date, and check every Monday that it happened. You pay the 15% only on recovery I can show against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.",
     ctaLabel: "Get my free Leakage Map",
     ctaHref: "#final-cta-section",
     bonuses: [
@@ -70,12 +70,12 @@ const steps: Step[] = [
       "Weekly Monday 9am numbers against baseline: what moved, what didn't, which location skipped",
       "Locked baseline by location, provider, and day of week",
       "That month's recovered-revenue statement, with the 15% on that month's measured recovery paid monthly",
-      "Data room built as we go: fix log, SOPs, baseline, recovery statements",
+      "Data room built as I go: fix log, SOPs, baseline, recovery statements",
     ],
     guarantees: [
       {
         title: "The $50K Floor",
-        body: "If the locked baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, we refund the full $7,500 base and part ways.",
+        body: "If the locked baseline doesn't surface at least $50,000 per location in year-one recoverable revenue within the first 30 days, I refund the full $7,500 base and part ways.",
       },
       {
         title: "The Zero-Movement Clause",
@@ -154,7 +154,7 @@ export default function EarlyAdopterSection() {
               <p className="text-sm text-foreground leading-relaxed mt-4">
                 From the numbers you entered, the first look is about{" "}
                 {formatCurrencyCompact(result.recoveryAnnual.low)} to{" "}
-                {formatCurrencyCompact(result.recoveryAnnual.high)} a year. The Engine costs $7,500 plus 15% of what we can show came back, measured against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.
+                {formatCurrencyCompact(result.recoveryAnnual.high)} a year. The Engine costs $7,500 plus 15% of what I can show came back, measured against your locked baseline. The 15% on that month's measured recovery is paid monthly, and it stops at day 90.
               </p>
             )}
           </div>
@@ -166,7 +166,7 @@ export default function EarlyAdopterSection() {
           }`}
         >
           <p className="text-sm text-muted-foreground leading-relaxed">
-            Software charges you for dashboards. We charge a base to run the system and a percentage of what actually moves. If the number doesn't move, the percentage is zero.
+            Software charges you for dashboards. I charge a base to run the system and a percentage of what actually moves. If the number doesn't move, the percentage is zero.
           </p>
         </div>
 

@@ -108,33 +108,33 @@ describe("flagship insight post", () => {
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);
     expect(post?.title).toBe(
-      "Six Places Your Locations Are Quietly Losing Bookings (Proof From 154 Audits)"
+      "Six Places Your Locations Are Quietly Losing Bookings (Live Browser Check of 153 Groups)"
     );
-    expect(post?.description.startsWith("I audited 154")).toBe(true);
+    expect(post?.description.startsWith("I checked 180")).toBe(true);
     expect(post?.readTime).toMatch(/^\d+ min read$/);
   });
 
   it("keeps the six leak rates on the chart and in the table of contents", () => {
     const chart = post?.blocks.find((block) => block.type === "chart");
     expect(chart?.type === "chart" && chart.points.map((point) => point.value)).toEqual([
-      47, 35, 34, 25, 21, 13,
+      80, 51, 29, 8, 3, 2,
     ]);
     expect(chart?.type === "chart" && chart.points.map((point) => point.detail)).toEqual([
-      "72 of 154",
-      "54 of 154",
-      "53 of 154",
-      "39 of 154",
-      "32 of 154",
-      "20 of 154",
+      "123 of 153",
+      "78 of 153",
+      "45 of 153",
+      "12 of 153",
+      "5 of 153",
+      "3 of 153",
     ]);
     expect(post?.toc.map((item) => item.text)).toEqual([
-      "The six leaks across 154 groups",
-      "1. Clients have to call to move or cancel a visit: 72 of 154 groups (about 47%)",
-      "2. Ready-to-book clients wait for a callback: 54 of 154 groups (about 35%)",
-      "3. Membership credits expire without a warning: 53 of 154 groups (about 34%)",
-      "4. Low-star reviews sit unanswered at your other locations: 39 of 154 groups (about 25%)",
-      "5. Expired promos and stale pages are still live: 32 of 154 groups (about 21%)",
-      "6. Booking links break or open the wrong portal: 20 of 154 groups (about 13%)",
+      "The six public leaks across 153 groups",
+      "1. No deposit or card requirement stated before personal details: 123 of 153 groups (80%)",
+      "2. No cancellation or no-show terms visible before personal details: 78 of 153 groups (51%)",
+      "3. No working online booking calendar reached: 45 of 153 groups (29%)",
+      "4. Phone-only rules for some services or for cancelling: 12 of 153 groups (8%)",
+      "5. Static appointment request form instead of a live calendar: 5 of 153 groups (3%)",
+      "6. Verified broken booking or request links: 3 of 153 groups (2%)",
       "Why this adds up across locations",
       "Check your own locations",
       "See what a new client sees across your locations",
@@ -148,7 +148,7 @@ describe("phone-only rescheduling post", () => {
   it("loads under the flagship in the grid", () => {
     expect(post?.featured).toBe(false);
     expect(post?.slug).toBe("phone-only-rescheduling");
-    expect(post?.title).toContain("Making Clients Call to Reschedule");
+    expect(post?.title).toContain("Making Clients Call to Book or Reschedule");
     expect(getAllInsights().some((item) => item.slug === "phone-only-rescheduling")).toBe(true);
     expect(getFlagshipInsight()?.slug).not.toBe("phone-only-rescheduling");
   });
@@ -189,7 +189,7 @@ describe("insights routes and prerender", () => {
     expect(getRouteMeta("/").title).toBe(getPageMeta("/").title);
     expect(getRouteMeta("/insights").title).toContain("Insights");
     expect(getRouteMeta("/insights/six-operational-leaks").ogType).toBe("article");
-    expect(getRouteMeta("/insights/six-operational-leaks").description).toContain("154");
+    expect(getRouteMeta("/insights/six-operational-leaks").description).toContain("153");
     expect(getRouteMeta("/blog").canonicalPath).toBe("/insights");
   });
 
@@ -204,12 +204,12 @@ describe("insights routes and prerender", () => {
     const index = render("/insights");
     expect(index).toContain("What I found in the audits");
     expect(index).toContain("Six Places Your Locations Are Quietly Losing Bookings");
-    expect(index).toContain("Making Clients Call to Reschedule");
+    expect(index).toContain("Making Clients Call to Book or Reschedule");
     expect(index).toContain('"@type":"Article"');
 
     const article = render("/insights/six-operational-leaks");
-    expect(article).toContain("72 of 154");
-    expect(article).toContain("Phone-only friction");
+    expect(article).toContain("123 of 153");
+    expect(article).toContain("No deposit or card stated pre-PII");
     expect(article).toContain("Self-audit checklist");
     expect(article).toContain("Book a 20-minute walkthrough");
     expect(article).toContain("Book the 20-minute call");
@@ -220,7 +220,7 @@ describe("insights routes and prerender", () => {
     assertOffer(article);
 
     const followUp = render("/insights/phone-only-rescheduling");
-    expect(followUp).toContain("72 groups");
+    expect(followUp).toContain("12 of 153");
     expect(followUp).toContain("Book the 20-minute call");
     expect(followUp).toContain("The call is free.");
     assertOffer(followUp);

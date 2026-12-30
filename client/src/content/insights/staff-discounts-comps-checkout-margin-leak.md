@@ -13,17 +13,13 @@ Picture a client at checkout at one of your locations. She mentions she is a reg
 
 The visit happened. The calendar was full. The ticket just came in lower than your price list.
 
-This month, a former salon owner on [r/hairstylist described where that can lead](https://www.reddit.com/r/hairstylist/comments/1yof4l9/to_those_who_own_a_salon_what_would_you_wish_you/): "Don't own anymore but a huge one I had was staff discounting their services causing the business to operate at a loss. We bled cash because of this and eventually had to close."
+Discounting at the desk feels like good service in the moment. The cost shows up later, spread across many tickets, and it does not show up as a lost booking.
 
-The same owner added: "And when I'd try to implement standards or tell them not to - the staff was nasty. It was brutal."
-
-That is the hard part. Discounting at the desk feels like good service in the moment. The cost shows up later, spread across many tickets, and it does not show up as a lost booking.
-
-If you run several locations, there is a good chance discounting works differently at each desk.
+If you run several locations, compare how discounting works at each desk.
 
 ## Why discounts at the desk are hard to see
 
-Most owners watch bookings, sales, and payroll. A discount sits inside a sale. The visit still counts. The revenue is just lower.
+Check whether you watch only bookings, sales, and payroll. A discount sits inside a sale. The visit still counts. The revenue is just lower.
 
 A comp works the same way. A free add-on, a waived fee, or a price typed in lower than the menu price all reduce what the ticket brings in.
 
@@ -31,11 +27,11 @@ Small discounts are easy to wave through. Across locations, they add up in three
 
 - **Each desk sets its own rules.** One manager approves a discount for a complaint. Another gives one to regulars. Clients learn which desk bends.
 - **Nobody records the reason.** When a discount has no reason attached, you cannot tell a planned promotion from a favor.
-- **The argument lands on staff.** When an owner tries to set a standard after the fact, the fight happens at the desk, as that former owner described.
+- **The argument lands on staff.** When an owner tries to set a standard after the fact, the fight happens at the desk.
 
 ## Rules that live with people instead of the system
 
-The former owner's story is about standards that staff pushed back on. A standard that depends on a manager saying no at checkout is only as strong as the person on shift.
+A standard that depends on a manager saying no at checkout is only as strong as the person on shift.
 
 Your booking and point-of-sale software can hold the standard instead. Zenoti, Boulevard, and Mangomint each document controls over who can discount and what gets recorded. They do it differently.
 
@@ -51,13 +47,13 @@ I cannot see your checkout permissions or discount reports from the outside. Tha
 
 Discounts also start before checkout, when a price or offer is unclear on the site. These examples came from live, public pages in my audits:
 
-- One three-location group asks clients to "inform us of any gift cards, coupons, or spa packages at the time of booking." Staff have to check and apply each one by hand.
+- One three-location group asks clients to notify the front desk about any gift cards, coupons, or spa packages at the time of booking. Staff have to check and apply each one by hand.
 - One three-location group offers a $20 gift toward a new service of $80 or more and says "Please present this card at checkout." The desk decides how the promo is applied.
-- One three-location group tells members they get their 10% or 15% discount on top of sale pricing, and to "Contact us to sign up to get your discount code."
+- One three-location group tells members they get their 10% or 15% discount on top of sale pricing, and to contact the clinic directly to sign up and receive a discount code.
 
 When the rules for an offer are handled by hand, the desk has room to interpret them. Clear offer rules and a recorded reason for every discount leave less room.
 
-Stale offers create a similar problem at the desk. I covered that in [Expired Promos Still on Your Site Start Price Fights at the Desk](https://www.etienneagency.com/insights/expired-promos-stale-pages).
+Stale offers create a similar problem at the desk. I covered that in [How to Check Your Site for Expired Promos and Old Prices](https://www.etienneagency.com/insights/expired-promos-stale-pages).
 
 ## Set the standard in the system, not at the desk
 

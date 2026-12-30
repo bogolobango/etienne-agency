@@ -1,83 +1,67 @@
 ---
-title: "Why 5+ Location Groups Leak More on Their Public Booking Path Than 2-Location Ones (Proof From 680 Audits)"
-description: "Across 680 multi-location medspas, spas, and salons I audited, 5+ location groups hid cancellation terms, used static forms, and required manual desk changes more often than 2 to 4 location groups."
+title: "Why 5+ Location Groups Show Fewer Public Booking Guardrails Than 2-Location Ones"
+description: "In a live-browser check of 153 inspectable multi-location groups, only 10 of 29 (34%) 5+ location groups showed cancellation terms before personal details, compared with 42 of 76 (55%) 2-location groups."
 slug: five-location-groups-leak-more-public-booking-path
 date: 2026-12-26
-category: Operations
+category: Benchmarks
 author: "Jim Stephen"
 featured: false
-excerpt: "Most owners assume booking leaks get fixed as a group grows. My audit of 680 multi-location groups shows the opposite: 5+ location operators leak more on key public controls than 2-location ones."
+excerpt: "Bigger groups do not automatically have tighter public booking guardrails. In a live-browser check of 153 inspectable groups, 5+ location groups were less likely to show cancellation or deposit terms upfront than 2-location groups."
 ---
 
-Picture a new client on your website at 9 PM.
+You might expect a medspa, spa, or salon group with five or more locations to have a tighter public booking path. Bigger team, better software, cleaner rules.
 
-She wants a consultation at your newest clinic. She clicks Book Now, looks for a time, and checks what happens if she has to move the visit.
-
-Instead of a clear cancellation rule and a live slot, she hits a contact form. Or she sees no deposit policy anywhere on the booking path. Or she reads a line telling her to call the front desk to change an appointment.
-
-Most owners assume that only happens at small, two-clinic practices. Once a group hits five, ten, or fifteen locations, the assumption goes, those basics are locked down.
-
-I audited 680 multi-location medspas, spas, salons, and dermatology groups from the outside, covering 2,529 locations in total. The numbers show the opposite.
-
-Groups with 5 or more locations (138 groups) leaked more on key public booking controls than groups with 2 to 4 locations (542 groups).
-
-If you run five or more locations, there is a high chance at least one of these gaps is live on your site tonight.
+In December 2026, I checked 180 groups drawn at random from my list of 1,340 multi-location groups in a live browser (157 reachable, 153 inspectable without a login wall). The results were the opposite on upfront booking guardrails.
 
 ```callout
-stat: 89 of 138 (64.5%)
-title: Larger groups hide terms more often
-89 of 138 groups with 5+ locations do not surface cancellation or deposit terms on their public booking path, compared with 311 of 542 groups (57.4%) with 2 to 4 locations.
+kicker: 5+ vs 2 locations
+stat: 34% vs 55%
+title: Fewer larger groups showed rules before personal details
+Only 10 of 29 (34%) 5+ location groups displayed cancellation terms before personal details, compared with 42 of 76 (55%) 2-location groups.
 ```
 
-## Growth multiplies inconsistency instead of fixing it
+## How public booking paths compare by group size
 
-Across all 680 groups I audited, 654 groups (96.2%) had at least one concrete leak on their public booking path. Among 5+ location groups, 134 of 138 (97.1%) had at least one concrete leak, compared with 520 of 542 (95.9%) for 2 to 4 location groups.
+```chart
+type: horizontal-bar
+title: Share showing cancellation terms before personal details (N = 153)
+caption: Verified live-browser check of 153 inspectable multi-location groups in December 2026, broken down by location count.
+2 locations (N = 76) | 55 | 42 of 76
+3 to 4 locations (N = 48) | 48 | 23 of 48
+5+ locations (N = 29) | 34 | 10 of 29
+```
 
-The gap gets sharper when you look at the specific places where bookings drop or front-desk hours pile up.
+Across all three size tiers, working online booking rates were similar, yet the share showing cancellation terms before personal details was lower in the larger size groups:
 
-- **Missing cancellation or deposit terms:** 89 of 138 groups with 5+ locations (64.5%) showed no cancellation window, no-show fee, or deposit policy on checked public pages, versus 311 of 542 groups with 2 to 4 locations (57.4%).
-- **Static request forms instead of live slots:** 15 of 138 groups with 5+ locations (10.9%) sent clients to a static request form on their booking page, versus 43 of 542 groups with 2 to 4 locations (7.9%).
-- **Manual desk handling for changes:** 10 of 138 groups with 5+ locations (7.2%) required clients to call, text, or email the desk for cancellations, reschedules, or membership changes, versus 15 of 542 groups with 2 to 4 locations (2.8%).
-- **No direct online booking link exposed:** 60 of 138 groups with 5+ locations (43.5%) did not expose a direct third-party online booking link on checked pages, versus 222 of 542 groups with 2 to 4 locations (41.0%).
+- **2-location groups (N = 76):** 55 of 76 (72%) reached a working online calendar; **42 of 76 (55%)** showed cancellation or no-show terms before personal details; **19 of 76 (25%)** stated a deposit or card-on-file requirement before personal details.
+- **3 to 4 location groups (N = 48):** 33 of 48 (69%) reached a working online calendar; **23 of 48 (48%)** showed cancellation terms before personal details; **8 of 48 (17%)** stated a deposit or card requirement upfront.
+- **5+ location groups (N = 29):** 20 of 29 (69%) reached a working online calendar; only **10 of 29 (34%)** showed cancellation terms before personal details (**19 of 29, 66% did not**); and only **3 of 29 (10%)** stated a deposit or card requirement upfront (**26 of 29, 90% did not**). Meanwhile, **9 of 29 (31%)** had no online booking reached within two clicks of the homepage.
 
-Adding clinics does not force a booking path to get cleaner. Each acquisition, new website template, or clinic manager adds another variation. Nobody audits every location from the outside like a new client does.
+## Compare booking rules across locations
 
-## What this looks like on live 5+ location sites
+Check who writes and reviews the booking copy for each location.
 
-Every example below came from a live public page in my 680-group audit. No company is named.
+Also check for pages left over from website redesigns, acquired clinics, and booking portals configured location by location. On live sites in December 2026:
 
-- One 24-location group had a Book Now page with three separate web forms and no live calendar or embedded booking widget visible on the page. A client browsing after hours submits a request and waits for a callback instead of locking in a slot.
-- One 16-location dermatology group had 11 live public pages checked with zero cancellation window, no-show fee, or consultation deposit terms published up front. New clients book with no clear rule in mind, and the front desk has to explain or enforce policies after the fact.
-- One 11-location group told clients in its FAQ to call the clinic at least 24 hours before the appointment to cancel or reschedule. Every late-night change sits until morning, shrinking the window to fill the open hour.
-- One 11-location aesthetic group published a single phone number across all 11 clinics with no self-serve SMS text-back fallback shown. Every call from every city hits one line.
+- One 16-location dermatology group offered Book Online at some clinics while labeling another clinic "CALL TO SCHEDULE" on the exact same directory page.
+- Multiple 6-location and 10-location groups on Zenoti loaded full online service menus and did not show a cancellation window or deposit rule on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
+- A 7-location medspa group told visitors on its site that every clinic answers its own phone and directed them to call to book or send a contact form.
 
-None of these are small startups. They are established multi-location operators with real volume.
+Some larger groups may still display a cancellation checkbox on the final checkout screen behind a login wall. Even then, those groups did not show the rule before personal details.
 
-## Why each leak hurts more at five locations than at two
+## Audit every location side by side
 
-A static booking form at one clinic costs a handful of after-hours leads a week. At ten clinics, it turns into a daily callback queue for the front desk while clients book somewhere else that shows live times.
+```checklist
+- Open your website in a private browser and test every location's Book Now link, not just your flagship.
+- Check whether every location displays the same cancellation window and no-show fee before personal details are requested.
+- Check whether deposit or card-on-file rules appear upfront on public booking pages across every clinic.
+- Confirm that newer or acquired locations do not drop clients onto phone-only directories or legacy forms while older clinics offer live calendars.
+```
 
-Hidden cancellation and deposit terms create the same drag. When terms are missing on the public path, clients do not expect a fee or a notice window. No-shows rise, and staff either waive fees to avoid arguments or spend time chasing disputes.
+## See where your locations diverge
 
-Manual desk handling for cancellations, reschedules, and memberships is even heavier at scale. Across 5+ location groups, 7.2% still route those changes through phone calls or written emails to staff. That is more than double the 2.8% rate among 2 to 4 location groups. Every manual change steals front-desk attention from check-ins, checkouts, and rebooking the client standing in front of them.
+Book a 20-minute walkthrough. I will open every location's live public booking path with you on the call and flag where rules or booking controls drift across clinics.
 
-## Check your own locations in ten minutes
+The call is free. Fixes are paid.
 
-Open an incognito browser on your phone and walk through your site as a brand-new client for every single location you own.
-
-- [ ] Can a new client see your cancellation window, no-show fee, or deposit policy before picking a time at every location?
-- [ ] Does your Book Now button open live calendar slots instead of a static request form at every clinic?
-- [ ] Can a client cancel or reschedule online before the cutoff window without calling or emailing the front desk?
-- [ ] Do all locations follow the same booking and policy standard, including clinics you acquired or opened recently?
-- [ ] Does each location have clear phone routing or a self-serve fallback instead of dumping every clinic into one line?
-- [ ] Are there any old promotional pages or outdated policies still live on location subpages?
-
-If you found a gap at even one location, it is worth checking the rest of your footprint side by side.
-
-This is Part 1 of 3 in my 680-group benchmark series. Read [Part 2: You Paid for Zenoti, Boulevard, or Mangomint, Then Left the Revenue Guardrails Turned Off (Proof From 680 Audits)](https://www.etienneagency.com/insights/zenoti-boulevard-mangomint-revenue-guardrails-turned-off) and [Part 3: How to Close Public Booking and Waitlist Leaks Without Buying New Software (Proof From 680 Audits)](https://www.etienneagency.com/insights/close-public-booking-waitlist-leaks-without-new-software).
-
-## See what a new client sees across your locations
-
-Book a 20-minute walkthrough. I will open your live booking pages, policy pages, and phone routing for every location and build your Leakage Map so you can see where bookings drop and front-desk work piles up.
-
-The walkthrough and Leakage Map are free. Fixes are paid.
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

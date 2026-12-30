@@ -1,80 +1,52 @@
 ---
-title: "Expired Promos Still on Your Site Start Price Fights at the Desk (32 of 154 Groups)"
-description: "Across 154 multi-location groups I audited, 32 still had expired promotions, past events, or stale offer pages live."
+title: "How to Check Your Site for Expired Promos and Old Prices"
+description: "How to check your website, Google search results, and booking software for expired seasonal specials, old promo pages, and outdated package pricing."
 slug: expired-promos-stale-pages
 date: 2026-12-17
-category: Promotions
+category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "Across 154 groups I audited, 32 still had an expired promo, a past event, or a stale offer page indexed."
+excerpt: "Check which holiday promos and price pages are still live on your site, and compare each one with the prices your locations charge now."
 ---
 
-Picture a new client searching for a deal at one of your locations. She finds an old blog post with last year's pricing and calls to book it.
+Start with a hypothetical checkout. A client walks into one of your locations for a treatment she saw discounted on your website, and the front desk rings up the current full price.
 
-The desk tells her the deal ended years ago. She leaves annoyed, and your staff just spent time explaining a promotion nobody meant to keep live.
+Check whether a client could still find an old seasonal special or last year's holiday package pricing on your domain. Look for pages with no expiration date and pages whose end date has passed.
 
-Across 154 multi-location medspas, spas, and salons I audited, 32 groups (about 21%) still had expired promotions, past events, or stale offer pages live on their websites or inside their booking flows. More than one in five is advertising deals that ended months or even years ago.
+Then check whether your front desk has a written rule for what to do when a client brings up an expired offer.
 
-If you run several locations, there is a good chance an old offer is still live somewhere on your site or in your booking menu.
+## Four places to look for stale offers across your locations
 
-## Where old offers stay live
+After a seasonal campaign ends, check these four places for every clinic:
 
-Promotional pages rarely get cleaned up after a campaign ends.
+1. **Orphaned promo landing pages.** After the homepage banner comes down, open pages such as `/holiday-specials` or `/summer-promo` directly. Check whether they are still published or appear on Google.
+2. **Location-specific offer pages.** Compare the pricing page at every clinic with your current price list.
+3. **Service menus vs. booking software.** Compare the starting prices on your website with the prices in your booking platform. For example, suppose a service on your website and the same service in your booking platform differed by $50. Check which price the client sees before booking.
+4. **Old popups, announcement bars, and blog links.** Check whether any sitewide bar, popup, or internal link points to an expired seasonal offer or retired membership tier.
 
-A group launches a monthly special, a holiday bundle, or a local open-house event. The campaign ends, the marketing team moves on to the next month, and the old page stays live and indexed in Google search.
+## Three follow-up checks
 
-Across the 154 audits, stale pages showed up in four common places:
+First, **unplanned discounting**. Check your discount and comp records for each location. Look for adjustments tied to expired offers, and see whether the reason for each adjustment was recorded.
 
-1. **Booking menus with past events.** Past event dates remain live inside the online scheduler, complete with active booking buttons.
-2. **Homepage and specials banners past their end date.** The main offers page or homepage still leads with a prior-month special or a prior-year gift card promotion.
-3. **Old blog and news posts still ranking.** Offer posts from prior years remain live with outdated unit pricing and expired promo terms.
-4. **Closed or outdated location buttons.** A location page still shows a booking button for a site that is no longer listed among the group's active addresses.
+Second, **client feedback**. Check your client messages and front-desk notes for mentions of expired specials or incorrect prices.
 
-## What I found on live sites
+Third, **search traffic**. Check your search and website analytics to see whether visitors still land on expired pages.
 
-These were all visible on live sites during the audit:
+## Run a 15-minute stale-page sweep
 
-- One three-location group still had past-date event specials sitting on its live online booking menu with clickable booking buttons and outdated per-unit pricing.
-- One four-location group had a prior-month filler special still published under the current month's special offers inside its booking flow.
-- One two-location group had a past holiday event still occupying its homepage, with a reservation button that opened a form no longer accepting responses.
-- One eight-location group on Zenoti still had offer posts from years earlier live in its clinic news and offers section, showing expired dates and old pricing.
-- One five-location group on Boulevard still displayed a booking button on its locations page for a clinic that no longer appeared in its active address list.
-
-## Why stale pages pile up
-
-Nobody owns takedown.
-
-Agencies, designers, and clinic managers are rewarded for publishing new campaigns, not for archiving old ones. Across multiple locations, each site collects seasonal landing pages, event forms, and specials posts until nobody remembers which URLs are still live.
-
-Because Google keeps old URLs indexed, prospects keep finding them long after the team forgot they existed.
-
-## What stale pages cost you
-
-Stale promo pages hurt in three plain ways.
-
-First, they create awkward price fights. A client finds an old blog post with lower pricing, calls or shows up expecting that deal, and leaves annoyed when the desk explains it ended years ago.
-
-Second, they waste front-desk time. Staff answer calls about expired bonuses, closed event forms, and prior-month bundles instead of booking current services.
-
-Third, they undercut brand trust. Medspas, spas, and salons sell precision and attention to detail. A homepage promoting a holiday event from months ago tells a new client that nobody is paying attention.
-
-## Check your promos and old pages
-
-Run these six yes/no checks across your site and booking system.
+Check your domain the way Google and new clients see it.
 
 ```checklist
-- Are every homepage banner, pop-up, and specials page currently active for this month?
-- Does your online booking menu contain only current services and upcoming events, with zero past dates?
-- When you search Google for your brand name plus "specials", "offers", or "promotions", do only current pages show up?
-- Do all seasonal and event landing pages have an automatic end date or a calendar owner assigned to unpublish them?
-- Do all event and promo buttons open live forms or live booking flows rather than closed forms?
-- Does every location button on your site match an active clinic with a current address?
+- Search Google for site:yourdomain.com combined with words like special, promo, holiday, black friday, summer, or package.
+- Check every live specials or promotions page for expired dates or retired offers and unpublish or redirect them to your current offers page.
+- Compare starting prices on your website service pages against the live prices inside your booking software across every location.
+- Add a calendar reminder on the end date of every campaign so taking down the landing page is part of the launch checklist.
 ```
 
-If you answered no to two or more, old campaigns are quietly creating desk friction and weakening first impressions.
+## See what outdated pages a new client finds on your site
 
-## See which old offers are still live on your site
-
-Book a 20-minute walkthrough. I will open your live promo pages, booking menus, and indexed offers for every location and show you which old deals clients can still find.
+Book a 20-minute walkthrough. I will walk through your live public booking and offer pages across your locations and show you where friction shows up before a client ever walks in.
 
 The call is free. Fixes are paid.
+
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall. Expired seasonal promo pages across subpages were not systematically enumerated in that booking-path check.*

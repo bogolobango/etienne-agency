@@ -1,187 +1,147 @@
 ---
-title: "Six Places Your Locations Are Quietly Losing Bookings (Proof From 154 Audits)"
-description: "I audited 154 multi-location medspa, spa, and salon groups from the outside. Six leaks showed up in the same places."
+title: "Six Places Your Locations Are Quietly Losing Bookings (Live Browser Check of 153 Groups)"
+description: "I checked 180 multi-location medspa, spa, and salon groups in a live browser. Here are six public booking-path gaps I recorded across 153 inspectable groups."
 slug: six-operational-leaks
 date: 2026-12-17
 category: Benchmarks
 author: "Jim Stephen"
 featured: true
-excerpt: "I audited 154 multi-location groups from the outside. Phone-only friction showed up in 72. Broken booking links showed up in 20."
+excerpt: "I checked 180 multi-location groups in a live browser (153 inspectable without a login wall). 123 of 153 state no deposit or card requirement before personal details, and 78 of 153 show no cancellation terms."
 ---
 
 Picture a new client on your website at 9 PM. She wants an appointment at one of your locations.
 
-She taps Book and lands on a request form. Or she needs to move tomorrow's visit and is told to call during business hours. Or the booking link opens an error page. In each case, she may book somewhere else.
+She taps Book and lands on a request form. Or she sees no cancellation window or deposit rule before she hands over her details. Or the booking link opens a 404 page. In each case, she may book somewhere else.
 
-I audited 154 multi-location medspa, spa, and salon groups from the outside. Almost all were leaking booked revenue in the same six places. Phone-only friction showed up in 72 of them. Broken booking links showed up in 20. The other four leaks sit between those two.
+I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspa, spa, and salon groups in December 2026. 157 sites were reachable and 153 loaded booking paths without a login wall. Here are six public booking-path gaps I recorded across those 153 inspectable groups.
 
-If you run several locations, there is a good chance at least one of the six problems below is on your site today.
+Use the checklist at the end to test each location for these six gaps.
 
-## The six leaks across 154 groups
+## The six public leaks across 153 groups
 
 ```callout
-kicker: 154 groups
+kicker: 153 inspectable groups
 stat: 6 leaks
-title: The same six places
-Phone-only friction showed up in 72 groups. Broken booking links showed up in 20. The other four sit between those two.
+title: Six gaps I recorded
+123 of 153 groups state no deposit or card requirement before personal details. 78 of 153 show no cancellation terms. 45 of 153 did not reach a live online calendar within two clicks.
 ```
 
 ```chart
 type: horizontal-bar
-title: Six leaks across 154 groups
-caption: Share of 154 groups where each leak appeared. A group can have more than one leak, so the rates do not add to 100%.
-Phone-only friction | 47 | 72 of 154
-Front-desk follow-up | 35 | 54 of 154
-Membership expiry | 34 | 53 of 154
-Unanswered reviews | 25 | 39 of 154
-Stale promo pages | 21 | 32 of 154
-Broken booking links | 13 | 20 of 154
+title: Six public booking-path leaks across 153 groups
+caption: Share of 153 inspectable multi-location groups (180 sampled, 23 unreachable, 4 blocked by a login wall) where each leak appeared in a live browser. A group can have more than one leak, so the rates do not add to 100%.
+No deposit or card stated pre-PII | 80 | 123 of 153
+No cancel terms visible pre-PII | 51 | 78 of 153
+No working online calendar reached | 29 | 45 of 153
+Phone-only rules for some visits | 8 | 12 of 153
+Static request form only | 3 | 5 of 153
+Verified broken booking link | 2 | 3 of 153
 ```
 
-### 1. Clients have to call to move or cancel a visit: 72 of 154 groups (about 47%)
+### 1. No deposit or card requirement stated before personal details: 123 of 153 groups (80%)
 
 ```callout
-kicker: 72 of 154
-stat: 47%
-title: Changes still go through the phone
-Nearly half the groups push appointment changes, cancellations, or late-change rules onto the phone, text, or email.
+kicker: 123 of 153
+stat: 80%
+title: Deposit and card rules were not stated before personal details
+123 of 153 inspectable groups did not state on the homepage, the booking path within two clicks, or any policy page linked from them before personal details that a deposit or card on file is required.
 ```
 
-Nearly half the groups audited push appointment changes, cancellations, or late-change rules onto the phone, text, or email.
+Only 30 of 153 inspectable groups (20%) state on their public site or pre-personal-details booking screens that a deposit or credit card on file is required to hold a visit. The other 123 of 153 (80%) did not state a deposit or card requirement on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
 
-When moving a visit takes a daytime phone call, clients put it off. Some forget and no-show. Others cancel outright instead of moving to an open slot the next week. Meanwhile, the front desk burns hours on routine calendar moves.
+Some of those groups may still ask for a card at the final checkout step behind a login wall. Even then, those groups did not state the rule before personal details. Check when your own booking path first states it.
+
+Here is what clear enforcement looked like on live pages:
+
+- One 2-location medspa states plainly on its policies page that a valid credit or debit card is required to remain on file to secure every appointment.
+- One 2-location salon and medi-spa on Meevo states upfront that a credit card is required to schedule appointments and pairs it with a 48-hour notice window.
+
+### 2. No cancellation or no-show terms visible before personal details: 78 of 153 groups (51%)
+
+```callout
+kicker: 78 of 153
+stat: 51%
+title: 78 of 153 sites did not show cancellation rules
+More than half of inspectable groups show no cancellation window or no-show fee on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
+```
+
+Across the 153 inspectable groups, 75 (49%) display cancellation or no-show terms on the homepage, the booking path within two clicks, or any policy page linked from them before personal details are requested. The other 78 of 153 (51%) did not show cancellation or no-show terms on those pages before personal details.
+
+Check your missed-visit records for disputes over fees, and compare them with the notice rule your booking path shows. The share without visible terms also differed by group size: among 5+ location groups, 19 of 29 (66%) show no pre-personal-details cancellation terms, compared with 34 of 76 (45%) among 2-location groups.
+
+### 3. No working online booking calendar reached: 45 of 153 groups (29%)
+
+```callout
+kicker: 45 of 153
+stat: 29%
+title: Nearly 3 in 10 did not reach a live calendar within two clicks
+45 of 153 inspectable groups failed to reach a working online service menu or calendar within two clicks from the homepage.
+```
+
+108 of 153 inspectable groups (71%) reached a working online booking calendar or service menu by clicking booking controls. The remaining 45 of 153 (29%) did not: 37 (24%) had no online booking reached within two clicks of the homepage, 5 (3%) led only to a static request form, and 3 (2%) hit a broken booking link.
+
+Another 4 of 157 reachable sites put a mandatory sign-in screen in front of the booking menu before a new client could even browse services or times. Check whether a first-time client has to sign in before seeing services or times on your site.
+
+### 4. Phone-only rules for some services or for cancelling: 12 of 153 groups (8%)
+
+```callout
+kicker: 12 of 153
+stat: 8%
+title: Specific visits and changes still require a call
+12 of 153 inspectable groups explicitly tell clients on live pages to call to book specific services, providers, or locations, or to cancel and reschedule.
+```
+
+9 of 153 groups (6%) state verbatim on public pages that certain services, providers, or locations require calling to book. Another 3 of 153 (2%) explicitly instruct clients to call the desk to cancel or reschedule.
 
 Here is what that looked like on live pages:
 
-- One multi-location group on Zenoti tells clients on its policies page to call a toll-free line or text a second number to reschedule or cancel.
-- Another multi-location group on Boulevard takes cancellations by text, email, or phone, forcing staff to watch three channels by hand.
+- One 16-location dermatology group offers Book Online at some clinics while labeling another clinic "CALL TO SCHEDULE" on the same directory page.
+- One 2-location salon on SalonBiz tells clients to call either location to cancel or reschedule an appointment.
 
-### 2. Ready-to-book clients wait for a callback: 54 of 154 groups (about 35%)
-
-```callout
-kicker: 54 of 154
-stat: 35%
-title: Ready-to-book traffic waits for a callback
-More than a third of the groups turn a booking click into a form and a later call.
-```
-
-More than a third of the groups turn ready-to-book traffic into manual callback queues.
-
-A client clicks a booking button and lands on a request form promising a callback later. In some groups, live online booking exists, yet key buttons still point to a lead form.
-
-Every hour of delay drops conversion. Prospects check two or three practices at once. The practice that lets them pick a time immediately wins the visit. The one that makes them wait for a call pays for the traffic and loses the booking.
-
-Here is what that looked like on live pages:
-
-- One multi-location group links live booking from its homepage, yet its dedicated booking pages collect a form so staff can reach out later.
-- Another warns on its request form that a team member will respond within two business days.
-
-### 3. Membership credits expire without a warning: 53 of 154 groups (about 34%)
+### 5. Static appointment request form instead of a live calendar: 5 of 153 groups (3%)
 
 ```callout
-kicker: 53 of 154
-stat: 34%
-title: Credits expire without a reminder
-About a third of the groups let memberships, credits, deposits, or points lapse with no visible notice.
+kicker: 5 of 153
+stat: 3%
+title: Booking clicks lead to request forms
+Five groups turn a booking click into a static request form with no live service menu or time slots.
 ```
 
-About a third of the groups run membership, credit, deposit, or loyalty rules that silently wipe out client value or depend on manual tracking.
+Click your booking buttons and see whether any land on a request form asking for a preferred date. If they do, check your records for how quickly those requests get a reply.
 
-Unused monthly services lapse with no rollover. Deposits and loyalty points expire with no visible reminder. Membership cancellations require a phone call or a callback while billing keeps running.
-
-On paper, expired credits look like margin. In reality, they trigger chargebacks, angry reviews, and churn among your best repeat clients. Staff also spend checkout time sorting out balances that should have been clear.
-
-Here is what that looked like on live pages:
-
-- One multi-location group states that unused monthly services expire after a short renewal window and do not roll over.
-- Another tells members a cancellation is not complete until staff email confirmation, with billing during the wait marked non-refundable.
-
-### 4. Low-star reviews sit unanswered at your other locations: 39 of 154 groups (about 25%)
+### 6. Verified broken booking or request links: 3 of 153 groups (2%)
 
 ```callout
-kicker: 39 of 154
-stat: 25%
-title: Secondary locations leave low-star reviews unanswered
-One in four groups replies at the flagship and leaves complaints sitting on the other listings.
+kicker: 3 of 153
+stat: 2%
+title: High-intent clicks hit dead ends
+Three groups had a live booking or request button pointing to an HTTP 404, HTTP 400, or malformed URL.
 ```
 
-One in four groups has uneven review coverage across its Google listings.
-
-The flagship replies to recent reviews. Secondary locations leave one-star and two-star complaints sitting unanswered at the top of the page.
-
-Clients judge your brand by the location nearest them, not by your flagship. An unanswered low-star review signals nobody is watching that clinic, cutting local search conversion before the prospect ever clicks your website.
-
-Here is what that looked like on live pages:
-
-- One four-location group replies to all top reviews shown on one Google listing and zero across its other three listings, including a recent one-star review.
-
-### 5. Expired promos and stale pages are still live: 32 of 154 groups (about 21%)
-
-```callout
-kicker: 32 of 154
-stat: 21%
-title: Expired offers are still live
-Roughly one in five groups still has an expired special, past event, or old holiday offer online.
-```
-
-Roughly one in five groups still has expired specials, past events, or prior-year holiday offers live on its site or inside its booking flow.
-
-Clients find those pages in search, expect the price, and tie up the desk asking about deals that ended months or years ago. It also makes a premium brand look neglected.
-
-Here is what that looked like on live pages:
-
-- One three-location group still had past-month events listed as current inside its online scheduler with live booking buttons.
-- Another still had prior-year holiday specials live on its promotions page.
-
-### 6. Booking links break or open the wrong portal: 20 of 154 groups (about 13%)
-
-```callout
-kicker: 20 of 154
-stat: 13%
-title: The click hits a wall
-About one in eight groups has a booking link, form, or portal that does not open the right calendar.
-```
-
-About one in eight groups has a hard break between website and calendar.
-
-Booking links open an error page. A location page shows placeholder text where the link belongs. A footer link sends buyers to the wrong location's gift store. A header button clicks to nothing.
-
-This is the cleanest loss in the audit. The client already decided to book, clicked, hit a wall, and left.
-
-Here is what that looked like on live pages:
-
-- One two-location group on Zenoti had direct booking links on its consultation and service pages opening a page that said the page was down.
-- Another had membership graphics pointing to a dead store on an old platform while adjacent buttons went to the new system.
+A broken link stops a visitor who has already clicked Book. On live pages, I hit a 2-location practice whose booking link landed on a Vagaro PageNotFound 404, a 3-location spa whose Request Appointment button pointed to the malformed URL `https://req/`, and a 2-location medspa whose link pointed to a broken Outlook safelink returning HTTP 400.
 
 ## Why this adds up across locations
 
-None of these leaks is a marketing problem. Higher ad spend will not fix a dead booking link or a phone-only reschedule rule.
+A broken link or a policy that is not shown before booking can be easy to miss at a single clinic. Check every location.
 
-Each one shows up as a lost booking, an empty chair, a missed rebooking, or a front desk call that did not need to happen.
-
-These are multi-location operating leaks. They creep in as a group grows from one clinic to several and the owner can no longer inspect every page, policy, and Google listing by hand.
-
-Every leak above is visible from the outside and fixable without replacing your software. Most groups already pay for the tools they need. They just never finished configuring them across every location.
+Start as a new client would: pick a location and try to book, noting any dead link and whether a cancellation window appears. None of these leaks require buying new software to fix.
 
 ## Check your own locations
 
-Run these eight yes/no checks across every location in under an hour.
+Open a private browser window on your phone tonight and test every location like a first-time client.
 
 ```checklist
-- Can a client cancel or reschedule online without calling, texting, or emailing the desk?
-- Does every booking button open a live calendar with real services and times, not a callback form?
-- Do all booking, membership, and gift card links open the right location's active portal with zero errors?
-- Are cancellation, deposit, and late-fee rules stated clearly and enforced automatically inside your software?
-- Do members receive advance notice before credits, packages, or points expire?
-- Does every Google listing across all locations answer recent low-star reviews?
-- Are all specials, events, and holiday pages current?
-- Do posted hours and phone numbers match across your website, location pages, and Google listings?
+- Click every Book Now button on your homepage and location pages. Does every one open a live calendar or service menu without a 404 or mandatory login wall?
+- Check whether your cancellation window and no-show fee are visible before a client enters a name, phone number, or email.
+- Check whether your deposit or card-on-file rule is stated clearly on public booking pages before checkout.
+- Look for any service, provider, or location that forces a phone call to book or reschedule when other locations allow online self-service.
+- Confirm that no Book Now button drops a ready-to-book visitor onto a static request form.
 ```
-
-If you answered no to two or more, you are leaking booked revenue every week.
 
 ## See what a new client sees across your locations
 
-Book a 20-minute walkthrough. I will open your live sites, booking flows, and Google listings for every location, check them against these six leaks, and show you where bookings are slipping away.
+Book a 20-minute walkthrough. I will open your live public booking path across your locations on the call and show you the exact leaks a new client hits.
 
 The call is free. Fixes are paid.
+
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

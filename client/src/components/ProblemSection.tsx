@@ -6,11 +6,21 @@
  * actually handle data.
  */
 
+import type { ReactNode } from "react";
 import { BarChart, Bar, XAxis, YAxis, Cell, ResponsiveContainer, LabelList } from "recharts";
 import { formatCurrencyCompact } from "@shared/leakage";
 import { useCalculator } from "@/context/CalculatorContext";
 import CountUp from "@/components/CountUp";
 import { useRevealAnimation } from "@/hooks/useRevealAnimation";
+
+const SOURCE_2026_PDF =
+  "https://cdn.sanity.io/files/10yku790/production/50fdebad6656fc2eeb71ebcb4239916b03ed1906.pdf";
+const SOURCE_CANCELLATION_GUIDELINE =
+  "https://www.zenoti.com/thecheckin/medspa-cancellation-rate";
+const SOURCE_2025_REBOOKING =
+  "https://zenoti.com/thecheckin/beauty-wellness-industry-statistics-2025";
+
+const sourceLinkClass = "underline underline-offset-2 hover:text-foreground";
 
 interface ComparisonStat {
   label: string;
@@ -24,10 +34,12 @@ interface ComparisonStat {
   typicalDisplay?: string;
   /** Shown in place of topPerformer + unit, e.g. "under 10%". */
   topDisplay?: string;
+  /** Y-axis label for the comparison bar. Defaults to "Top performer". */
+  topLabel?: string;
   /** Optional red tint for the "typical" bar (bad number). */
   typicalIsBad: boolean;
   /** One-line description of why this gap matters. */
-  description: string;
+  description: ReactNode;
 }
 
 const stats: ComparisonStat[] = [
@@ -37,9 +49,22 @@ const stats: ComparisonStat[] = [
     topPerformer: 10,
     unit: "%",
     topDisplay: "under 10%",
+    topLabel: "Zenoti guideline",
     typicalIsBad: true,
-    description:
-      "The average medspa had 14% of appointments cancelled in 2025, plus 4% no-shows. Zenoti puts top performers under 10%. The biggest leak is the first rebook: 37% of them cancel.",
+    description: (
+      <>
+        Medspas cancelled 14% of appointments in 2025, and the medspa no-show rate was 4%.{" "}
+        <a
+          href={SOURCE_CANCELLATION_GUIDELINE}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={sourceLinkClass}
+        >
+          Zenoti's guideline calls under 10% top-performing
+        </a>
+        . First rebooks cancel more often: 37%, in Zenoti's analysis of locations with rebooking rates above 30%.
+      </>
+    ),
   },
   {
     label: "Staff utilization",
@@ -48,7 +73,7 @@ const stats: ComparisonStat[] = [
     unit: "%",
     typicalIsBad: false,
     description:
-      "The median medspa used 38% of provider time in 2025. The top 10% used 80%. That is the widest gap of any metric Zenoti tracks.",
+      "The median medspa used 38% of provider time in 2025. Medspas at the 90th percentile used 80% of provider time. That is the widest spread of any vertical Zenoti tracks.",
   },
   {
     label: "Rebooked within 24 hours",
@@ -57,7 +82,7 @@ const stats: ComparisonStat[] = [
     unit: "%",
     typicalIsBad: false,
     description:
-      "The average medspa rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
+      "The typical medspa rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
   },
 ];
 
@@ -86,7 +111,7 @@ export default function ProblemSection() {
         >
           <div className="space-y-5 text-base sm:text-lg text-muted-foreground leading-relaxed">
             <p>
-              Every multi-location operator we talk to already suspects where the money goes. No-shows at one location. A provider whose Tuesdays are half empty. Rebooking that died when a front desk lead left. The problem isn't awareness.
+              No-shows at one location. A provider whose Tuesdays are half empty. Rebooking that died when a front desk lead left. The problem isn't awareness.
             </p>
             <p>
               The problem is that nobody owns the fix. The deposit policy never gets written. The rebooking script never gets enforced. The number never gets checked the following Monday, so nobody knows if the fix worked, and by next quarter the leak is back and bigger.
@@ -134,7 +159,34 @@ export default function ProblemSection() {
         )}
 
         <p className="text-center text-xs text-muted-foreground/60 italic mt-8 max-w-2xl mx-auto">
-          Source: Zenoti Beauty and Wellness Benchmark Reports. Cancellation, no-show and utilization figures are 2025 data (2026 Medspa Edition). Rebooking figures are 2024 data (2025 report). For utilization, typical means the median business. For rebooking, typical means the Zenoti 2024 average medspa. Top performer means the top 10% by revenue per location, except cancellations, where it is Zenoti's top-performing tier.
+          Source: Zenoti Beauty and Wellness Benchmark Reports. Cancellation, no-show and utilization figures are 2025 data (2026 Medspa Edition). Rebooking figures are 2024 data (2025 report). For utilization, typical means the median business. For rebooking, typical means the Zenoti 2024 average medspa. The 2026 report figures are per-metric percentiles. Top earners (top 10% by revenue per location) applies only to the 2025 report 69% rebooking figure. Sources:{" "}
+          <a
+            href={SOURCE_2026_PDF}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={sourceLinkClass}
+          >
+            Zenoti 2026 medspa benchmark report
+          </a>
+          {", "}
+          <a
+            href={SOURCE_CANCELLATION_GUIDELINE}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={sourceLinkClass}
+          >
+            Zenoti medspa cancellation rate guideline
+          </a>
+          {", "}
+          <a
+            href={SOURCE_2025_REBOOKING}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={sourceLinkClass}
+          >
+            Zenoti 2025 beauty and wellness industry statistics
+          </a>
+          .
         </p>
       </div>
     </section>
@@ -151,7 +203,7 @@ function ComparisonCard({ stat, visible, delayMs }: ComparisonCardProps) {
   // Build the two-row dataset; bar color is keyed off the row type.
   const data = [
     { kind: "typical", label: "Typical", value: stat.typical },
-    { kind: "top", label: "Top performer", value: stat.topPerformer },
+    { kind: "top", label: stat.topLabel ?? "Top performer", value: stat.topPerformer },
   ];
 
   const typicalColor = stat.typicalIsBad ? "#FF6B6B" : "#8B92A8";

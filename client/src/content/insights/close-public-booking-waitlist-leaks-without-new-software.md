@@ -1,19 +1,19 @@
 ---
 title: "How to Close Public Booking Path Leaks Without Buying New Software"
-description: "Across 153 inspectable multi-location groups checked in a live browser, 80% stated no deposit rule upfront, 51% hid cancellation terms, and 29% never reached a working online calendar. Here is how to fix those leaks with the stack you already own."
+description: "Across 153 inspectable multi-location groups checked in a live browser, 80% stated no deposit rule upfront, 51% did not show cancellation terms before personal details, and 29% did not reach a working online calendar within two clicks. Here is how to fix those leaks with the stack you already own."
 slug: close-public-booking-waitlist-leaks-without-new-software
 date: 2026-12-26
 category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "Most public booking leaks are configuration and website problems, not software problems. Here are four fixes you can ship across your locations without migrating platforms."
+excerpt: "Check your website and booking configuration before you buy new software. Here are four fixes you can ship across your locations without migrating platforms."
 ---
 
-When bookings feel soft or no-shows creep up, owners often blame their scheduling software and start shopping for a new platform.
+When bookings feel soft or no-shows creep up, check your public booking path before you shop for a new scheduling platform.
 
-A platform migration takes months and rarely fixes the real problem. Most booking-path leaks sit right on your public website and pre-checkout configuration.
+Look at the booking buttons and at the terms shown before checkout.
 
-In a live-browser check of 180 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **123 of 153 (80%)** stated no deposit or card-on-file requirement before personal details, **78 of 153 (51%)** showed no cancellation terms before personal details, **45 of 153 (29%)** never reached a working online booking calendar, **12 of 153 (8%)** explicitly required phone calls for some services or for cancelling, and **3 of 153 (2%)** had verified broken booking links.
+In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **123 of 153 (80%)** stated no deposit or card-on-file requirement before personal details, **78 of 153 (51%)** showed no cancellation terms before personal details, **45 of 153 (29%)** did not reach a working online booking calendar within two clicks, **12 of 153 (8%)** explicitly required phone calls for some services or for cancelling, and **3 of 153 (2%)** had verified broken booking links.
 
 None of those gaps require buying new software to close.
 
@@ -21,7 +21,7 @@ None of those gaps require buying new software to close.
 kicker: 153 inspectable groups
 stat: 4 fixes
 title: Fix the public path before shopping for software
-Most booking leaks come from hidden policies, missing calendar links, phone-only exceptions, and broken buttons across location pages.
+Check for policies that were not shown before personal details, calendar links, phone-only exceptions, and broken buttons across location pages.
 ```
 
 ## Fix 1: Put cancellation and deposit terms in front of checkout
@@ -34,9 +34,9 @@ What to change:
 - State clearly before checkout whether a credit card on file or deposit is required to secure an appointment.
 - Standardize the wording across every location page so a 5-location group does not show stricter terms at one clinic than another.
 
-## Fix 2: Replace callback forms and dead links with live calendar slots
+## Fix 2: Replace request forms and dead links with live calendar slots
 
-Across the 153 inspectable groups, **45 (29%)** never reached a working online booking calendar: **37 (24%)** had phone or email only, **5 (3%)** dropped visitors onto a static appointment request form, and **3 (2%)** hit a verified broken link (HTTP 404, HTTP 400, or malformed URL). Another **4 of 157** reachable sites blocked browsing behind a mandatory login wall.
+Across the 153 inspectable groups, **45 (29%)** did not reach a working online booking calendar within two clicks: **37 (24%)** had no online booking reached within two clicks of the homepage, **5 (3%)** dropped visitors onto a static appointment request form, and **3 (2%)** hit a verified broken link (HTTP 404, HTTP 400, or malformed URL). Another **4 of 157** reachable sites blocked browsing behind a mandatory login wall.
 
 What to change:
 
@@ -77,4 +77,4 @@ Book a 20-minute walkthrough. I will walk through your live public booking path 
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

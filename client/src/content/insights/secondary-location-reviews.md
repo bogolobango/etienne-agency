@@ -1,43 +1,43 @@
 ---
-title: "Unanswered Low-Star Reviews on Your Other Locations Send New Clients Elsewhere"
-description: "Flagship clinics usually get the owner's attention. Secondary locations often accumulate unanswered 1-star and 2-star reviews that quietly drag down new-client conversion."
+title: "How to Check Low-Star Reviews Across Every Location"
+description: "How to check Google reviews at every location, see which 1-star and 2-star reviews have an owner reply, and confirm who is responsible for each listing."
 slug: secondary-location-reviews
 date: 2026-12-17
 category: Reputation
 author: "Jim Stephen"
 featured: false
-excerpt: "Your flagship location may have a 4.9 rating and fast replies. Meanwhile, a second or third clinic can sit with unanswered 1-star reviews that quietly kill local clicks."
+excerpt: "Open each location's Google listing separately. Check its rating and whether its low-star reviews have an owner reply."
 ---
 
-Open Google Maps and search your flagship location. You probably check it often. The rating is strong and recent complaints have calm, professional replies.
+Open Google Maps and search your flagship location. Note the rating and whether recent complaints have an owner reply.
 
 Now search your second, third, or fourth location. Sort the reviews by Lowest.
 
-In many multi-location medspa, spa, and salon groups, nobody owns review monitoring outside the flagship clinic. A 1-star review about a front-desk billing mistake, a long wait, or a missed callback sits unanswered for months.
+Check who is responsible for monitoring reviews at each location outside your flagship clinic. For each low-star review you find, note its date and whether the listing shows an owner reply beneath it.
 
-A new client searching near that location does not read your flagship reviews. She reads the three lowest reviews on the clinic two miles from her house, sees silence from management, and books somewhere else.
+View that location's listing the way a new client would, on a phone, and note which reviews appear first.
 
 ```callout
-kicker: Multi-location blind spot
+kicker: Multi-location review check
 stat: Local trust
-title: Every clinic is judged on its own listing
-A strong rating at your flagship does not protect a secondary location whose Google listing has unanswered low-star reviews.
+title: Check each clinic's own listing
+Record the rating for every location separately instead of relying on your flagship listing.
 ```
 
-## Why secondary locations fall behind
+## Four review checks for each location
 
-Review neglect across multi-location groups usually comes down to four operational gaps:
+Use these four checks at every location:
 
-1. **No single owner per Google Business Profile.** Managers assume marketing handles Google reviews, while marketing assumes each clinic manager replies to local complaints.
-2. **Inconsistent access across locations.** Newer or acquired clinics sit under an old agency login or former manager's email, so nobody sees new review alerts.
-3. **Slow response to operational complaints.** Clinical disputes take care because of HIPAA and privacy rules, so staff avoid replying at all instead of posting a brief, compliant response inviting the client to connect offline.
-4. **No link between reviews and front-desk fixes.** Even when someone replies, the underlying operational complaint, like unanswered phones or confusing cancellation fees, never gets fixed at that location.
+1. **One owner per Google Business Profile.** Check whether one named person is responsible for each listing. Ask both marketing and the clinic manager who replies to reviews.
+2. **Access across locations.** Check who has access to each newer or acquired clinic's listing, whether former agencies or managers still have access, and who receives new review alerts.
+3. **Response time and wording.** Check how long it takes to reply to reviews at each location. Confirm that your team has approved wording that protects client privacy and invites the client to connect offline.
+4. **Link between reviews and follow-up.** Pick individual reviews that describe a complaint, such as unanswered phones or confusing cancellation fees, and check whether that location followed up on the issue.
 
-## What unanswered low-star reviews cost you
+## Check reviews from a new client's view
 
-Google Business Profiles sit right above your website in local search. Before a prospect ever clicks your booking link, she checks the star rating and scans the most recent negative reviews.
+Search for each location by name and note what appears in the search results, including the Google listing and your website.
 
-Unanswered complaints signal two things to a prospective client: first, that leadership is not paying attention to that location, and second, that if something goes wrong with her visit, nobody will make it right.
+Ask new clients at each location whether they read reviews before booking, and record their answers in your own intake notes.
 
 ## Check every location's Google listing this week
 
@@ -51,10 +51,10 @@ Run a 10-minute audit across every clinic you own, not just your flagship.
 - Group repeated complaints by topic (booking friction, wait times, billing, cancellation fees) so each clinic fixes the root cause.
 ```
 
-## See where your secondary locations are leaking trust
+## Review your secondary locations' listings
 
 Book a 20-minute walkthrough. I will review your public booking path and local visibility across every location so you can see what a new client sees outside your flagship.
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall. Google Business Profile review response rates were not quantified in that website booking-path check.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall. Google Business Profile review response rates were not quantified in that website booking-path check.*

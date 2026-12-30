@@ -6,12 +6,12 @@ date: 2026-12-28
 category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "Putting a card on file at checkout does not stop no-shows if clients never see your cancellation window or fee rule before committing. In a live-browser check of 153 groups, over half hid cancellation terms upfront."
+excerpt: "Putting a card on file at checkout does not stop no-shows if clients never see your cancellation window or fee rule before committing. In a live-browser check of 153 groups, 78 (51%) did not show cancellation terms before personal details."
 ---
 
-Ask a room full of medspa and salon owners how they prevent no-shows, and half will give the same answer: "I keep a card on file."
+Start with a question for yourself: do you rely on keeping a card on file to prevent no-shows?
 
-Then ask what happens when a client no-shows a two-hour slot. Half the time, the card declines, the client disputes the charge because she says she never saw the fee rule, or the front desk waives it to avoid a bad review.
+Then check your records for missed visits. Look for declined cards, disputed charges, and waived fees, and see whether the client was shown the fee rule before booking.
 
 A card on file only works when it is paired with clear, upfront cancellation and deposit terms that a client sees and accepts before booking.
 
@@ -24,11 +24,11 @@ title: Over half show no cancellation terms upfront
 
 ## What a live-browser check of 153 groups showed
 
-In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall. Two numbers stood out immediately.
+In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall. Two numbers stood out immediately.
 
-First, **78 of 153 inspectable groups (51%)** showed no cancellation window, no-show fee, or late-cancel terms anywhere on public pages or in the booking flow before personal details were requested. Among 5+ location groups, the gap was even wider: **19 of 29 (66%)** showed no pre-personal-details cancellation terms, compared with **34 of 76 (45%)** among 2-location groups.
+First, **78 of 153 inspectable groups (51%)** showed no cancellation window, no-show fee, or late-cancel terms on the homepage, the booking path within two clicks, or any policy page linked from them before personal details were requested. Among 5+ location groups, the gap was even wider: **19 of 29 (66%)** showed no pre-personal-details cancellation terms, compared with **34 of 76 (45%)** among 2-location groups.
 
-Second, **123 of 153 inspectable groups (80%)** never stated on public pages or early booking screens that a deposit or credit card on file is required. Only **30 of 153 (20%)** stated a deposit or card requirement upfront (and only **3 of 29, 10%** among 5+ location groups).
+Second, **123 of 153 inspectable groups (80%)** did not state on the homepage, the booking path within two clicks, or any policy page linked from them before personal details that a deposit or credit card on file is required. Only **30 of 153 (20%)** stated a deposit or card requirement upfront (and only **3 of 29, 10%** among 5+ location groups).
 
 Paying for top booking software does not solve this automatically. Across the **32 inspectable groups** running Zenoti, Boulevard, or Mangomint, all 32 had working online calendars, yet **9 of 32 (28%)** still showed no cancellation terms before personal details and **26 of 32 (81%)** stated no deposit or card requirement upfront.
 
@@ -41,7 +41,7 @@ Every example below came from a live public page in the December 2026 check. No 
 - One 2-location salon and medi-spa on Meevo states upfront on its policies page that a credit card is required to schedule all appointments and requires 48 hours of notice to reschedule or cancel.
 - One 2-location medspa on Nextech states clearly that a valid credit or debit card must remain on file to secure appointments and may be charged for missed visits.
 - One 2-location waxing group on Mindbody states plainly that a valid credit card is required to secure appointments and that cancellations within 24 hours incur a fee.
-- By contrast, multiple 6-location and 10-location groups on Zenoti loaded full service menus with zero cancellation or deposit rules visible before personal details.
+- By contrast, multiple 6-location and 10-location groups on Zenoti loaded full service menus with no cancellation or deposit rules visible on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
 
 ## How to make your policy enforceable without constant fights
 
@@ -65,4 +65,4 @@ Book a 20-minute walkthrough. I will open your live public booking path across e
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

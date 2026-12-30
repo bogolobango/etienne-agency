@@ -1,45 +1,45 @@
 ---
-title: "Expired Membership Credits Quietly Cost You Repeat Clients"
-description: "When membership rollover, pause, and cancellation rules stay vague on public pages or buried inside billing portals, clients lose credits quietly and cancel before renewing."
+title: "How to Check Membership Credit Expiry Across Your Locations"
+description: "How to check whether your membership rollover, pause, expiry, and cancellation rules are clear before sign-up, and how those rules appear in your billing records."
 slug: membership-credit-expiry
 date: 2026-12-17
 category: Retention
 author: "Jim Stephen"
 featured: false
-excerpt: "Clients rarely complain the first month a membership credit expires. They just stop feeling the value, pause or cancel, and book elsewhere."
+excerpt: "Check what your members are told before credits expire. Then compare those terms with expired credits, pauses, and cancellations in your own records."
 ---
 
-A client signs up for a monthly facial or tox membership at one of your locations. She misses one month because of travel.
+Picture a hypothetical client who signs up for a monthly facial or tox membership at one of your locations and misses one month because of travel.
 
-Two months later she checks her balance at checkout and learns her credit expired, or that she had to email 30 days ahead to pause. Nobody warned her before the deadline.
+Check whether your membership page tells her, before she signs up, when a credit expires and how far ahead she must give notice to pause.
 
-She does not always make a scene at the desk. She cancels the membership a week later and stops coming back.
+Then check your records to see whether members receive a warning before the deadline.
 
-In a multi-location medspa, spa, or salon group, membership churn rarely starts with bad clinical work. It starts when credit expiry, rollover, and pause rules are either unclear upfront or enforced only by hand after a client gets surprised.
+For members who cancelled, compare their cancellation records with any credits that expired before they left. Note what those members were told about expiry, rollover, and pauses.
 
 ```callout
-kicker: Internal retention leak
-stat: Silent churn
-title: Credits expire before the client notices
-When rollover, pause, and cancellation rules live inside fine print instead of clear reminders, clients lose credits quietly and quit the program.
+kicker: Internal retention check
+stat: Self-audit
+title: Check expiry notices and cancellations
+Compare unused and expired credits with reminders sent, membership pauses, and cancellations at each location.
 ```
 
-## Four places membership rules break down
+## Four membership checks to run
 
-When I review multi-location membership programs with owners, the same four operational gaps keep showing up:
+Run these four checks across every location:
 
-1. **Unclear rollover and expiry terms.** Public membership pages highlight the monthly price and perks, while expiration dates and rollover caps sit buried in a PDF or contract nobody reads twice.
-2. **Manual pause and cancellation friction.** Clients can join online in two minutes, yet pausing or cancelling requires emailing a specific manager, submitting a separate form, or calling 30 days ahead.
-3. **No advance warning before credits expire.** A member with an unused credit gets no reminder 14 days or 7 days before the cutoff, so the credit disappears without triggering a rebooking.
-4. **Inconsistent enforcement across locations.** One clinic manager extends an expired credit to keep a regular happy while another location enforces the cutoff strictly, creating resentment when clients visit a second clinic.
+1. **Rollover and expiry terms.** Check whether your public membership page states expiration dates and rollover caps alongside the monthly price and perks, or only inside a PDF or contract.
+2. **Pause and cancellation steps.** Compare the steps to join online with the steps to pause or cancel. Record whether pausing or cancelling requires an email, a separate form, or advance notice.
+3. **Advance warning before credits expire.** Check whether a member with an unused credit receives a reminder before the cutoff, and whether that reminder includes a way to rebook.
+4. **Enforcement across locations.** Pull recent records of extended and expired credits from each location and check whether every clinic followed the same written policy.
 
-## Why this hurts retention and valuation
+## Compare expired credits with cancellations
 
-Memberships are supposed to smooth out slow months and lift client lifetime value. When credits expire silently, two things happen at once.
+Use your own billing and cancellation records for these two checks.
 
-First, **short-term breakage turns into long-term churn**. Keeping one unused $150 credit feels like free margin this month. Losing a member who would have spent $2,400 over the next year wipes out that gain fast.
+First, **expired credits and lost members**. As a hypothetical example, compare the value of one unused $150 credit with $2,400 that a member might spend over the next year. Then use your actual figures to compare expired credits with the value of memberships cancelled after a credit expired.
 
-Second, **front-desk staff absorb the friction**. Every surprised member triggers a tense conversation at checkout, manager escalation, and manual billing adjustments across locations.
+Second, **adjustments at the desk**. Check your records for complaints, manager escalations, and manual billing adjustments tied to expired credits at each location.
 
 ## Check your own membership program
 
@@ -53,10 +53,10 @@ Audit your membership pages and billing software from a member's point of view t
 - Test how a member pauses or cancels. Does it take one clear step, or does it bounce between forms, email, and the front desk?
 ```
 
-## See where your membership path creates friction
+## Review your membership path
 
 Book a 20-minute walkthrough. I will review your public membership pages and booking flow with you and outline where rules and rebooking loops break down across locations.
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall. Membership credit expiry and rollover balances live inside internal billing systems and were not quantified from public pages in that check.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall. Membership credit expiry and rollover balances live inside internal billing systems and were not quantified from public pages in that check.*

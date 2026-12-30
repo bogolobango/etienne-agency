@@ -1,6 +1,6 @@
 ---
 title: "Six Places Your Locations Are Quietly Losing Bookings (Live Browser Check of 153 Groups)"
-description: "I checked 180 multi-location medspa, spa, and salon groups in a live browser. Across 153 inspectable booking paths, six public leaks showed up in the same places."
+description: "I checked 180 multi-location medspa, spa, and salon groups in a live browser. Here are six public booking-path gaps I recorded across 153 inspectable groups."
 slug: six-operational-leaks
 date: 2026-12-17
 category: Benchmarks
@@ -13,17 +13,17 @@ Picture a new client on your website at 9 PM. She wants an appointment at one of
 
 She taps Book and lands on a request form. Or she sees no cancellation window or deposit rule before she hands over her details. Or the booking link opens a 404 page. In each case, she may book somewhere else.
 
-I checked a random sample of 180 multi-location medspa, spa, and salon groups in a live browser in December 2026. 157 sites were reachable and 153 loaded booking paths without a login wall. Across those 153 inspectable groups, the same six public booking-path leaks kept repeating.
+I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspa, spa, and salon groups in December 2026. 157 sites were reachable and 153 loaded booking paths without a login wall. Here are six public booking-path gaps I recorded across those 153 inspectable groups.
 
-If you run several locations, there is a good chance at least one of the six problems below is live on your site today.
+Use the checklist at the end to test each location for these six gaps.
 
 ## The six public leaks across 153 groups
 
 ```callout
 kicker: 153 inspectable groups
 stat: 6 leaks
-title: The same six places
-123 of 153 groups state no deposit or card requirement before personal details. 78 of 153 show no cancellation terms. 45 of 153 never reach a live online calendar.
+title: Six gaps I recorded
+123 of 153 groups state no deposit or card requirement before personal details. 78 of 153 show no cancellation terms. 45 of 153 did not reach a live online calendar within two clicks.
 ```
 
 ```chart
@@ -43,13 +43,13 @@ Verified broken booking link | 2 | 3 of 153
 ```callout
 kicker: 123 of 153
 stat: 80%
-title: Booking terms stay hidden until checkout
-Four in five inspectable groups never state on public pages or early booking screens that a deposit or card on file is required.
+title: Deposit and card rules were not stated before personal details
+123 of 153 inspectable groups did not state on the homepage, the booking path within two clicks, or any policy page linked from them before personal details that a deposit or card on file is required.
 ```
 
-Only 30 of 153 inspectable groups (20%) state on their public site or pre-personal-details booking screens that a deposit or credit card on file is required to hold a visit. The other 123 of 153 (80%) say nothing before the client enters personal details.
+Only 30 of 153 inspectable groups (20%) state on their public site or pre-personal-details booking screens that a deposit or credit card on file is required to hold a visit. The other 123 of 153 (80%) did not state a deposit or card requirement on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
 
-Some of those groups may still ask for a card at the final checkout step behind a login wall. Even then, hiding the rule until the end creates friction and checkout drop-off, while leaving no-show expectations vague before a new client commits.
+Some of those groups may still ask for a card at the final checkout step behind a login wall. Even then, those groups did not state the rule before personal details. Check when your own booking path first states it.
 
 Here is what clear enforcement looked like on live pages:
 
@@ -61,26 +61,26 @@ Here is what clear enforcement looked like on live pages:
 ```callout
 kicker: 78 of 153
 stat: 51%
-title: Half the sites hide their cancellation rules
-More than half of inspectable groups show no cancellation window or no-show fee anywhere on public pages or early booking screens.
+title: 78 of 153 sites did not show cancellation rules
+More than half of inspectable groups show no cancellation window or no-show fee on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
 ```
 
-Across the 153 inspectable groups, 75 (49%) display cancellation or no-show terms on public pages or in the booking flow before personal details are requested. The other 78 of 153 (51%) show nothing before personal details.
+Across the 153 inspectable groups, 75 (49%) display cancellation or no-show terms on the homepage, the booking path within two clicks, or any policy page linked from them before personal details are requested. The other 78 of 153 (51%) did not show cancellation or no-show terms on those pages before personal details.
 
-When a client does not see a 24-hour or 48-hour notice rule before booking, front-desk staff end up arguing over fees after a missed visit. Worse, the gap widens as groups scale: among 5+ location groups, 19 of 29 (66%) show no pre-personal-details cancellation terms, compared with 34 of 76 (45%) among 2-location groups.
+Check your missed-visit records for disputes over fees, and compare them with the notice rule your booking path shows. The share without visible terms also differed by group size: among 5+ location groups, 19 of 29 (66%) show no pre-personal-details cancellation terms, compared with 34 of 76 (45%) among 2-location groups.
 
 ### 3. No working online booking calendar reached: 45 of 153 groups (29%)
 
 ```callout
 kicker: 45 of 153
 stat: 29%
-title: Nearly a third never reach a live calendar
+title: Nearly 3 in 10 did not reach a live calendar within two clicks
 45 of 153 inspectable groups failed to reach a working online service menu or calendar within two clicks from the homepage.
 ```
 
-108 of 153 inspectable groups (71%) reached a working online booking calendar or service menu by clicking booking controls. The remaining 45 of 153 (29%) did not: 37 (24%) offered phone or email only with no live online booking reached, 5 (3%) led only to a static request form, and 3 (2%) hit a broken booking link with no fallback.
+108 of 153 inspectable groups (71%) reached a working online booking calendar or service menu by clicking booking controls. The remaining 45 of 153 (29%) did not: 37 (24%) had no online booking reached within two clicks of the homepage, 5 (3%) led only to a static request form, and 3 (2%) hit a broken booking link.
 
-Another 4 of 157 reachable sites put a mandatory sign-in screen in front of the booking menu before a new client could even browse services or times. Every extra barrier pushes after-hours visitors to a competitor whose calendar opens in two taps.
+Another 4 of 157 reachable sites put a mandatory sign-in screen in front of the booking menu before a new client could even browse services or times. Check whether a first-time client has to sign in before seeing services or times on your site.
 
 ### 4. Phone-only rules for some services or for cancelling: 12 of 153 groups (8%)
 
@@ -103,11 +103,11 @@ Here is what that looked like on live pages:
 ```callout
 kicker: 5 of 153
 stat: 3%
-title: Ready-to-book traffic waits for a callback
+title: Booking clicks lead to request forms
 Five groups turn a booking click into a static request form with no live service menu or time slots.
 ```
 
-A client clicks a booking button at 9 PM and lands on a form asking for a preferred date and a callback. By the time the desk calls back the next afternoon, the prospect is at work or already booked elsewhere.
+Click your booking buttons and see whether any land on a request form asking for a preferred date. If they do, check your records for how quickly those requests get a reply.
 
 ### 6. Verified broken booking or request links: 3 of 153 groups (2%)
 
@@ -118,13 +118,13 @@ title: High-intent clicks hit dead ends
 Three groups had a live booking or request button pointing to an HTTP 404, HTTP 400, or malformed URL.
 ```
 
-Broken links are rare, yet each one burns high-intent traffic immediately. On live pages, I hit a 2-location practice whose booking link landed on a Vagaro PageNotFound 404, a 3-location spa whose Request Appointment button pointed to the malformed URL `https://req/`, and a 2-location medspa whose link pointed to a broken Outlook safelink returning HTTP 400.
+A broken link stops a visitor who has already clicked Book. On live pages, I hit a 2-location practice whose booking link landed on a Vagaro PageNotFound 404, a 3-location spa whose Request Appointment button pointed to the malformed URL `https://req/`, and a 2-location medspa whose link pointed to a broken Outlook safelink returning HTTP 400.
 
 ## Why this adds up across locations
 
-One hidden policy or broken link at one clinic is easy to miss. Across four or eight locations, small gaps compound every week.
+A broken link or a policy that is not shown before booking can be easy to miss at a single clinic. Check every location.
 
-A client picks a location, finds no calendar or hits a dead link, and leaves. Another books without ever seeing a cancellation window, cancels two hours before the visit, and fights the desk over a fee. None of these leaks require buying new software to fix.
+Start as a new client would: pick a location and try to book, noting any dead link and whether a cancellation window appears. None of these leaks require buying new software to fix.
 
 ## Check your own locations
 
@@ -135,7 +135,7 @@ Open a private browser window on your phone tonight and test every location like
 - Check whether your cancellation window and no-show fee are visible before a client enters a name, phone number, or email.
 - Check whether your deposit or card-on-file rule is stated clearly on public booking pages before checkout.
 - Look for any service, provider, or location that forces a phone call to book or reschedule when other locations allow online self-service.
-- Confirm that no Book Now button drops a ready-to-book visitor onto a static callback form.
+- Confirm that no Book Now button drops a ready-to-book visitor onto a static request form.
 ```
 
 ## See what a new client sees across your locations
@@ -144,4 +144,4 @@ Book a 20-minute walkthrough. I will open your live public booking path across y
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

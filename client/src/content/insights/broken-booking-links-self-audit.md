@@ -6,7 +6,7 @@ date: 2026-12-17
 category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "Broken booking links are rare, yet every single one burns a client who already decided to buy. In a live-browser check of 153 inspectable groups, 3 had verified dead or malformed booking links."
+excerpt: "A broken booking link can stop a client who already decided to buy. In a live-browser check of 153 inspectable groups, 3 had verified dead or malformed booking links."
 ---
 
 Think about how hard it is to get a prospective client to click Book Now.
@@ -15,9 +15,9 @@ You paid for the ad or earned the referral. She read your reviews, checked your 
 
 Then the page returns a 404 error. Or an Outlook safelink throws an HTTP 400. Or the button points to a broken URL that never loads.
 
-She does not call IT to tell you your link is broken. She hits Back and books with the next practice on Google.
+She may hit Back and try another practice without telling you the link is broken.
 
-In a live-browser check of 180 multi-location medspas, spas, and salons (157 reachable, 153 inspectable without a login wall), **3 of 153 groups (2%)** had a verified broken booking or request link returning an HTTP 404, an HTTP 400, or a malformed URL. Broken links are less common than missing policies or missing calendars, yet they are the easiest leak to spot and one of the most expensive per click.
+In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons (157 reachable, 153 inspectable without a login wall), **3 of 153 groups (2%)** had a verified broken booking or request link returning an HTTP 404, an HTTP 400, or a malformed URL. You can check each of these links yourself.
 
 ```callout
 kicker: 3 of 153
@@ -36,11 +36,11 @@ These three failures came straight from live public sites checked in December 20
 
 ## Why links break silently on multi-location sites
 
-Links rarely break on launch day. They break months later during routine changes:
+Check links after routine changes to your site or booking software:
 
-1. **Software migrations.** A group moves from Vagaro or Mindbody to Zenoti or Boulevard, updates the homepage header button, and forgets two location pages or three service pages.
-2. **New or renamed locations.** A clinic changes its location slug inside the booking platform, breaking old direct links from the website or Google Business Profile.
-3. **Copy-pasted links from email.** Someone copies a booking or financing link out of an Outlook email instead of the clean destination URL, pasting a broken safelink into the site builder.
+1. **Software migrations.** If a group moves from Vagaro or Mindbody to Zenoti or Boulevard, check whether location pages and service pages were updated along with the homepage header button.
+2. **New or renamed locations.** If a clinic changes its location slug inside the booking platform, test old direct links from the website and Google Business Profile.
+3. **Copy-pasted links from email.** Check whether a booking or financing link was copied out of an Outlook email as a safelink instead of being taken from the clean destination URL.
 
 ## Run a 10-minute booking link audit across every location
 
@@ -60,4 +60,4 @@ Book a 20-minute walkthrough. I will test your live booking links across every l
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

@@ -9,14 +9,14 @@ featured: false
 excerpt: "Bigger groups do not automatically have tighter public booking guardrails. In a live-browser check of 153 inspectable groups, 5+ location groups were less likely to show cancellation or deposit terms upfront than 2-location groups."
 ---
 
-Most owners assume that once a medspa, spa, or salon group reaches five or more locations, its public booking path gets tighter. Bigger team, better software, cleaner rules.
+You might expect a medspa, spa, or salon group with five or more locations to have a tighter public booking path. Bigger team, better software, cleaner rules.
 
-A live-browser check of 180 multi-location groups in December 2026 (157 reachable, 153 inspectable without a login wall) showed the opposite on upfront booking guardrails.
+In December 2026, I checked 180 groups drawn at random from my list of 1,340 multi-location groups in a live browser (157 reachable, 153 inspectable without a login wall). The results were the opposite on upfront booking guardrails.
 
 ```callout
 kicker: 5+ vs 2 locations
 stat: 34% vs 55%
-title: Larger groups hide more rules upfront
+title: Fewer larger groups showed rules before personal details
 Only 10 of 29 (34%) 5+ location groups displayed cancellation terms before personal details, compared with 42 of 76 (55%) 2-location groups.
 ```
 
@@ -31,23 +31,23 @@ caption: Verified live-browser check of 153 inspectable multi-location groups in
 5+ locations (N = 29) | 34 | 10 of 29
 ```
 
-Across all three size tiers, working online booking rates were similar, yet upfront policy visibility dropped steadily as location count rose:
+Across all three size tiers, working online booking rates were similar, yet the share showing cancellation terms before personal details was lower in the larger size groups:
 
 - **2-location groups (N = 76):** 55 of 76 (72%) reached a working online calendar; **42 of 76 (55%)** showed cancellation or no-show terms before personal details; **19 of 76 (25%)** stated a deposit or card-on-file requirement before personal details.
 - **3 to 4 location groups (N = 48):** 33 of 48 (69%) reached a working online calendar; **23 of 48 (48%)** showed cancellation terms before personal details; **8 of 48 (17%)** stated a deposit or card requirement upfront.
-- **5+ location groups (N = 29):** 20 of 29 (69%) reached a working online calendar; only **10 of 29 (34%)** showed cancellation terms before personal details (**19 of 29, 66% did not**); and only **3 of 29 (10%)** stated a deposit or card requirement upfront (**26 of 29, 90% did not**). Meanwhile, **9 of 29 (31%)** had no online booking calendar reached at all.
+- **5+ location groups (N = 29):** 20 of 29 (69%) reached a working online calendar; only **10 of 29 (34%)** showed cancellation terms before personal details (**19 of 29, 66% did not**); and only **3 of 29 (10%)** stated a deposit or card requirement upfront (**26 of 29, 90% did not**). Meanwhile, **9 of 29 (31%)** had no online booking reached within two clicks of the homepage.
 
-## Why guardrails slip as you add locations
+## Compare booking rules across locations
 
-When a founder runs two locations, she writes the booking copy herself and checks both location pages regularly.
+Check who writes and reviews the booking copy for each location.
 
-By five or ten locations, websites get redesigned by outside agencies, acquired clinics keep legacy pages, and booking portals are configured location by location. On live sites in December 2026:
+Also check for pages left over from website redesigns, acquired clinics, and booking portals configured location by location. On live sites in December 2026:
 
 - One 16-location dermatology group offered Book Online at some clinics while labeling another clinic "CALL TO SCHEDULE" on the exact same directory page.
-- Multiple 6-location and 10-location groups on Zenoti loaded full online service menus without showing a single cancellation window or deposit rule on public pages or pre-personal-details screens.
+- Multiple 6-location and 10-location groups on Zenoti loaded full online service menus and did not show a cancellation window or deposit rule on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
 - A 7-location medspa group told visitors on its site that every clinic answers its own phone and directed them to call to book or send a contact form.
 
-Some larger groups may still display a cancellation checkbox on the final checkout screen behind a login wall. Even then, hiding the rule until checkout leaves new clients guessing and creates inconsistent experiences across locations.
+Some larger groups may still display a cancellation checkbox on the final checkout screen behind a login wall. Even then, those groups did not show the rule before personal details.
 
 ## Audit every location side by side
 
@@ -64,4 +64,4 @@ Book a 20-minute walkthrough. I will open every location's live public booking p
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

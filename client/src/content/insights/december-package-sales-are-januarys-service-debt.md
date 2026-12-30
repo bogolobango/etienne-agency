@@ -10,17 +10,13 @@ excerpt: "December package and gift card cash is not earned profit. Until every 
 ---
 Picture looking at your bank balance on January 2.
 
-December was huge. Your locations sold holiday treatment packages, annual memberships, and bonus gift cards all month. Cash in the account looks better than it did all fall.
+Suppose December was a strong month. Your locations sold holiday treatment packages, annual memberships, and bonus gift cards, and cash in the account looks higher than it did in the fall.
 
-Then February arrives. Your injectors and estheticians are busy all week, product invoices hit on schedule, and daily cash collected at checkout drops. Half the chairs are filled with clients redeeming treatments they already paid for in December.
+Then compare that month with February. Check how many visits redeem treatments clients already paid for in December, and how much cash came in at checkout.
 
 That is the trap of prepaid sales. The cash lands in one month. The cost to deliver it lands over the next six.
 
-This week on [r/MedSpa](https://www.reddit.com/r/MedSpa/comments/1yt20s5/how_often_do_you_review_your_financials_or_books/), two operators described that exact squeeze in plain terms.
-
-One commenter wrote: "The number that burned me early on was deferred revenue from prepaid packages and memberships."
-
-Another commenter explained why it fools owners: "A big month of packages or memberships can make cash look great right now even when you still owe the treatments and product cost over the next six months."
+Compare December's cash from prepaid packages and memberships with the treatments and product cost you still owe.
 
 If your locations pushed packages, memberships, or holiday gift cards hard in December, you are carrying that service debt into Q1 right now.
 
@@ -30,7 +26,7 @@ title: Cash collected is not revenue earned
 Under standard revenue recognition rules (ASC 606), cash collected up front for prepaid packages, memberships, and gift cards is deferred revenue. It stays a liability on your books until the service is actually delivered.
 ```
 
-## Why December cash hides Q1 cost
+## Why December cash did not show the costs coming in Q1
 
 In plain English, selling a package is taking a loan from your client that you have to pay back in provider hours, room time, and consumables.
 
@@ -42,29 +38,29 @@ For multi-location owners, the distortion gets worse when one clinic sells heavi
 
 ## Low redemption is a churn warning, not free margin
 
-Some owners quietly hope clients forget to use their prepaid sessions or monthly membership credits. They treat unredeemed balances as easy margin.
+Check how you account for unredeemed prepaid sessions and monthly membership credits.
 
-In practice, low redemption is one of the earliest signs that a client is about to leave.
+Compare redemption records with renewals and cancellations at each location.
 
-A client who stops booking her prepaid sessions stops seeing results. She stops coming into the clinic. When renewal time arrives, she cancels. Worse, when a client realizes she paid for treatments she never used, she does not quietly walk away. She calls the front desk asking for a refund, demands an exception to an expiration date, or disputes the charge with her bank.
+Pull a list of clients who stopped booking their prepaid sessions and check whether they renewed. Then check your records for refund requests, expiration exceptions, and disputed charges tied to unused treatments.
 
 Even when clients do redeem, unscheduled balances create a scheduling bottleneck. If dozens of December buyers wait until spring to book at once, prepaid visits crowd out full-price new clients during your busiest weeks.
 
 Burning down owed sessions on a steady schedule protects both your calendar and your retention.
 
-## The January gift card fight is already on its way
+## Check gift card rules before January
 
-Service debt is not the only hangover from December promos. Holiday gift card rules create a predictable front-desk fight every January.
+Include holiday gift card rules in the same year-end check.
 
-In another [r/MedSpa](https://www.reddit.com/r/MedSpa/comments/1yqeckt/the_12_days_of_med_spa_christmas_as_experienced/) thread this week, a commenter described what happens as soon as the new year starts: "half those gift card buyers call in january demanding to use the promotional bonus value on neurotoxins even though the fine print clearly says services only."
+Check your January client messages and front-desk notes for questions about which treatments a gift card or promotional bonus covers.
 
-When promotional restrictions are buried in tiny print at checkout or explained differently by different clinics, your coordinators eat the anger in January. One manager holds the line. Another manager caves to avoid a bad review. Clients learn that pushing hard enough overrides the rules.
+Check whether promotional restrictions are easy to read at checkout and whether every clinic applies the same rule.
 
 Clear promo terms shown at purchase, printed on the receipt, and backed by one rule across every clinic prevent those calls before they start.
 
 ## What an outside audit can and cannot see
 
-In a live-browser check of 180 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), I can only measure what is visible on public websites and pre-checkout booking paths. Across those 153 inspectable groups, 12 groups (8%) explicitly state on live pages that clients must call to book specific services or to cancel and reschedule.
+In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), I can only measure what is visible on public websites and pre-checkout booking paths. Across those 153 inspectable groups, 12 groups (8%) explicitly state on live pages that clients must call to book specific services or to cancel and reschedule.
 
 That outside number does not tell you how much prepaid liability sits inside a group's books. Deferred revenue, unredeemed package counts, and membership credit balances live inside your booking software and accounting ledger. No outside crawl can read them for you.
 
@@ -99,4 +95,4 @@ Book a 20-minute walkthrough. I will review your live booking, policy, and follo
 
 The call is free. Fixes are paid.
 
-*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*
+*Method note: In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.*

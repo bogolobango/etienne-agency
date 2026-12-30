@@ -9,6 +9,7 @@
  */
 
 import { useState } from "react";
+import { Link } from "wouter";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
@@ -508,6 +509,19 @@ export default function Calculator() {
           </div>
         </section>
       )}
+
+      <div className="container pb-12">
+        <p className="text-sm text-muted-foreground text-center max-w-4xl mx-auto">
+          Want just your no-show rate and what it costs? Try the{" "}
+          <Link
+            href="/tools/no-show-calculator"
+            className="underline underline-offset-2 hover:text-foreground"
+          >
+            no-show calculator
+          </Link>
+          .
+        </p>
+      </div>
 
       <Footer />
     </div>

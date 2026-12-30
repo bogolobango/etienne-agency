@@ -44,14 +44,26 @@ export function trackEvent(
 }
 
 /**
- * Track page view
+ * Track page view.
+ * Vercel Analytics still receives page_view. GA4 already records page_view
+ * from gtag config, so this sends page_view_custom to avoid a duplicate hit.
  */
 export function trackPageView(pageName: string, path: string) {
-  trackEvent('page_view', {
+  const properties = {
     page_name: pageName,
     page_path: path,
     timestamp: Date.now()
-  });
+  };
+
+  if (import.meta.env.DEV) {
+    console.log('[Analytics]', 'page_view', properties);
+  }
+
+  track('page_view', properties as Record<string, string | number | boolean>);
+
+  if (typeof window !== 'undefined' && window.gtag) {
+    window.gtag('event', 'page_view_custom', properties);
+  }
 }
 
 /**

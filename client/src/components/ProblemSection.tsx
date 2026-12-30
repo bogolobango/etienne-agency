@@ -34,6 +34,8 @@ interface ComparisonStat {
   typicalDisplay?: string;
   /** Shown in place of topPerformer + unit, e.g. "under 10%". */
   topDisplay?: string;
+  /** Y-axis label for the comparison bar. Defaults to "Top performer". */
+  topLabel?: string;
   /** Optional red tint for the "typical" bar (bad number). */
   typicalIsBad: boolean;
   /** One-line description of why this gap matters. */
@@ -47,6 +49,7 @@ const stats: ComparisonStat[] = [
     topPerformer: 10,
     unit: "%",
     topDisplay: "under 10%",
+    topLabel: "Zenoti guideline",
     typicalIsBad: true,
     description: (
       <>
@@ -59,7 +62,7 @@ const stats: ComparisonStat[] = [
         >
           Zenoti's guideline calls under 10% top-performing
         </a>
-        . The biggest leak is the first rebook: 37% of them cancel.
+        . First rebooks cancel more often: 37%, in Zenoti's analysis of locations with rebooking rates above 30%.
       </>
     ),
   },
@@ -79,7 +82,7 @@ const stats: ComparisonStat[] = [
     unit: "%",
     typicalIsBad: false,
     description:
-      "Medspas rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
+      "The typical medspa rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
   },
 ];
 
@@ -108,7 +111,7 @@ export default function ProblemSection() {
         >
           <div className="space-y-5 text-base sm:text-lg text-muted-foreground leading-relaxed">
             <p>
-              Every multi-location operator we talk to already suspects where the money goes. No-shows at one location. A provider whose Tuesdays are half empty. Rebooking that died when a front desk lead left. The problem isn't awareness.
+              No-shows at one location. A provider whose Tuesdays are half empty. Rebooking that died when a front desk lead left. The problem isn't awareness.
             </p>
             <p>
               The problem is that nobody owns the fix. The deposit policy never gets written. The rebooking script never gets enforced. The number never gets checked the following Monday, so nobody knows if the fix worked, and by next quarter the leak is back and bigger.
@@ -200,7 +203,7 @@ function ComparisonCard({ stat, visible, delayMs }: ComparisonCardProps) {
   // Build the two-row dataset; bar color is keyed off the row type.
   const data = [
     { kind: "typical", label: "Typical", value: stat.typical },
-    { kind: "top", label: "Top performer", value: stat.topPerformer },
+    { kind: "top", label: stat.topLabel ?? "Top performer", value: stat.topPerformer },
   ];
 
   const typicalColor = stat.typicalIsBad ? "#FF6B6B" : "#8B92A8";

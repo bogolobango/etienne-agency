@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "../entry-prerender";
 
@@ -38,5 +40,31 @@ describe("homepage problem section claim labels", () => {
     expect(home).toContain(SOURCE_2026_PDF);
     expect(home).toContain(SOURCE_CANCELLATION_GUIDELINE);
     expect(home).toContain(SOURCE_2025_REBOOKING);
+  });
+
+  it("uses the reviewer follow-up claim labels on the homepage", () => {
+    expect(text).not.toContain("The biggest leak is the first rebook");
+    expect(text).not.toContain("Medspas rebooked 40%");
+    expect(text).not.toContain("Every multi-location operator we talk to");
+    expect(text).toContain(
+      "First rebooks cancel more often: 37%, in Zenoti's analysis of locations with rebooking rates above 30%."
+    );
+    expect(text).toContain(
+      "The typical medspa rebooked 40% of clients within 24 hours in 2024."
+    );
+
+    const source = readFileSync(
+      path.resolve(__dirname, "../components/ProblemSection.tsx"),
+      "utf8"
+    );
+    const cancellationBlock = source.slice(
+      source.indexOf('label: "Cancellation rate"'),
+      source.indexOf('label: "Staff utilization"')
+    );
+    expect(cancellationBlock).toContain('topLabel: "Zenoti guideline"');
+    expect(source).toContain('stat.topLabel ?? "Top performer"');
+    expect(source.slice(source.indexOf('label: "Staff utilization"'))).not.toContain(
+      "topLabel:"
+    );
   });
 });

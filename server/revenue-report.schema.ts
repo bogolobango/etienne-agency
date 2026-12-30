@@ -83,7 +83,7 @@ Utilization median ${BENCHMARKS.utilization.median}% is the Zenoti 2025 medspa f
 Rebooking within 24 hours ${BENCHMARKS.rebooking.median}% is the Zenoti 2024 average medspa.
 Loss is the gap to those published figures. No-show and utilization losses are
 deduplicated. Rebooking dollars use half the ticket. The 25-45% recoverable range
-and the half-ticket rebooking value are Etienne assumptions, not published figures.
+and the half-ticket rebooking value are my assumptions, not published figures.
 
 Ready to see your actual numbers from real booking data?
 Book a 20-minute call with Jim: https://calendly.com/jim-etienneagency/30min

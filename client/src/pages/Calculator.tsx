@@ -44,6 +44,12 @@ const resultOrbs: OrbConfig[] = [
 
 const fmt = formatCurrency;
 
+function parseFilledNumber(value: string): number | null {
+  if (value.trim() === "") return null;
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed : null;
+}
+
 export default function Calculator() {
   usePageView("Revenue Gap Calculator");
   useScrollTracking("Revenue Gap Calculator");
@@ -53,48 +59,70 @@ export default function Calculator() {
   const inView = true;
   const [showResults, setShowResults] = useState(false);
 
-  // Defaults are the published Zenoti medians. At those rates the gap to the median is zero.
-  const [locations, setLocations] = useState<number>(3);
-  const [monthlyAppts, setMonthlyAppts] = useState<number>(250);
-  const [avgTicket, setAvgTicket] = useState<number>(216);
-  const [noShowPct, setNoShowPct] = useState<number>(BENCHMARKS.noShow.median);
-  const [utilizationPct, setUtilizationPct] = useState<number>(BENCHMARKS.utilization.median);
-  const [rebookPct, setRebookPct] = useState<number>(BENCHMARKS.rebooking.median);
+  // Inputs start empty. Results wait until the reader enters their own numbers.
+  const [locations, setLocations] = useState("");
+  const [monthlyAppts, setMonthlyAppts] = useState("");
+  const [avgTicket, setAvgTicket] = useState("");
+  const [noShowPct, setNoShowPct] = useState("");
+  const [utilizationPct, setUtilizationPct] = useState("");
+  const [rebookPct, setRebookPct] = useState("");
 
-  // ── Leakage model (shared source of truth — client/src/lib/leakage.ts)
-  const result = computeLeakage({
-    locations,
-    monthlyApptsPerLocation: monthlyAppts,
-    avgTicket,
-    noShowPct,
-    utilizationPct,
-    rebookPct,
-  });
+  const locationCount = parseFilledNumber(locations);
+  const apptCount = parseFilledNumber(monthlyAppts);
+  const ticket = parseFilledNumber(avgTicket);
+  const noShow = parseFilledNumber(noShowPct);
+  const utilization = parseFilledNumber(utilizationPct);
+  const rebook = parseFilledNumber(rebookPct);
+  const inputsComplete =
+    locationCount !== null &&
+    apptCount !== null &&
+    ticket !== null &&
+    noShow !== null &&
+    utilization !== null &&
+    rebook !== null;
 
-  const totalRevenue = result.totalMonthlyRevenue;
-  const totalLeakage = result.totalMonthlyGap;
-  const annualLeakage = result.totalAnnualGap;
-  const noShowLoss = result.noShowLoss;
-  const utilGap = result.utilizationLoss;
-  const rebookGap = result.rebookingLoss;
-  const afterHoursLoss = result.missedCallLoss;
-  const noShowCount = Math.round(
-    locations * monthlyAppts * Math.max(0, noShowPct - BENCHMARKS.noShow.floor) / 100
-  );
-  const utilGapPct = Math.max(0, BENCHMARKS.utilization.median - utilizationPct);
-  const rebookGapPct = Math.max(0, BENCHMARKS.rebooking.median - rebookPct);
-  const recoverable = result.recoveryMonthly.expected;
-  const recoverableAnnual = result.recoveryAnnual.expected;
+  // Compute only after every field has a reader-entered number.
+  const result = inputsComplete
+    ? computeLeakage({
+        locations: locationCount,
+        monthlyApptsPerLocation: apptCount,
+        avgTicket: ticket,
+        noShowPct: noShow,
+        utilizationPct: utilization,
+        rebookPct: rebook,
+      })
+    : null;
+
+  const totalRevenue = result?.totalMonthlyRevenue ?? 0;
+  const totalLeakage = result?.totalMonthlyGap ?? 0;
+  const annualLeakage = result?.totalAnnualGap ?? 0;
+  const noShowLoss = result?.noShowLoss ?? 0;
+  const utilGap = result?.utilizationLoss ?? 0;
+  const rebookGap = result?.rebookingLoss ?? 0;
+  const afterHoursLoss = result?.missedCallLoss ?? 0;
+  const noShowCount =
+    inputsComplete && noShow !== null && locationCount !== null && apptCount !== null
+      ? Math.round(
+          locationCount * apptCount * Math.max(0, noShow - BENCHMARKS.noShow.floor) / 100
+        )
+      : 0;
+  const utilGapPct =
+    utilization !== null ? Math.max(0, BENCHMARKS.utilization.median - utilization) : 0;
+  const rebookGapPct =
+    rebook !== null ? Math.max(0, BENCHMARKS.rebooking.median - rebook) : 0;
+  const recoverable = result?.recoveryMonthly.expected ?? 0;
+  const recoverableAnnual = result?.recoveryAnnual.expected ?? 0;
 
   function handleCalculate() {
+    if (!inputsComplete || !result) return;
     setShowResults(true);
     trackFormSubmit("Revenue Gap Calculator", {
-      locations: String(locations),
-      monthly_appointments: String(monthlyAppts),
-      avg_ticket: String(avgTicket),
-      no_show_pct: String(noShowPct),
-      utilization_pct: String(utilizationPct),
-      rebook_pct: String(rebookPct),
+      locations: String(locationCount),
+      monthly_appointments: String(apptCount),
+      avg_ticket: String(ticket),
+      no_show_pct: String(noShow),
+      utilization_pct: String(utilization),
+      rebook_pct: String(rebook),
       total_monthly_gap: String(totalLeakage),
       demand_loss_source: result.demandLossSource,
     });
@@ -145,7 +173,8 @@ export default function Calculator() {
                     min={1}
                     max={100}
                     value={locations}
-                    onChange={(e) => setLocations(Math.max(1, parseInt(e.target.value) || 1))}
+                    placeholder="Locations"
+                    onChange={(e) => setLocations(e.target.value)}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
                 </div>
@@ -160,7 +189,8 @@ export default function Calculator() {
                     type="number"
                     min={1}
                     value={monthlyAppts}
-                    onChange={(e) => setMonthlyAppts(Math.max(1, parseInt(e.target.value) || 1))}
+                    placeholder="Appointments"
+                    onChange={(e) => setMonthlyAppts(e.target.value)}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
                   <p className="text-xs text-muted-foreground mt-1">Total completed + no-showed appointments</p>
@@ -176,7 +206,8 @@ export default function Calculator() {
                     type="number"
                     min={1}
                     value={avgTicket}
-                    onChange={(e) => setAvgTicket(Math.max(1, parseInt(e.target.value) || 1))}
+                    placeholder="Ticket price"
+                    onChange={(e) => setAvgTicket(e.target.value)}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
                   <p className="text-xs text-muted-foreground mt-1">Default $216 is the Zenoti 2025 medspa median ticket.</p>
@@ -185,17 +216,18 @@ export default function Calculator() {
                 {/* No-Show Rate */}
                 <div>
                   <label htmlFor="noshow-pct" className="block text-sm font-medium text-foreground mb-2">
-                    No-show rate: <span className="font-semibold text-primary">{noShowPct}%</span>
+                    No-show rate{noShowPct !== "" ? <>: <span className="font-semibold text-primary">{noShowPct}%</span></> : null}
                   </label>
                   <input
                     id="noshow-pct"
-                    type="range"
+                    type="number"
                     min={0}
                     max={40}
                     step={1}
                     value={noShowPct}
-                    onChange={(e) => setNoShowPct(parseInt(e.target.value))}
-                    className="w-full accent-primary h-2 rounded-lg cursor-pointer"
+                    placeholder="Percent"
+                    onChange={(e) => setNoShowPct(e.target.value)}
+                    className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>0%</span>
@@ -207,17 +239,18 @@ export default function Calculator() {
                 {/* Utilization Rate */}
                 <div>
                   <label htmlFor="util-pct" className="block text-sm font-medium text-foreground mb-2">
-                    Room/provider utilization: <span className="font-semibold text-primary">{utilizationPct}%</span>
+                    Room/provider utilization{utilizationPct !== "" ? <>: <span className="font-semibold text-primary">{utilizationPct}%</span></> : null}
                   </label>
                   <input
                     id="util-pct"
-                    type="range"
+                    type="number"
                     min={30}
                     max={85}
                     step={1}
                     value={utilizationPct}
-                    onChange={(e) => setUtilizationPct(parseInt(e.target.value))}
-                    className="w-full accent-primary h-2 rounded-lg cursor-pointer"
+                    placeholder="Percent"
+                    onChange={(e) => setUtilizationPct(e.target.value)}
+                    className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>30%</span>
@@ -229,17 +262,18 @@ export default function Calculator() {
                 {/* Rebooking Rate */}
                 <div>
                   <label htmlFor="rebook-pct" className="block text-sm font-medium text-foreground mb-2">
-                    Rebooking rate: <span className="font-semibold text-primary">{rebookPct}%</span>
+                    Rebooking rate{rebookPct !== "" ? <>: <span className="font-semibold text-primary">{rebookPct}%</span></> : null}
                   </label>
                   <input
                     id="rebook-pct"
-                    type="range"
+                    type="number"
                     min={20}
                     max={80}
                     step={1}
                     value={rebookPct}
-                    onChange={(e) => setRebookPct(parseInt(e.target.value))}
-                    className="w-full accent-primary h-2 rounded-lg cursor-pointer"
+                    placeholder="Percent"
+                    onChange={(e) => setRebookPct(e.target.value)}
+                    className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>20%</span>
@@ -250,6 +284,7 @@ export default function Calculator() {
 
                 <Button
                   onClick={handleCalculate}
+                  disabled={!inputsComplete}
                   className="w-full rounded-full py-6 h-auto text-base font-semibold bg-primary text-primary-foreground hover:bg-[#00BF99] shadow-lg shadow-primary/25 btn-primary-pill"
                 >
                   Calculate My Revenue Gap
@@ -262,7 +297,7 @@ export default function Calculator() {
       </section>
 
       {/* Results */}
-      {showResults && (
+      {showResults && result && (
         <section id="results" className="relative py-16 md:py-24 section-gradient-alt overflow-hidden">
           <GradientOrbs orbs={resultOrbs} />
           <div className="container relative z-10">
@@ -275,7 +310,7 @@ export default function Calculator() {
                   on the table.
                 </h2>
                 <p className="text-muted-foreground text-lg">
-                  That's <span className="font-semibold text-foreground">{fmt(annualLeakage)}/year</span> across your {locations} location{locations !== 1 ? "s" : ""}.
+                  That's <span className="font-semibold text-foreground">{fmt(annualLeakage)}/year</span> across your {locationCount} location{locationCount !== 1 ? "s" : ""}.
                 </p>
               </div>
 

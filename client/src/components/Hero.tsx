@@ -110,11 +110,6 @@ export default function Hero() {
           }`}
           style={{ transitionDelay: `${HERO_STAGGER_MS[2]}ms` }}
         >
-          <Link href="/sample-audit">
-            <span className="text-sm text-white/60 hover:text-white underline-offset-4 hover:underline cursor-pointer">
-              See what a Leakage Map looks like
-            </span>
-          </Link>
           <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs text-white/40 mt-8">
             <span>Exit-ready operations for multi-location med spas</span>
             <span className="hidden sm:inline">&middot;</span>

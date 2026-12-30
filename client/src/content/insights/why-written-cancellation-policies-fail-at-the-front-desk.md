@@ -1,12 +1,12 @@
 ---
 title: "Why Your Written Cancellation Policy Still Loses Fees at the Front Desk"
-description: "In a live-browser check of 153 inspectable multi-location groups, 123 (80%) state no deposit or card requirement upfront."
+description: "Find your written cancellation policy and check whether your booking path shows it before personal details. Three groups explicitly tell clients on public pages to call the front desk to cancel or reschedule."
 slug: why-written-cancellation-policies-fail-at-the-front-desk
 date: 2026-12-21
 category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "123 of 153 inspectable multi-location groups (80%) did not state a deposit or card requirement upfront."
+excerpt: "Check whether your booking path shows your written cancellation policy before personal details. In a live-browser check of 153 inspectable groups, 3 explicitly tell clients to call the front desk to cancel or reschedule."
 ---
 
 Find your written cancellation policy. Note where the 24-hour or 48-hour rule sits, such as a policies page or a PDF.
@@ -15,21 +15,21 @@ Then pull your records for recent late cancellations and check which fees were c
 
 Check whether your booking path shows that written policy before personal details.
 
-In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **123 of 153 (80%)** stated no deposit or credit card on file requirement before personal details. Only **30 of 153 (20%)** stated upfront that a deposit or card on file is required.
+In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **3 of 153 (2%)** explicitly required clients to call the front desk to cancel or reschedule.
 
 ```callout
-kicker: 123 of 153
-stat: 80%
-title: Four in five state no deposit or card rule upfront
-123 of 153 inspectable groups (80%) state no deposit or card requirement upfront.
+kicker: 153 inspectable groups
+stat: 3 of 153 (2%)
+title: Phone-only cancellation rules
+Three groups explicitly tell clients on public pages to call the front desk to cancel or reschedule, even though they already run online booking software.
 ```
 
 ## Four policy gaps to check
 
 1. **Cancellation terms not shown before personal details.** Check whether your own booking path shows your cancellation window and fee before a client enters personal details.
-2. **No upfront deposit or card expectation (123 of 153).** Check whether your own site states on the homepage, the booking path within two clicks, or any policy page linked from them before personal details that a card on file or deposit is required.
+2. **No upfront deposit or card expectation.** Check whether your own site states on the homepage, the booking path within two clicks, or any policy page linked from them before personal details that a card on file or deposit is required.
 3. **Phone-only cancellation rules (3 of 153).** Three groups explicitly tell clients on public pages to call the front desk to cancel or reschedule, even though they already run online booking software. If cancelling at your locations requires a daytime phone call, check how much notice clients give.
-4. **Inconsistent visibility as groups grow.** In the December 2026 check, **19 of 76** 2-location groups (25%) stated a deposit or card-on-file requirement before personal details, compared with only **3 of 29** 5+ location groups (10%).
+4. **Inconsistent visibility as groups grow.** Check whether every location displays the same notice window and fee structure.
 
 ## What clear policies looked like on live sites
 

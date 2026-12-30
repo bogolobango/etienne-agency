@@ -12,7 +12,7 @@ export function walkthroughUrl(placement: "article" | "sidebar"): string {
 
 const CTA_HEADING = "Book a 20-minute walkthrough";
 const CTA_BODY =
-  "I'll check your booking and follow-up across your locations against these five leaks and show you what I'd fix. The call is free. Fixes are paid.";
+  "I'll check your booking and follow-up across your locations against these four leaks and show you what I'd fix. The call is free. Fixes are paid.";
 const CTA_TEXT = "Book the 20-minute call";
 
 export function AuditCallCta({ placement }: { placement: "article" | "sidebar" }) {

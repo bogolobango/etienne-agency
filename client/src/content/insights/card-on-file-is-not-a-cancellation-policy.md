@@ -1,12 +1,12 @@
 ---
 title: "A Card on File Is Not a Cancellation Policy"
-description: "In a live-browser check of 153 inspectable multi-location groups, 123 (80%) stated no deposit or card requirement upfront."
+description: "A card on file only works when it is paired with clear, upfront cancellation and deposit terms that a client sees and accepts before booking."
 slug: card-on-file-is-not-a-cancellation-policy
 date: 2026-12-28
 category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "Putting a card on file at checkout does not stop no-shows if clients never see your cancellation window or fee rule before committing. In a live-browser check of 153 groups, 123 (80%) did not state a deposit or card requirement upfront."
+excerpt: "Putting a card on file at checkout does not stop no-shows if clients never see your cancellation window or fee rule before committing."
 ---
 
 Start with a question for yourself: do you rely on keeping a card on file to prevent no-shows?
@@ -16,21 +16,17 @@ Then check your records for missed visits. Look for declined cards, disputed cha
 A card on file only works when it is paired with clear, upfront cancellation and deposit terms that a client sees and accepts before booking.
 
 ```callout
-kicker: 153 inspectable groups
-stat: 123 of 153 (80%)
-title: Four in five state no deposit or card rule upfront
-123 of 153 inspectable multi-location groups stated no deposit or card requirement upfront.
+kicker: Live policy page
+stat: 48 hours
+title: One salon pairs its card rule with a cancellation notice
+One 2-location salon and medi-spa on Meevo states upfront on its policies page that a credit card is required to schedule all appointments and requires 48 hours of notice to reschedule or cancel.
 ```
 
 ## What a live-browser check of 153 groups showed
 
-In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall. The deposit count stood out immediately.
+In December 2026, I used a live browser to check 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons. 157 sites were reachable and 153 loaded booking paths without a login wall.
 
-**123 of 153 inspectable groups (80%)** did not state on the homepage, the booking path within two clicks, or any policy page linked from them before personal details that a deposit or credit card on file is required. Only **30 of 153 (20%)** stated a deposit or card requirement upfront (and only **3 of 29, 10%** among 5+ location groups).
-
-Paying for top booking software does not solve this automatically. Across the **32 inspectable groups** running Zenoti, Boulevard, or Mangomint, all 32 had working online calendars, yet **26 of 32 (81%)** stated no deposit or card requirement upfront.
-
-Some of those groups may still ask for a card at the final checkout screen behind a sign-in or personal-data wall. Even then, waiting until the final step turns a normal business policy into checkout friction and leaves clients unclear on the rules.
+Across the **32 inspectable groups** running Zenoti, Boulevard, or Mangomint, all 32 had working online calendars.
 
 ## What clear upfront rules looked like on live pages
 
@@ -39,7 +35,6 @@ Every example below came from a live public page in the December 2026 check. No 
 - One 2-location salon and medi-spa on Meevo states upfront on its policies page that a credit card is required to schedule all appointments and requires 48 hours of notice to reschedule or cancel.
 - One 2-location medspa on Nextech states clearly that a valid credit or debit card must remain on file to secure appointments and may be charged for missed visits.
 - One 2-location waxing group on Mindbody states plainly that a valid credit card is required to secure appointments and that cancellations within 24 hours incur a fee.
-- By contrast, multiple 6-location and 10-location groups on Zenoti loaded full service menus with no deposit rule visible on the homepage, the booking path within two clicks, or any policy page linked from them before personal details.
 
 ## How to make your policy enforceable without constant fights
 

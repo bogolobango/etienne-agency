@@ -20,6 +20,8 @@
     }
   ],
   "redirects": [
+    { "source": "/insights/five-location-groups-leak-more-public-booking-path", "destination": "/insights", "permanent": false },
+    { "source": "/insights/five-location-groups-leak-more-public-booking-path/", "destination": "/insights", "permanent": false },
     { "source": "/blog", "destination": "/insights", "permanent": true },
     { "source": "/blog/", "destination": "/insights", "permanent": true },
     { "source": "/industries", "destination": "/med-spas", "permanent": true },

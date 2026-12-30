@@ -1,6 +1,6 @@
 ---
 title: "How to Close Public Booking Path Leaks Without Buying New Software"
-description: "Across 153 inspectable multi-location groups checked in a live browser, 80% stated no deposit rule upfront, 51% did not show cancellation terms before personal details, and 29% did not reach a working online calendar within two clicks. Here is how to fix those leaks with the stack you already own."
+description: "Across 153 inspectable multi-location groups checked in a live browser, 80% stated no deposit rule upfront, and 29% did not reach a working online calendar within two clicks. Here is how to fix those leaks with the stack you already own."
 slug: close-public-booking-waitlist-leaks-without-new-software
 date: 2026-12-26
 category: Operations
@@ -13,7 +13,7 @@ When bookings feel soft or no-shows creep up, check your public booking path bef
 
 Look at the booking buttons and at the terms shown before checkout.
 
-In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **123 of 153 (80%)** stated no deposit or card-on-file requirement before personal details, **78 of 153 (51%)** showed no cancellation terms before personal details, **45 of 153 (29%)** did not reach a working online booking calendar within two clicks, **12 of 153 (8%)** explicitly required phone calls for some services or for cancelling, and **3 of 153 (2%)** had verified broken booking links.
+In a live-browser check of 180 groups drawn at random from my list of 1,340 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **123 of 153 (80%)** stated no deposit or card-on-file requirement before personal details, **45 of 153 (29%)** did not reach a working online booking calendar within two clicks, **12 of 153 (8%)** explicitly required phone calls for some services or for cancelling, and **3 of 153 (2%)** had verified broken booking links.
 
 None of those gaps require buying new software to close.
 
@@ -26,7 +26,7 @@ Check for policies that were not shown before personal details, calendar links, 
 
 ## Fix 1: Put cancellation and deposit terms in front of checkout
 
-Across the 153 inspectable groups, **78 (51%)** showed no cancellation or no-show terms before personal details, and **123 (80%)** stated no deposit or card-on-file requirement upfront. Even among 32 groups running Zenoti, Boulevard, or Mangomint, **9 of 32 (28%)** showed no pre-personal-details cancellation terms and **26 of 32 (81%)** stated no upfront deposit or card rule.
+Across the 153 inspectable groups, **123 (80%)** stated no deposit or card-on-file requirement upfront. Even among 32 groups running Zenoti, Boulevard, or Mangomint, **26 of 32 (81%)** stated no upfront deposit or card rule.
 
 What to change:
 

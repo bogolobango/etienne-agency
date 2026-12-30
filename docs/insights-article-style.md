@@ -6,9 +6,9 @@ Every future Etienne Insights article follows the style of the approved booking-
 
 ## Required elements
 
-1. **Title.** Speak to a loss the owner cares about, such as lost clients or bookings. Cite proof from the audits, for example a count like "78 of 153 Groups". Never make a dollar claim the evidence does not support.
+1. **Title.** Speak to a loss the owner cares about, such as lost clients or bookings. Cite proof from the audits, for example a count like "108 of 153 Groups". Never make a dollar claim the evidence does not support.
 2. **Opening.** Put the owner in a new client's situation, for example a new client on the site at 9 PM. Give the strongest verified finding early. Tell the owner the problem may be on their own site today.
-3. **Cut the research-report material.** Leave out methodology digressions, comparisons with other benchmarks, warnings about adding percentages, exact decimal shares (use counts like 78 of 153, or rounded shares like about 51%), and charts that do not help the owner decide, such as a booking platform chart.
+3. **Cut the research-report material.** Leave out methodology digressions, comparisons with other benchmarks, warnings about adding percentages, exact decimal shares (use counts like 108 of 153, or rounded shares like about 71%), and charts that do not help the owner decide, such as a booking platform chart.
 4. **Headings.** Use plain headings in the owner's language.
 5. **Cost in plain terms.** Tie each problem to lost bookings, no-shows, missed rebookings, or front-desk work.
 6. **Examples.** Use anonymized examples taken from live pages.

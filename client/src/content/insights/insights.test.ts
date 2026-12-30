@@ -104,35 +104,33 @@ describe("flagship insight post", () => {
   const post = getInsight("six-operational-leaks");
 
   it("loads the benchmark article as the featured flagship", () => {
-    expect(getAllInsights()).toHaveLength(17);
+    expect(getAllInsights()).toHaveLength(16);
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);
     expect(post?.title).toBe(
-      "Five Places Your Locations Are Quietly Losing Bookings (Live Browser Check of 153 Groups)"
+      "Four Places Your Locations Are Quietly Losing Bookings (Live Browser Check of 153 Groups)"
     );
     expect(post?.description.startsWith("I checked 180")).toBe(true);
     expect(post?.readTime).toMatch(/^\d+ min read$/);
   });
 
-  it("keeps the five leak rates on the chart and in the table of contents", () => {
+  it("keeps the four leak rates on the chart and in the table of contents", () => {
     const chart = post?.blocks.find((block) => block.type === "chart");
     expect(chart?.type === "chart" && chart.points.map((point) => point.value)).toEqual([
-      80, 29, 8, 3, 2,
+      29, 8, 3, 2,
     ]);
     expect(chart?.type === "chart" && chart.points.map((point) => point.detail)).toEqual([
-      "123 of 153",
       "45 of 153",
       "12 of 153",
       "5 of 153",
       "3 of 153",
     ]);
     expect(post?.toc.map((item) => item.text)).toEqual([
-      "The five public leaks across 153 groups",
-      "1. No deposit or card requirement stated before personal details: 123 of 153 groups (80%)",
-      "2. No working online booking calendar reached: 45 of 153 groups (29%)",
-      "3. Phone-only rules for some services or for cancelling: 12 of 153 groups (8%)",
-      "4. Static appointment request form instead of a live calendar: 5 of 153 groups (3%)",
-      "5. Verified broken booking or request links: 3 of 153 groups (2%)",
+      "The four public leaks across 153 groups",
+      "1. No working online booking calendar reached: 45 of 153 groups (29%)",
+      "2. Phone-only rules for some services or for cancelling: 12 of 153 groups (8%)",
+      "3. Static appointment request form instead of a live calendar: 5 of 153 groups (3%)",
+      "4. Verified broken booking or request links: 3 of 153 groups (2%)",
       "Why this adds up across locations",
       "Check your own locations",
       "See what a new client sees across your locations",
@@ -201,13 +199,13 @@ describe("insights routes and prerender", () => {
   it("prerenders the index, the flagship article, and the /blog redirect", () => {
     const index = render("/insights");
     expect(index).toContain("What I found in the audits");
-    expect(index).toContain("Five Places Your Locations Are Quietly Losing Bookings");
+    expect(index).toContain("Four Places Your Locations Are Quietly Losing Bookings");
     expect(index).toContain("Making Clients Call to Book or Reschedule");
     expect(index).toContain('"@type":"Article"');
 
     const article = render("/insights/six-operational-leaks");
-    expect(article).toContain("123 of 153");
-    expect(article).toContain("No deposit or card stated pre-PII");
+    expect(article).toContain("45 of 153");
+    expect(article).toContain("Phone-only rules for some visits");
     expect(article).toContain("Self-audit checklist");
     expect(article).toContain("Book a 20-minute walkthrough");
     expect(article).toContain("Book the 20-minute call");

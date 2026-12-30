@@ -1,6 +1,6 @@
 ---
 title: "Why Your Booking Page Is Quietly Losing Clients (Live Browser Check of 153 Groups)"
-description: "I checked 180 multi-location medspa, spa, and salon sites in a live browser (153 inspectable). 29% did not reach a working online calendar within two clicks, and 80% stated no deposit rule upfront."
+description: "I checked 180 multi-location medspa, spa, and salon sites in a live browser (153 inspectable). 29% did not reach a working online calendar within two clicks."
 slug: booking-page-losing-clients
 date: 2026-12-21
 category: Benchmarks
@@ -40,14 +40,11 @@ Broken booking link | 2 | 3 of 153
 4. **Verified broken booking or request links: 3 of 153 (2%).** Dead 404 pages, HTTP 400 safelinks, or malformed URLs (`https://req/`) returned an error when I clicked them.
 5. **Mandatory login wall before booking UI: 4 of 157 reachable sites (3%).** New clients were asked to sign in before seeing services or open times.
 
-## Some booking pages did not show deposit rules before personal details
+## Some groups explicitly required a phone call
 
 Reaching a live calendar is only half the job. Across the same 153 inspectable groups:
 
-- **123 of 153 (80%)** stated no deposit or credit card on file requirement before personal details.
 - **12 of 153 (8%)** explicitly stated on live pages that clients must call to book specific services, providers, or locations (9 of 153), or to cancel and reschedule (3 of 153).
-
-Some sites that show no deposit or card rule upfront may still display one at final checkout after sign-in or personal-data entry. Even when they do, those pages did not show the rules earlier in the booking path.
 
 ## Check your own booking page in five minutes
 

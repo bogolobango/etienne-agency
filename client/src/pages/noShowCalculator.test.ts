@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { render } from "../entry-prerender";
-import { EMPTY_INPUTS, canCalculate, computeNoShow, roundDollars, roundRatePercent, toAnnual, toMonthly, type NoShowInputs } from "./NoShowCalculator";
+import { EMPTY_INPUTS, canCalculate, computeNoShow, formatDollars, roundDollars, roundRatePercent, toAnnual, toMonthly, type NoShowInputs } from "./NoShowCalculator";
 
 const root = path.resolve(__dirname, "../../..");
 const filled = (overrides: Partial<NoShowInputs> = {}): NoShowInputs => ({
@@ -84,5 +84,23 @@ describe("no-show calculator publishing and analytics", () => {
     const call = source.match(/trackEvent\("no_show_calculator_calculate"[^)]*\)/);
     expect(call?.[0]).toBe('trackEvent("no_show_calculator_calculate" as AnalyticsEvent)');
     expect(call?.[0]).not.toMatch(/appointments|no_shows|avg_ticket|late_cancels|fees_collected/);
+  });
+  it("formats dollar amounts with thousands separators after rounding", () => {
+    expect(formatDollars(12500)).toBe("12,500");
+    expect(formatDollars(12500.4)).toBe("12,500");
+    expect(formatDollars(12500.6)).toBe("12,501");
+    expect(formatDollars(500)).toBe("500");
+    const source = readFileSync(path.join(root, "client/src/pages/NoShowCalculator.tsx"), "utf8");
+    expect(source).toContain('toLocaleString("en-US")');
+    expect(source).toContain("formatDollars(result.gross_missed_revenue_monthly)");
+    expect(source).toContain("formatDollars(result.gross_missed_revenue_annual)");
+    expect(source).toContain("formatDollars(result.fees_collected)");
+    expect(source).toContain("formatDollars(result.net_missed_revenue_annual)");
+  });
+  it("clears the shown result when any input or the period changes", () => {
+    const source = readFileSync(path.join(root, "client/src/pages/NoShowCalculator.tsx"), "utf8");
+    expect(source).toMatch(/const setField = \(key: keyof NoShowInputs, value: string\) => \{\s*setInputs\(\(prev\) => \(\{ \.\.\.prev, \[key\]: value \}\)\);\s*setResult\(null\);\s*\};/);
+    expect(source).toContain('onChange={(e) => setField(id, e.target.value)}');
+    expect(source).toContain('onChange={(e) => setField("period", e.target.value)}');
   });
 });

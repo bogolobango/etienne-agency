@@ -71,6 +71,7 @@ export function canCalculate(inputs: NoShowInputs): boolean {
 
 export function roundRatePercent(ratio: number): number { return Math.round(ratio * 1000) / 10; }
 export function roundDollars(amount: number): number { return Math.round(amount); }
+export function formatDollars(amount: number): string { return roundDollars(amount).toLocaleString("en-US"); }
 export function toMonthly(amount: number, period: Period): number {
   if (period === "week") return (amount * 52) / 12;
   if (period === "month") return amount;
@@ -123,7 +124,10 @@ export default function NoShowCalculator() {
   const [inputs, setInputs] = useState<NoShowInputs>(EMPTY_INPUTS);
   const [result, setResult] = useState<NoShowResult | null>(null);
   const ready = canCalculate(inputs);
-  const setField = (key: keyof NoShowInputs, value: string) => setInputs((prev) => ({ ...prev, [key]: value }));
+  const setField = (key: keyof NoShowInputs, value: string) => {
+    setInputs((prev) => ({ ...prev, [key]: value }));
+    setResult(null);
+  };
 
   function handleCalculate() {
     const next = computeNoShow(inputs);
@@ -169,8 +173,8 @@ export default function NoShowCalculator() {
           <div className="container relative z-10"><div className="max-w-3xl mx-auto space-y-4">
             <p className="text-lg text-foreground">Your no-show rate is {roundRatePercent(result.no_show_rate).toFixed(1)}%.</p>
             {result.late_cancels_entered && <p className="text-lg text-foreground">Counting unfilled late cancellations, {roundRatePercent(result.missed_rate).toFixed(1)}% of your booked appointments ended with an empty chair.</p>}
-            <p className="text-lg text-foreground">Those missed visits are worth about ${roundDollars(result.gross_missed_revenue_monthly)} a month, or ${roundDollars(result.gross_missed_revenue_annual)} a year, at your average ticket.</p>
-            {result.fees_entered && result.fee_recovery_share !== null && <p className="text-lg text-foreground">You collected ${roundDollars(result.fees_collected)} in fees for the period, which covers {roundRatePercent(result.fee_recovery_share).toFixed(1)}% of that. The rest, about ${roundDollars(result.net_missed_revenue_annual)} a year, is gone.</p>}
+            <p className="text-lg text-foreground">Those missed visits are worth about ${formatDollars(result.gross_missed_revenue_monthly)} a month, or ${formatDollars(result.gross_missed_revenue_annual)} a year, at your average ticket.</p>
+            {result.fees_entered && result.fee_recovery_share !== null && <p className="text-lg text-foreground">You collected ${formatDollars(result.fees_collected)} in fees for the period, which covers {roundRatePercent(result.fee_recovery_share).toFixed(1)}% of that. The rest, about ${formatDollars(result.net_missed_revenue_annual)} a year, is gone.</p>}
             <p className="text-lg text-foreground">That is your number, built from your data. No averages, no guesses.</p>
             <p className="text-sm text-muted-foreground">This counts only the service revenue on the missed visits. It does not include retail, rebooking, or the provider time you paid for anyway.</p>
             <div className="pt-8 text-center">

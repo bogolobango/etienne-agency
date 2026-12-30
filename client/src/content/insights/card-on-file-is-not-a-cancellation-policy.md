@@ -59,6 +59,8 @@ Every example below came from a live public page in the December 2026 check. No 
 - Can clients reschedule online inside your allowed window without calling the front desk?
 ```
 
+If you want to put a dollar figure on your own no-shows, I built a [no-show calculator](/tools/no-show-calculator) that runs on the numbers you enter.
+
 ## See where your booking guardrails are missing
 
 Book a 20-minute walkthrough. I will open your live public booking path across every location on the call and show you where policy and deposit gaps leave your schedule exposed.

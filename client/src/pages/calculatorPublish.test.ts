@@ -64,5 +64,6 @@ describe("calculator publish routes", () => {
     expect(source).not.toContain("useState<number>(BENCHMARKS.noShow.median)");
     expect(source).not.toContain("useState<number>(BENCHMARKS.utilization.median)");
     expect(source).not.toContain("useState<number>(BENCHMARKS.rebooking.median)");
+    expect(source).not.toContain("Default $216");
   });
 });

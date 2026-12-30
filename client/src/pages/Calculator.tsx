@@ -210,7 +210,6 @@ export default function Calculator() {
                     onChange={(e) => setAvgTicket(e.target.value)}
                     className="w-full px-4 py-3 rounded-lg border border-border bg-background text-base text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors"
                   />
-                  <p className="text-xs text-muted-foreground mt-1">Default $216 is the Zenoti 2025 medspa median ticket.</p>
                 </div>
 
                 {/* No-Show Rate */}

@@ -1,6 +1,6 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { Route, Switch } from "wouter";
+import { Redirect, Route, Switch } from "wouter";
 import { lazy, Suspense } from "react";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
@@ -40,7 +40,9 @@ function Router() {
         <Route path={"/"} component={Home} />
         <Route path={"/how-it-works"} component={HowItWorks} />
         <Route path="/med-spas" component={Industries} />
-        <Route path="/industries" component={Industries} />
+        <Route path="/industries">
+          <Redirect to="/med-spas" />
+        </Route>
         <Route path="/about" component={About} />
         <Route path="/calculator" component={Calculator} />
         <Route path="/contact" component={Contact} />

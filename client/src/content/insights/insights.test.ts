@@ -34,7 +34,7 @@ Body copy.
 ### Nested point
 
 \`\`\`callout
-kicker: 72 of 154
+kicker: 47 of 100
 stat: 47%
 title: Phone path
 Still on the phone.
@@ -44,8 +44,8 @@ Still on the phone.
 type: horizontal-bar
 title: Sample rates
 caption: Rounded shares.
-Phone-only booking | 47 | 72 of 154
-Broken booking links | 13 | 20 of 154
+Phone-only booking | 47 | 47 of 100
+Broken booking links | 13 | 13 of 100
 \`\`\`
 
 \`\`\`checklist
@@ -78,7 +78,7 @@ describe("insights markdown parser", () => {
   it("parses callouts, charts, and checklists", () => {
     const callout = post.blocks.find((block) => block.type === "callout");
     expect(callout).toMatchObject({
-      kicker: "72 of 154",
+      kicker: "47 of 100",
       stat: "47%",
       title: "Phone path",
     });
@@ -87,8 +87,8 @@ describe("insights markdown parser", () => {
       chartType: "horizontal-bar",
       title: "Sample rates",
       points: [
-        { label: "Phone-only booking", value: 47, detail: "72 of 154" },
-        { label: "Broken booking links", value: 13, detail: "20 of 154" },
+        { label: "Phone-only booking", value: 47, detail: "47 of 100" },
+        { label: "Broken booking links", value: 13, detail: "13 of 100" },
       ],
     });
     const checklist = post.blocks.find((block) => block.type === "checklist");
@@ -103,7 +103,7 @@ describe("insights markdown parser", () => {
 describe("flagship insight post", () => {
   const post = getInsight("six-operational-leaks");
 
-  it("loads the 154-group benchmark as the featured flagship", () => {
+  it("loads the benchmark article as the featured flagship", () => {
     expect(getAllInsights()).toHaveLength(17);
     expect(getFlagshipInsight()?.slug).toBe("six-operational-leaks");
     expect(post?.featured).toBe(true);

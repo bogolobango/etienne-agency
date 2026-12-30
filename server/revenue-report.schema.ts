@@ -77,13 +77,13 @@ Top losses:
     result.demandLossSource === "utilization" ? result.utilizationLoss : result.noShowLoss
   )}
   Rebooking gap:       ${formatCurrency(result.rebookingLoss)}
-  Missed-call loss:    ${formatCurrency(result.missedCallLoss)}
 
-Methodology: No-show median ${BENCHMARKS.noShow.median}% and utilization
-median ${BENCHMARKS.utilization.median}% are Zenoti 2025 medspa figures.
-Rebooking within 24 hours median ${BENCHMARKS.rebooking.median}% is Zenoti 2024.
-Loss is the gap to those medians. No-show and utilization losses are
-deduplicated. Missed-call dollars use a Marchex figure, not a Zenoti median.
+Methodology: No-show ${BENCHMARKS.noShow.floor}% is the Zenoti 2025 medspa no-show rate.
+Utilization median ${BENCHMARKS.utilization.median}% is the Zenoti 2025 medspa figure.
+Rebooking within 24 hours ${BENCHMARKS.rebooking.median}% is the Zenoti 2024 average medspa.
+Loss is the gap to those published figures. No-show and utilization losses are
+deduplicated. Rebooking dollars use half the ticket. The 25-45% recoverable range
+and the half-ticket rebooking value are Etienne assumptions, not published figures.
 
 Ready to see your actual numbers from real booking data?
 Book a 20-minute call with Jim: https://calendly.com/jim-etienneagency/30min
@@ -163,7 +163,7 @@ The Etienne team
             <p style="margin: 2px 0 0 0; color: #4A5568; font-size: 12px;">
               ${result.demandLossSource === "utilization"
                 ? `Below the ${BENCHMARKS.utilization.median}% Zenoti 2025 median`
-                : `Above the ${BENCHMARKS.noShow.floor}% Zenoti 2025 median`}
+                : `Above the ${BENCHMARKS.noShow.floor}% Zenoti 2025 medspa no-show rate`}
             </p>
           </td>
           <td style="padding: 12px 16px; background: #F8FAFC; border-radius: 8px 8px 0 0; border: 1px solid #E2E4EA; border-bottom: none; text-align: right; font-family: Georgia, serif; font-size: 18px; color: #0A0F1C; font-weight: 700; vertical-align: middle;">
@@ -173,21 +173,12 @@ The Etienne team
           </td>
         </tr>
         <tr>
-          <td style="padding: 12px 16px; background: #F8FAFC; border-left: 1px solid #E2E4EA; border-right: 1px solid #E2E4EA; border-bottom: none;">
-            <p style="margin: 0; color: #0A0F1C; font-size: 14px; font-weight: 600;">Rebooking gap</p>
-            <p style="margin: 2px 0 0 0; color: #4A5568; font-size: 12px;">Below the ${BENCHMARKS.rebooking.median}% Zenoti 2024 median</p>
-          </td>
-          <td style="padding: 12px 16px; background: #F8FAFC; border-right: 1px solid #E2E4EA; border-bottom: none; text-align: right; font-family: Georgia, serif; font-size: 18px; color: #0A0F1C; font-weight: 700; vertical-align: middle;">
-            ${formatCurrency(result.rebookingLoss)}
-          </td>
-        </tr>
-        <tr>
           <td style="padding: 12px 16px; background: #F8FAFC; border-radius: 0 0 8px 8px; border: 1px solid #E2E4EA; border-top: none;">
-            <p style="margin: 0; color: #0A0F1C; font-size: 14px; font-weight: 600;">Missed-call loss</p>
-            <p style="margin: 2px 0 0 0; color: #4A5568; font-size: 12px;">Missed calls (Marchex). Not a Zenoti median.</p>
+            <p style="margin: 0; color: #0A0F1C; font-size: 14px; font-weight: 600;">Rebooking gap</p>
+            <p style="margin: 2px 0 0 0; color: #4A5568; font-size: 12px;">Below the ${BENCHMARKS.rebooking.median}% Zenoti 2024 average medspa. Valued at half the ticket. My assumption, not a published figure.</p>
           </td>
           <td style="padding: 12px 16px; background: #F8FAFC; border-radius: 0 0 8px 8px; border: 1px solid #E2E4EA; border-top: none; text-align: right; font-family: Georgia, serif; font-size: 18px; color: #0A0F1C; font-weight: 700; vertical-align: middle;">
-            ${formatCurrency(result.missedCallLoss)}
+            ${formatCurrency(result.rebookingLoss)}
           </td>
         </tr>
       </table>
@@ -198,7 +189,7 @@ The Etienne team
     <!-- CTA -->
     <div style="background: #ffffff; padding: 8px 28px 32px 28px; border-left: 1px solid #E2E4EA; border-right: 1px solid #E2E4EA; border-bottom: 1px solid #E2E4EA; border-radius: 0 0 16px 16px; text-align: center;">
       <p style="margin: 16px 0 20px 0; color: #4A5568; font-size: 15px; line-height: 1.6;">
-        This uses Zenoti medspa medians for no-show, utilization, and rebooking within 24 hours. Want to see your <strong style="color: #0A0F1C;">actual</strong> numbers from real booking data?
+        This uses the Zenoti 2025 medspa no-show rate, the Zenoti 2025 utilization median, and the Zenoti 2024 average medspa rebooking within 24 hours. Want to see your <strong style="color: #0A0F1C;">actual</strong> numbers from real booking data?
       </p>
       <a href="https://calendly.com/jim-etienneagency/30min" style="display: inline-block; background: #00D4AA; color: #0A0F1C; padding: 14px 28px; border-radius: 9999px; text-decoration: none; font-weight: 700; font-size: 15px; box-shadow: 0 4px 14px rgba(0,212,170,0.3);">
         Book a 20-min call with Jim →
@@ -210,9 +201,10 @@ The Etienne team
 
     <!-- Methodology footer -->
     <p style="margin: 20px 0 0 0; padding: 0 4px; color: #9CA3AF; font-size: 11px; line-height: 1.6; text-align: center;">
-      No-show and utilization medians are Zenoti 2025. Rebooking within 24 hours is the Zenoti 2024 median.
-      Missed-call dollars use a Marchex figure, not a Zenoti median. No-show and utilization losses are deduplicated.
-      Recovery range reflects 25-45% of total addressable gap.
+      No-show is the Zenoti 2025 medspa no-show rate. Utilization is the Zenoti 2025 median. Rebooking within 24 hours is the Zenoti 2024 average medspa.
+      No-show and utilization losses are deduplicated.
+      Recovery range reflects 25-45% of total addressable gap. My assumption, not a published figure.
+      Rebooking dollars use half the ticket. My assumption, not a published figure.
     </p>
     <p style="margin: 12px 0 0 0; color: #9CA3AF; font-size: 11px; text-align: center;">
       Etienne Agency · <a href="https://etienneagency.com" style="color: #00D4AA; text-decoration: none;">etienneagency.com</a>

@@ -17,7 +17,6 @@ import {
   DollarSign,
   TrendingDown,
   Target,
-  Phone,
   UserX,
   CalendarX2,
   Calculator as CalcIcon,
@@ -26,7 +25,7 @@ import {
 import { usePageView } from "@/hooks/usePageView";
 import { useScrollTracking } from "@/hooks/useScrollTracking";
 import { useSEO } from "@/hooks/useSEO";
-import { trackCTAClick, trackFormSubmit } from "@/lib/analytics";
+import { trackCTAClick, trackEvent } from "@/lib/analytics";
 import FloatingDustMotes from "@/components/FloatingDustMotes";
 import GradientOrbs, { type OrbConfig } from "@/components/GradientOrbs";
 import { computeLeakage, formatCurrency, BENCHMARKS, RECOVERY } from "@shared/leakage";
@@ -43,6 +42,13 @@ const resultOrbs: OrbConfig[] = [
 ];
 
 const fmt = formatCurrency;
+
+const SOURCE_UTILIZATION =
+  "https://www.zenoti.com/thecheckin/the-2026-beauty-and-wellness-benchmark-report-medspa-edition";
+const SOURCE_NOSHOW =
+  "https://cdn.sanity.io/files/10yku790/production/50fdebad6656fc2eeb71ebcb4239916b03ed1906.pdf";
+const SOURCE_REBOOKING =
+  "https://zenoti.com/thecheckin/beauty-wellness-industry-statistics-2025";
 
 function parseFilledNumber(value: string): number | null {
   if (value.trim() === "") return null;
@@ -99,7 +105,6 @@ export default function Calculator() {
   const noShowLoss = result?.noShowLoss ?? 0;
   const utilGap = result?.utilizationLoss ?? 0;
   const rebookGap = result?.rebookingLoss ?? 0;
-  const afterHoursLoss = result?.missedCallLoss ?? 0;
   const noShowCount =
     inputsComplete && noShow !== null && locationCount !== null && apptCount !== null
       ? Math.round(
@@ -116,16 +121,7 @@ export default function Calculator() {
   function handleCalculate() {
     if (!inputsComplete || !result) return;
     setShowResults(true);
-    trackFormSubmit("Revenue Gap Calculator", {
-      locations: String(locationCount),
-      monthly_appointments: String(apptCount),
-      avg_ticket: String(ticket),
-      no_show_pct: String(noShow),
-      utilization_pct: String(utilization),
-      rebook_pct: String(rebook),
-      total_monthly_gap: String(totalLeakage),
-      demand_loss_source: result.demandLossSource,
-    });
+    trackEvent("form_submit");
     setTimeout(() => {
       document.getElementById("results")?.scrollIntoView({ behavior: "smooth" });
     }, 100);
@@ -230,9 +226,20 @@ export default function Calculator() {
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>0%</span>
-                    <span>Zenoti 2025 median: 4%</span>
+                    <span>Zenoti 2025 medspa no-show rate: 4%</span>
                     <span>40%</span>
                   </div>
+                  <p className="text-xs text-muted-foreground mt-1">
+                    Source:{" "}
+                    <a
+                      href={SOURCE_NOSHOW}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 hover:text-foreground"
+                    >
+                      Zenoti 2026 medspa benchmark report, page 20
+                    </a>
+                  </p>
                 </div>
 
                 {/* Utilization Rate */}
@@ -256,6 +263,17 @@ export default function Calculator() {
                     <span>Zenoti 2025 median: 38%</span>
                     <span>85%</span>
                   </div>
+                  <p className="text-xs text-muted-foreground mt-1">
+                    Source:{" "}
+                    <a
+                      href={SOURCE_UTILIZATION}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 hover:text-foreground"
+                    >
+                      Zenoti 2026 medspa benchmark report
+                    </a>
+                  </p>
                 </div>
 
                 {/* Rebooking Rate */}
@@ -276,9 +294,20 @@ export default function Calculator() {
                   />
                   <div className="flex justify-between text-xs text-muted-foreground mt-1">
                     <span>20%</span>
-                    <span>Zenoti 2024 median: 40%</span>
+                    <span>Zenoti 2024 average medspa: 40%</span>
                     <span>80%</span>
                   </div>
+                  <p className="text-xs text-muted-foreground mt-1">
+                    Source:{" "}
+                    <a
+                      href={SOURCE_REBOOKING}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 hover:text-foreground"
+                    >
+                      Zenoti 2025 beauty and wellness industry statistics
+                    </a>
+                  </p>
                 </div>
 
                 <Button
@@ -313,10 +342,10 @@ export default function Calculator() {
                 </p>
               </div>
 
-              {/* Leakage Cards — show the dedupe winner + rebooking + missed calls.
-                  The "loser" of the no-show vs utilization overlap is hidden so the
+              {/* Leakage Cards show the dedupe winner plus rebooking.
+                  The other of the no-show vs utilization overlap is hidden so the
                   total reads honestly. A note on the winning card explains the overlap. */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {result.demandLossSource === "utilization" ? (
                   <div className="card-on-alt p-5 text-center">
                     <div className="icon-container-lg mx-auto mb-3">
@@ -334,7 +363,7 @@ export default function Calculator() {
                     <p className="text-xs text-muted-foreground mb-1">No-Show Loss</p>
                     <p className="font-display text-2xl text-foreground">{fmt(noShowLoss)}</p>
                     <p className="text-xs text-muted-foreground mt-1">
-                      {noShowCount} excess no-shows/mo above the {BENCHMARKS.noShow.floor}% Zenoti 2025 median
+                      {noShowCount} excess no-shows/mo above the {BENCHMARKS.noShow.floor}% Zenoti 2025 medspa no-show rate
                     </p>
                   </div>
                 )}
@@ -345,16 +374,8 @@ export default function Calculator() {
                   </div>
                   <p className="text-xs text-muted-foreground mb-1">Rebooking Gap</p>
                   <p className="font-display text-2xl text-foreground">{fmt(rebookGap)}</p>
-                  <p className="text-xs text-muted-foreground mt-1">{rebookGapPct}pts below the {BENCHMARKS.rebooking.median}% Zenoti 2024 median</p>
-                </div>
-
-                <div className="card-on-alt p-5 text-center">
-                  <div className="icon-container-lg mx-auto mb-3">
-                    <Phone className="w-5 h-5 text-blue-500" />
-                  </div>
-                  <p className="text-xs text-muted-foreground mb-1">Missed-Call Loss</p>
-                  <p className="font-display text-2xl text-foreground">{fmt(afterHoursLoss)}</p>
-                  <p className="text-xs text-muted-foreground mt-1">Missed calls use a Marchex figure. Not a Zenoti median.</p>
+                  <p className="text-xs text-muted-foreground mt-1">{rebookGapPct}pts below the {BENCHMARKS.rebooking.median}% Zenoti 2024 average medspa</p>
+                  <p className="text-xs text-muted-foreground mt-1">Valued at half the ticket. My assumption, not a published figure.</p>
                 </div>
               </div>
 
@@ -390,10 +411,13 @@ export default function Calculator() {
                     <span className="text-muted-foreground/60 mx-2">–</span>
                     {fmt(result.recoveryAnnual.high)}
                   </p>
-                  <p className="text-sm text-muted-foreground mb-4">
+                  <p className="text-sm text-muted-foreground mb-2">
                     Expected case: <span className="font-semibold text-foreground">{fmt(recoverableAnnual)}/year</span>
                     {" · "}
                     {fmt(recoverable)}/month
+                  </p>
+                  <p className="text-xs text-muted-foreground mb-4">
+                    25 to 45% of the modeled gap. My assumption, not a published figure.
                   </p>
                   <div className="space-y-2 text-xs text-muted-foreground">
                     <div className="flex justify-between">
@@ -440,7 +464,12 @@ export default function Calculator() {
                     </div>
                   </div>
                   <p className="text-[11px] text-muted-foreground/70 mt-4 leading-relaxed">
-                    No-show (4%) and staff utilization (38%) are Zenoti 2025 medspa medians. Rebooking within 24 hours (40%) is the Zenoti 2024 median. Loss is the gap to those medians. No-show and utilization losses are deduplicated. Missed-call dollars use a Marchex figure and are not a Zenoti median.
+                    No-show (4%) is the Zenoti 2025 medspa no-show rate. Staff utilization (38%) is the Zenoti 2025 medspa median. Rebooking within 24 hours (40%) is the Zenoti 2024 average medspa. Loss is the gap to those published figures. No-show and utilization losses are deduplicated. Rebooking dollars use half the ticket. The 25 to 45% recoverable range and the half-ticket rebooking value are my assumptions, not published figures. Sources:{" "}
+                    <a href={SOURCE_NOSHOW} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Zenoti 2026 medspa benchmark report, page 20</a>
+                    {", "}
+                    <a href={SOURCE_UTILIZATION} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Zenoti 2026 medspa benchmark report</a>
+                    {", "}
+                    <a href={SOURCE_REBOOKING} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Zenoti 2025 beauty and wellness industry statistics</a>.
                   </p>
                 </div>
               </div>

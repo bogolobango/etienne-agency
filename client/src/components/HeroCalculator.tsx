@@ -72,7 +72,7 @@ export default function HeroCalculator() {
           Where we'd start
         </p>
         <span className="text-[10px] text-white/40 uppercase tracking-wide">
-          Zenoti medspa medians
+          Zenoti medspa figures
         </span>
       </div>
 
@@ -118,7 +118,7 @@ export default function HeroCalculator() {
         <p className="text-xs text-white/50 mt-2 flex items-start gap-1.5">
           <Info className="w-3 h-3 flex-shrink-0 mt-0.5" aria-hidden="true" />
           <span>
-            No-show and utilization defaults are Zenoti 2025 medspa medians. Rebooking within 24 hours is the Zenoti 2024 median. Range reflects 25-45% of the modeled gap. Your actuals depend on your own operations.
+            The no-show default is the Zenoti 2025 medspa no-show rate. The utilization default is the Zenoti 2025 medspa median. Rebooking within 24 hours is the Zenoti 2024 average medspa. Range reflects 25-45% of the modeled gap. My assumption, not a published figure. Your actuals depend on your own operations.
           </span>
         </p>
         <p className="text-xs text-white/60 mt-3 border-t border-white/10 pt-3">

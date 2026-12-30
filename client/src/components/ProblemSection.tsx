@@ -57,7 +57,7 @@ const stats: ComparisonStat[] = [
     unit: "%",
     typicalIsBad: false,
     description:
-      "The median medspa rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
+      "The average medspa rebooked 40% of clients within 24 hours in 2024. Top earners rebooked 69%.",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function ProblemSection() {
         )}
 
         <p className="text-center text-xs text-muted-foreground/60 italic mt-8 max-w-2xl mx-auto">
-          Source: Zenoti Beauty and Wellness Benchmark Reports. Cancellation, no-show and utilization figures are 2025 data (2026 Medspa Edition). Rebooking figures are 2024 data (2025 report). Typical means the median business. Top performer means the top 10% by revenue per location, except cancellations, where it is Zenoti's top-performing tier.
+          Source: Zenoti Beauty and Wellness Benchmark Reports. Cancellation, no-show and utilization figures are 2025 data (2026 Medspa Edition). Rebooking figures are 2024 data (2025 report). For utilization, typical means the median business. For rebooking, typical means the Zenoti 2024 average medspa. Top performer means the top 10% by revenue per location, except cancellations, where it is Zenoti's top-performing tier.
         </p>
       </div>
     </section>

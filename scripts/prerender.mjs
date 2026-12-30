@@ -43,6 +43,7 @@ const routes = [
   "/med-spas",
   "/industries",
   "/about",
+  "/tools/no-show-calculator",
   "/contact",
   "/privacy",
   "/terms",

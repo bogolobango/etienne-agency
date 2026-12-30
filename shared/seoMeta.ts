@@ -38,6 +38,11 @@ const staticRoutes: Record<string, PageMeta> = {
     description:
       "See how much revenue your medspa locations are losing to no-shows, utilization gaps, and missed rebookings. Free, using Zenoti medspa medians (2025 no-show and utilization, 2024 rebooking within 24 hours).",
   },
+  "/tools/no-show-calculator": {
+    title: "No-Show Rate and Cost Calculator for Salons and Med Spas | Etienne",
+    description:
+      "Enter your own appointments, no-shows, and average ticket. See your no-show rate and what those missed visits cost you each month and year.",
+  },
   "/contact": {
     title: "Get in Touch | Etienne",
     description:
@@ -72,6 +77,7 @@ const breadcrumbLabels: Record<string, string> = {
   "/med-spas": "Med Spas",
   "/industries": "Med Spas",
   "/calculator": "Revenue Gap Calculator",
+  "/tools/no-show-calculator": "No-show calculator",
   "/contact": "Get in Touch",
   "/about": "About",
   "/privacy": "Privacy Policy",

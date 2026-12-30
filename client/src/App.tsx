@@ -16,6 +16,7 @@ const Industries = lazy(() => import("./pages/Industries"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
 const Calculator = lazy(() => import("./pages/Calculator"));
+const NoShowCalculator = lazy(() => import("./pages/NoShowCalculator"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const Privacy = lazy(() => import("./pages/Privacy"));
 const Terms = lazy(() => import("./pages/Terms"));
@@ -43,6 +44,7 @@ function Router() {
         <Route path="/industries" component={Industries} />
         <Route path="/about" component={About} />
         <Route path="/calculator" component={Calculator} />
+        <Route path="/tools/no-show-calculator" component={NoShowCalculator} />
         <Route path="/contact" component={Contact} />
         <Route path="/privacy" component={Privacy} />
         <Route path="/terms" component={Terms} />

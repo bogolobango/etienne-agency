@@ -12,6 +12,7 @@ import Home from "./pages/Home";
 import HowItWorks from "./pages/HowItWorks";
 import Industries from "./pages/Industries";
 import About from "./pages/About";
+import Calculator from "./pages/Calculator";
 import Contact from "./pages/Contact";
 import NoShowCalculator from "./pages/NoShowCalculator";
 import Privacy from "./pages/Privacy";
@@ -38,6 +39,7 @@ export function render(url: string): string {
           <Route path="/industries" component={Industries} />
           <Route path="/med-spas" component={Industries} />
           <Route path="/about" component={About} />
+          <Route path="/calculator" component={Calculator} />
           <Route path="/tools/no-show-calculator" component={NoShowCalculator} />
           <Route path="/contact" component={Contact} />
           <Route path="/privacy" component={Privacy} />

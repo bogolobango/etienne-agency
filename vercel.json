@@ -21,7 +21,9 @@
   ],
   "redirects": [
     { "source": "/blog", "destination": "/insights", "permanent": true },
-    { "source": "/blog/", "destination": "/insights", "permanent": true }
+    { "source": "/blog/", "destination": "/insights", "permanent": true },
+    { "source": "/industries", "destination": "/med-spas", "permanent": true },
+    { "source": "/industries/", "destination": "/med-spas", "permanent": true }
   ],
   "rewrites": [
     { "source": "/((?!api/).*)", "destination": "/index.html" }

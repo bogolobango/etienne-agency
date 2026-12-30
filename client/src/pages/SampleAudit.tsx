@@ -82,7 +82,7 @@ function Page1ExecutiveSummary() {
       impact: "$58K",
       severity: "high",
       complexity: "Low complexity",
-      note: "Illustrative group average 23% vs. 4% medspa median (Zenoti, 2025). No deposit or reminder SMS policy in place.",
+      note: "Illustrative group average 23% vs. the 4% Zenoti 2025 medspa no-show rate. No deposit or reminder SMS policy in place.",
     },
     {
       rank: 4,
@@ -140,7 +140,7 @@ function Page1ExecutiveSummary() {
           Illustrative - this number is replaced with your real data once submitted
         </p>
         <p className="text-xs text-muted-foreground/60 mt-1">
-          No-show median: Zenoti 2025. Other figures on this page are illustrative.
+          No-show comparison: Zenoti 2025 medspa no-show rate. Other figures on this page are illustrative.
         </p>
       </div>
 
@@ -366,7 +366,7 @@ function Page3BenchmarkComparison() {
       <div className="px-6 py-5">
         <PageLabel num="3" label="Benchmark Comparison" />
         <p className="text-xs font-semibold text-foreground mb-4">
-          Illustrative sample vs. published medians where we have them
+          Illustrative sample vs. published figures where we have them
         </p>
 
         <div className="rounded-lg border border-border overflow-hidden mb-4">
@@ -385,7 +385,7 @@ function Page3BenchmarkComparison() {
                 const isIllustrative = m.status === "illustrative";
                 const statusColor = isIllustrative ? "text-muted-foreground" : isAbove ? "text-green-700" : "text-destructive";
                 const statusBg = isIllustrative ? "bg-muted" : isAbove ? "bg-green-500/10" : "bg-destructive/10";
-                const statusLabel = isIllustrative ? "Illustrative" : isAbove ? "Above median" : "Below median";
+                const statusLabel = isIllustrative ? "Illustrative" : isAbove ? "Above published figure" : "Below published figure";
 
                 return (
                   <tr key={i} className="border-t border-border">
@@ -407,7 +407,7 @@ function Page3BenchmarkComparison() {
         </div>
 
         <p className="text-[10px] text-muted-foreground/60 italic">
-          Illustrative sample. The group's own numbers are not benchmarks. Published medians: no-show 4% and staff utilization 38% are Zenoti 2025. Rebooked within 24 hours, 40%, is Zenoti 2024. Call answer and cross-location variance have no published median here.
+          Illustrative sample. The group's own numbers are not benchmarks. Published figures: no-show 4% is the Zenoti 2025 medspa no-show rate, staff utilization 38% is the Zenoti 2025 median, and rebooked within 24 hours, 40%, is the Zenoti 2024 average medspa. Call answer and cross-location variance have no published comparison here.
         </p>
       </div>
 
@@ -624,7 +624,7 @@ export default function SampleAudit() {
       label: "Page 3 of 4",
       title: "Benchmark Comparison",
       description:
-        "An illustrative sample. No-show, utilization, and 24-hour rebooking are compared with Zenoti medians. Rows without a published median are marked illustrative.",
+        "An illustrative sample. No-show is compared with the Zenoti 2025 medspa no-show rate, utilization with the Zenoti 2025 median, and 24-hour rebooking with the Zenoti 2024 average medspa. Rows without a published comparison are marked illustrative.",
       preview: <Page3BenchmarkComparison />,
     },
     {

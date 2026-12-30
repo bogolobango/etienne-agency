@@ -41,7 +41,7 @@ const routes = [
   "/",
   "/how-it-works",
   "/med-spas",
-  "/industries",
+  "/calculator",
   "/about",
   "/tools/no-show-calculator",
   "/contact",

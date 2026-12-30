@@ -1,84 +1,67 @@
 ---
-title: "You Paid for Zenoti, Boulevard, or Mangomint, Then Left the Revenue Guardrails Turned Off (Proof From 680 Audits)"
-description: "Across 92 multi-location groups running Zenoti, Boulevard, or Mangomint in my 680-group audit, 85 still had at least one concrete public booking leak and 78 had a deposit-terms or waitlist gap."
+title: "You Paid for Zenoti, Boulevard, or Mangomint, Then Hid the Booking Guardrails"
+description: "In a live-browser check of 32 inspectable multi-location groups running Zenoti, Boulevard, or Mangomint, all 32 had working online calendars, yet 9 of 32 hid cancellation terms and 26 of 32 stated no deposit rule upfront."
 slug: zenoti-boulevard-mangomint-revenue-guardrails-turned-off
 date: 2026-12-26
-category: Operations
+category: Benchmarks
 author: "Jim Stephen"
 featured: false
-excerpt: "Buying enterprise booking software does not close booking and waitlist leaks. In my 680-group audit, 84.8% of Zenoti, Boulevard, and Mangomint groups still left policy or waitlist guardrails off on their public path."
+excerpt: "Top booking software gets the calendar online, yet it does not surface your booking rules automatically. Across 32 inspectable Zenoti, Boulevard, and Mangomint groups, 26 of 32 stated no deposit or card rule before personal details."
 ---
 
-Picture a new client booking a service on a medspa site that runs Zenoti, Boulevard, or Mangomint.
+Owners who migrate to Zenoti, Boulevard, or Mangomint often assume their booking-path leaks are solved the day the new widget goes live.
 
-The booking widget loads fast. The branding looks clean. From the owner's chair, the software check cleared every month, so the booking system feels handled.
+Software gets the calendar online. It does not automatically surface clear cancellation windows or deposit expectations before a new client starts checking out.
 
-Then look closely at what happens right around that widget.
-
-No cancellation or deposit rule appears on the public booking path. Or a strict 50% cancellation fee is posted in an FAQ, with no automated waitlist flow shown to fill the open slot when someone cancels. Or all locations still route calls through one phone number.
-
-In my live audit of 680 multi-location medspas, spas, salons, and dermatology groups, 92 groups ran Zenoti (59), Boulevard (21), or Mangomint (12).
-
-Of those 92 groups, **85 (92.4%) still had at least one concrete leak on their public booking path**.
-
-Buying the software is not configuring it.
+In a live-browser check of 180 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **32 inspectable groups** were running **Zenoti (18)**, **Boulevard (11)**, or **Mangomint (3)**.
 
 ```callout
-stat: 78 of 92 (84.8%)
-title: Core-stack groups still miss policy or waitlist guardrails
-78 of 92 multi-location groups running Zenoti, Boulevard, or Mangomint either hide cancellation/deposit terms on their public path (41) or publish a cancellation fee policy with no automated waitlist backfill shown (37).
+kicker: 32 core-stack groups
+stat: 26 of 32 (81%)
+title: Live calendars, hidden deposit rules
+All 32 Zenoti, Boulevard, and Mangomint groups reached a working online calendar, yet 26 of 32 (81%) stated no deposit or card-on-file requirement before personal details, and 9 of 32 (28%) showed no cancellation terms pre-PII.
 ```
 
-## Where the 92 Zenoti, Boulevard, and Mangomint groups actually stand
+## What the live browser check showed on Zenoti, Boulevard, and Mangomint
 
-These platforms do solve one obvious problem. Only 9 of 92 core-stack groups (9.8%) failed to expose a direct online booking link on checked pages, compared with 83 of 252 groups (32.9%) on other platforms and 190 of 336 groups (56.5%) with no listed platform.
+```chart
+type: horizontal-bar
+title: Public guardrails across 32 Zenoti, Boulevard, and Mangomint groups
+caption: Verified live-browser check of 32 inspectable multi-location groups running Zenoti (18), Boulevard (11), or Mangomint (3) in December 2026.
+Working online calendar reached | 100 | 32 of 32
+Cancel terms visible pre-PII | 72 | 23 of 32
+No cancel terms visible pre-PII | 28 | 9 of 32
+Deposit or card stated pre-PII | 19 | 6 of 32
+No deposit or card stated pre-PII | 81 | 26 of 32
+```
 
-Getting a live booking button on the site is only step one. On the guardrails that stop no-shows and refill cancelled hours, the core-stack numbers look almost identical to the rest of the market.
+First, the good news: **32 of 32 (100%)** reached a working online booking calendar or service menu without hitting a dead link or static request form. That is far better than the full 153-group sample, where only 108 of 153 (71%) reached a live calendar.
 
-Across the full 680-group dataset, 607 groups (89.3%) either did not surface cancellation/deposit terms (400, or 58.8%) or published a cancellation fee with no automated waitlist backfill shown (207, or 30.4%).
+Second, the gap: **9 of 32 (28%)** still showed no cancellation or no-show terms anywhere on their public site or pre-personal-details booking screens, and **26 of 32 (81%)** stated no deposit or card-on-file requirement before personal details were requested.
 
-Here is how the 92 core-stack groups break down by platform:
+To be precise: some of those groups may still ask for a credit card or show a cancellation checkbox at final checkout behind a sign-in or personal-data wall. Even when they do, hiding the rule until the final screen creates checkout friction and leaves expectations unclear while the client is choosing services.
 
-- **Zenoti (59 groups):** 30 of 59 (50.8%) did not surface cancellation or deposit terms on the public booking path. Another 22 of 59 (37.3%) published a cancellation fee policy with no automated waitlist backfill shown. Combined, 52 of 59 Zenoti groups (88.1%) had one of those two gaps. Five of 59 (8.5%) still required manual desk handling for cancellations, reschedules, or membership changes, and 12 of 59 (20.3%) routed all locations through one published phone number. Only 5 of 59 (8.5%) showed a clean public exterior.
-- **Boulevard (21 groups):** 7 of 21 (33.3%) did not surface cancellation or deposit terms on the public booking path. Another 8 of 21 (38.1%) published a cancellation fee policy with no automated waitlist backfill shown. Combined, 15 of 21 Boulevard groups (71.4%) had one of those two gaps. Seven of 21 (33.3%) routed all locations through one published phone number. Only 2 of 21 (9.5%) showed a clean public exterior.
-- **Mangomint (12 groups):** 4 of 12 (33.3%) did not surface cancellation or deposit terms on the public booking path. Another 7 of 12 (58.3%) published a cancellation fee policy with no automated waitlist backfill shown. Combined, 11 of 12 Mangomint groups (91.7%) had one of those two gaps. Four of 12 (33.3%) routed all locations through one published phone number, and 2 of 12 (16.7%) required calling the desk for select visits. Zero of 12 showed a clean public exterior.
+## What live pages looked like
 
-## What this looks like on live core-stack pages
+- Multiple 6-location and 10-location groups running Zenoti loaded full online service menus without surfacing any cancellation window or deposit terms on their public pages or pre-personal-details booking screens.
+- One 2-location barbershop group running Mangomint loaded its booking widget smoothly with zero cancellation or deposit terms visible before personal details.
+- By contrast, a 2-location plastic surgery and medspa group on Zenoti displayed its 48-hour cancellation policy plainly right inside the public booking flow before asking for personal details.
 
-Every example below came from a live public page in my 680-group audit. No company is named.
+## Fix the configuration you already pay for
 
-- One 9-location Zenoti group posted a 50% fee for cancellations or reschedules within 24 hours on its policies page, while showing no self-serve or automated waitlist backfill anywhere on its checked pages. On top of that, its Book Now page still presented a static web form with no embedded live calendar visible.
-- One 5-location Zenoti group required clients to send one week of written notice to a billing email address to cancel a membership, turning routine account changes into manual inbox work.
-- One 18-location Boulevard group published a $150 fee for no-shows and late cancellations in its FAQ, with no self-serve or automated waitlist backfill flow visible on checked pages.
-- One 6-location Boulevard group had 9 live public pages checked with no cancellation window, no-show fee, or consultation deposit policy surfaced up front.
-- One 5-location Mangomint group posted a 50% fee for cancellations within 24 hours or no-shows, with no automated waitlist backfill flow shown on checked pages.
+You do not need to switch platforms. You need to surface the guardrails your software already supports before a client reaches checkout.
 
-## Why software alone never closes the leak
+```checklist
+- Open your live Zenoti, Boulevard, or Mangomint booking flow in a private browser for every location.
+- Check whether your cancellation window and no-show fee are visible on your public policies page and inside the pre-checkout booking screens.
+- State your card-on-file or deposit requirement plainly before asking a new client for personal details.
+- Confirm that every location tenant uses the same policy language and booking settings.
+```
 
-Most operators buy Zenoti, Boulevard, or Mangomint during a busy stretch. The implementation team migrates the service menu, turns on online booking, and moves on to the next launch.
+## See what your software shows a new client today
 
-Nobody goes back six months later to check whether deposit and cancellation terms show up clearly on every location's public booking path. Nobody checks whether a cancelled slot automatically offers itself to a waitlist or just sits open until a front-desk coordinator notices it. Nobody checks whether a newly added clinic still points to an old static form or shares one main phone number with four other cities.
+Book a 20-minute walkthrough. I will open your live Zenoti, Boulevard, or Mangomint booking path across every location on the call and show you which guardrails are hidden.
 
-A cancellation fee policy without waitlist backfill is half a guardrail. Even when a fee is collected, the provider's hour still sits empty unless another client fills it. And when terms are hidden from the public booking path altogether, no-shows climb and staff absorb the friction at checkout.
+The call is free. Fixes are paid.
 
-You do not need a new booking platform. You need the guardrails inside the platform you already pay for turned on and standardized across every location.
-
-## Check your own software setup today
-
-Open your public site and your booking settings side by side for every location.
-
-- [ ] Are your cancellation window, no-show fee, and deposit rules visible on the public booking path, not buried in an FAQ nobody reads?
-- [ ] When a client cancels inside your booking system, does an automated waitlist offer that open hour to the next client, or does it sit until staff manually call down a list?
-- [ ] Do all Book Now buttons across every location go straight to live calendar slots inside your platform, not a legacy web form?
-- [ ] Can clients manage standard reschedules and cancellations online before the cutoff window without emailing or calling the desk?
-- [ ] Does every location have its own phone routing or SMS text-back fallback instead of sharing one number across the whole group?
-
-If you answered no to two or more, you are paying for enterprise software while running manual workflows around it.
-
-This is Part 2 of 3 in my 680-group benchmark series. Read [Part 1: Why 5+ Location Groups Leak More on Their Public Booking Path Than 2-Location Ones (Proof From 680 Audits)](https://www.etienneagency.com/insights/five-location-groups-leak-more-public-booking-path) and [Part 3: How to Close Public Booking and Waitlist Leaks Without Buying New Software (Proof From 680 Audits)](https://www.etienneagency.com/insights/close-public-booking-waitlist-leaks-without-new-software).
-
-## Audit the software you already pay for
-
-Book a 20-minute walkthrough. I will walk through your live booking pages, policy pages, and waitlist paths across every location and hand you a clear Leakage Map showing what is left turned off.
-
-The walkthrough and Leakage Map are free. Fixes are paid.
+*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*

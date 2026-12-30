@@ -1,78 +1,60 @@
 ---
-title: "Unanswered Low-Star Reviews on Your Other Locations Send New Clients Elsewhere (39 of 154 Groups)"
-description: "Across 154 multi-location groups I audited, 39 left low-star reviews unanswered on a secondary Google listing."
+title: "Unanswered Low-Star Reviews on Your Other Locations Send New Clients Elsewhere"
+description: "Flagship clinics usually get the owner's attention. Secondary locations often accumulate unanswered 1-star and 2-star reviews that quietly drag down new-client conversion."
 slug: secondary-location-reviews
 date: 2026-12-17
-category: Reviews
+category: Reputation
 author: "Jim Stephen"
 featured: false
-excerpt: "Across 154 groups I audited, 39 left one-star and two-star reviews sitting unanswered away from the flagship."
+excerpt: "Your flagship location may have a 4.9 rating and fast replies. Meanwhile, a second or third clinic can sit with unanswered 1-star reviews that quietly kill local clicks."
 ---
 
-Picture a new client searching Google Maps for a medspa near her. She opens the listing for your second location.
+Open Google Maps and search your flagship location. You probably check it often. The rating is strong and recent complaints have calm, professional replies.
 
-At the top sits a one-star complaint about an unexpected fee, with no reply from you. She does not call to ask for your side. She backs out and clicks the next clinic on the map.
+Now search your second, third, or fourth location. Sort the reviews by Lowest.
 
-Across 154 multi-location medspas, spas, and salons I audited, 39 groups (about 25%) had unanswered low-star reviews sitting on their secondary Google listings. One in four looks attentive at its flagship clinic and completely absent at its other locations.
+In many multi-location medspa, spa, and salon groups, nobody owns review monitoring outside the flagship clinic. A 1-star review about a front-desk billing mistake, a long wait, or a missed callback sits unanswered for months.
 
-If you run several locations, there is a good chance one of your listings away from the flagship has a complaint sitting unanswered today.
+A new client searching near that location does not read your flagship reviews. She reads the three lowest reviews on the clinic two miles from her house, sees silence from management, and books somewhere else.
 
-## What this looks like on Google Maps
-
-When I check a multi-location group on Google Maps, a clear pattern appears right away.
-
-The original location has high review volume and thoughtful owner replies on almost every recent review. Then I open the second, third, or fifth location. Recent reviews sit with zero owner replies, including one-star and two-star complaints about billing, cancellations, wait times, or service quality.
-
-## Why an unanswered review becomes the first impression
-
-Most new clients do not start on your website. They search on Google Maps for a medspa, spa, or salon near them and click the listing for the closest location.
-
-Google listings surface a handful of prominent and recent reviews right at the top of the profile, alongside any owner reply directly underneath. When a negative review sits near the top with no response, it becomes the first impression of that clinic.
-
-An unanswered one-star complaint about an unexpected fee or a canceled appointment reads like an admission that nobody is minding the store. Even a short, calm, factual reply shows prospective clients that management is active and handles issues. Silence does the opposite.
-
-## What I found on live listings
-
-The same split showed up across groups of every size:
-
-- One three-location group on Zenoti had owner replies on every top review shown for its primary listing, partial coverage on its second listing, and almost no replies on its third listing, where recent reviews had sat unanswered for weeks.
-- One five-location group replied to every top review at two clinics, answered some at two others, and left its fifth location with zero replies.
-- One four-location group on Zenoti had zero owner replies across the top reviews shown at three of its four clinics, including a recent one-star review sitting unanswered at the top of one listing.
-- One two-location group on Boulevard answered every top review at one studio while leaving almost all top reviews unanswered at its busier second studio.
-
-## Why reviews slip at newer locations
-
-Review management almost always starts as a founder habit.
-
-When you own one clinic, you see every Google alert and reply yourself. When you add a second, third, or fifth location, review logins get split across clinic managers, or nobody owns the newer listings at all.
-
-One manager cares and replies every week. Another gets busy and stops checking. From the outside, your brand looks inconsistent from one neighborhood to the next.
-
-## What unanswered reviews cost you
-
-You are paying to acquire local demand through rent, signage, referrals, and search visibility at every location.
-
-When a prospect clicks your secondary listing and sees unanswered one-star and two-star reviews, she does not call to ask for your side of the story. She backs out and clicks the next clinic on the map.
-
-You never see that lost prospect in your booking software or your ad dashboard. The leak happens before she ever reaches your site, so it never shows up as a missed booking you can count.
-
-## Check your Google listings
-
-Run these six yes/no checks across every location you operate.
-
-```checklist
-- Are all of your Google Business Profiles managed under one central group account rather than scattered across individual manager logins?
-- Does someone own a weekly review check across every single location, not just the flagship?
-- Have all recent one-star and two-star reviews across every location received a calm, professional owner reply?
-- Do you alert the right clinic manager automatically the same day a low-star review posts?
-- When a review mentions a billing, membership, or cancellation problem, do you fix the underlying operational snag instead of only posting a reply?
-- If a prospective client opened your newest or smallest location on Google Maps today, would the top reviews look as well-managed as your flagship?
+```callout
+kicker: Multi-location blind spot
+stat: Local trust
+title: Every clinic is judged on its own listing
+A strong rating at your flagship does not protect a secondary location whose Google listing has unanswered low-star reviews.
 ```
 
-If you answered no to two or more, your secondary locations are quietly losing local search traffic before prospects ever see your website.
+## Why secondary locations fall behind
 
-## See what new clients see on your Google listings
+Review neglect across multi-location groups usually comes down to four operational gaps:
 
-Book a 20-minute walkthrough. I will open your Google listings for every location and show you where unanswered reviews are turning new clients away.
+1. **No single owner per Google Business Profile.** Managers assume marketing handles Google reviews, while marketing assumes each clinic manager replies to local complaints.
+2. **Inconsistent access across locations.** Newer or acquired clinics sit under an old agency login or former manager's email, so nobody sees new review alerts.
+3. **Slow response to operational complaints.** Clinical disputes take care because of HIPAA and privacy rules, so staff avoid replying at all instead of posting a brief, compliant response inviting the client to connect offline.
+4. **No link between reviews and front-desk fixes.** Even when someone replies, the underlying operational complaint, like unanswered phones or confusing cancellation fees, never gets fixed at that location.
+
+## What unanswered low-star reviews cost you
+
+Google Business Profiles sit right above your website in local search. Before a prospect ever clicks your booking link, she checks the star rating and scans the most recent negative reviews.
+
+Unanswered complaints signal two things to a prospective client: first, that leadership is not paying attention to that location, and second, that if something goes wrong with her visit, nobody will make it right.
+
+## Check every location's Google listing this week
+
+Run a 10-minute audit across every clinic you own, not just your flagship.
+
+```checklist
+- Search every location by name on Google Maps and sort reviews by Lowest and Newest.
+- Flag every 1-star, 2-star, or 3-star review from the last 12 months that has no owner reply.
+- Verify who has admin access and instant email alerts for every single Google Business Profile.
+- Put a 48-hour reply standard in place using privacy-safe language that never confirms patient details publicly.
+- Group repeated complaints by topic (booking friction, wait times, billing, cancellation fees) so each clinic fixes the root cause.
+```
+
+## See where your secondary locations are leaking trust
+
+Book a 20-minute walkthrough. I will review your public booking path and local visibility across every location so you can see what a new client sees outside your flagship.
 
 The call is free. Fixes are paid.
+
+*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall. Google Business Profile review response rates were not quantified in that website booking-path check.*

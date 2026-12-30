@@ -13,7 +13,7 @@ Picture a client at checkout at one of your locations. She mentions she is a reg
 
 The visit happened. The calendar was full. The ticket just came in lower than your price list.
 
-This month, a former salon owner on [r/hairstylist described where that can lead](https://www.reddit.com/r/hairstylist/comments/1yof4l9/to_those_who_own_a_salon_what_would_you_wish_you/): "Don't own anymore but a huge one I had was staff discounting their services causing the business to operate at a loss. We bled cash because of this and eventually had to close."
+This month, a former salon owner on [r/hairstylist described where that can lead](https://www.reddit.com/r/hairstylist/comments/1yof4l9/to_those_who_own_a_salon_what_would_you_wish_you/): a former owner wrote that staff discounting their services caused the business to operate at a loss, bleed cash, and eventually close.
 
 The same owner added: "And when I'd try to implement standards or tell them not to - the staff was nasty. It was brutal."
 
@@ -51,9 +51,9 @@ I cannot see your checkout permissions or discount reports from the outside. Tha
 
 Discounts also start before checkout, when a price or offer is unclear on the site. These examples came from live, public pages in my audits:
 
-- One three-location group asks clients to "inform us of any gift cards, coupons, or spa packages at the time of booking." Staff have to check and apply each one by hand.
+- One three-location group asks clients to notify the front desk about any gift cards, coupons, or spa packages at the time of booking. Staff have to check and apply each one by hand.
 - One three-location group offers a $20 gift toward a new service of $80 or more and says "Please present this card at checkout." The desk decides how the promo is applied.
-- One three-location group tells members they get their 10% or 15% discount on top of sale pricing, and to "Contact us to sign up to get your discount code."
+- One three-location group tells members they get their 10% or 15% discount on top of sale pricing, and to contact the clinic directly to sign up and receive a discount code.
 
 When the rules for an offer are handled by hand, the desk has room to interpret them. Clear offer rules and a recorded reason for every discount leave less room.
 

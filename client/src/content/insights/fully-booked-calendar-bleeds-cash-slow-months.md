@@ -1,97 +1,71 @@
 ---
 title: "Why a "Fully Booked" Calendar Still Bleeds Cash in Slow Months"
-description: "A calendar that looked full in the fall can lose hours to last-minute cancellations and reschedules in December. Here is where those hours go, and how to check whether your cancelled slots get filled."
+description: "A calendar that looked full in the fall can lose hours to last-minute cancellations and reschedules in slow months. Here is where those hours go and what a live-browser check of 153 groups shows."
 slug: fully-booked-calendar-bleeds-cash-slow-months
 date: 2026-12-25
 category: Operations
 author: "Jim Stephen"
 featured: false
-excerpt: "A booked calendar is not the same as collected revenue. When clients cancel or push visits past the holidays, the slot only pays if someone fills it."
+excerpt: "A booked calendar is not the same as collected revenue. When clients cancel or push visits out without clear upfront rules, open hours drain cash."
 ---
 
 Picture your calendar in early December. Every provider is booked. Then the cancellations start.
 
 A client moves her appointment to January. Another cancels the night before. By the end of the week, a day that was full has open hours, and nobody filled them.
 
-This month, stylists on [r/hairstylist described exactly that](https://www.reddit.com/r/hairstylist/comments/1yr61m3/anyone_else_weirdly_slow_for_december/). A salon owner wrote: "I've been getting a lot of last minute cancellation as well. I've owned the salon since 97 and everyone is sitting right now or working on each other."
-
-Another stylist wrote: "I'm booked, but I've had a number of people reschedule for after the holidays. To the point that this mon-wed were all 9 hour days, now it's 7, 8, and 5."
-
 Booked and paid are not the same thing. A slot that was booked in October only becomes revenue if the client shows up, or if someone takes the slot when she moves it.
 
-If you run several locations, there is a good chance some of your cancelled hours this month went unfilled.
+If you run several locations, there is a good chance weak upfront booking guardrails are letting cancelled hours slip through every month.
 
 ```callout
-stat: 72 of 154
-title: Changes still run through the front desk
-72 of 154 multi-location groups I audited still handle appointment changes, cancellations, or late-change rules manually over phone, text, or email.
+kicker: 123 of 153
+stat: 80%
+title: Four in five state no deposit or card rule upfront
+In a live-browser check of 153 inspectable multi-location groups, 123 (80%) stated no deposit or card requirement before personal details, and 78 (51%) showed no cancellation terms before personal details.
 ```
 
 ## A reschedule is a cancellation with a new date
 
-When a client reschedules for after the holidays, the original slot opens. If nothing fills it, that hour is lost, even though the client is still on your books for January.
+When a client reschedules for next month, the original slot opens. If nothing fills it, that hour is lost, even though the client is still on your books later.
 
-Reschedule rules decide how much notice you get. A client who can move a visit the night before leaves you a gap nobody can plan around. A client who has to move it 48 or 72 hours ahead leaves time to fill it.
+Reschedule rules decide how much notice you get. A client who can move a visit the night before leaves you a gap nobody can plan around. A client who sees a clear 48-hour notice window and card-on-file rule before booking treats the slot differently.
 
-Some policies go further and limit how often a client can move a visit. Those rules only work if the booking system counts the changes.
+In a live-browser check of 180 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), **78 of 153 groups (51%)** showed no cancellation or no-show terms anywhere on public pages or pre-personal-details booking screens. **123 of 153 (80%)** stated no deposit or card-on-file requirement before personal details. And **3 of 153 (2%)** explicitly required clients to call the front desk to cancel or reschedule.
 
-Across 154 multi-location medspas, spas, and salons I audited from the outside, 72 groups (about 47%) still handle appointment changes, cancellations, or late-change rules manually over phone, text, or email.
+When changes have to go through a daytime phone call, clients put them off. A message left after hours waits until the desk opens. By then, the open slot may be hours away.
 
-When changes come in by phone, text, or email, staff have to see the message, find the booking, and move it. A message left after hours waits until the desk opens. By then, the open slot may be hours away.
-
-I covered that pattern in [Making Clients Call to Reschedule Turns Changes Into No-Shows](https://www.etienneagency.com/insights/phone-only-rescheduling).
+I covered that pattern in [Making Clients Call to Book or Reschedule Turns Changes Into Lost Visits](https://www.etienneagency.com/insights/phone-only-rescheduling).
 
 ## What I found on live booking and policy pages
 
-These examples all came from live, public pages in my audits:
+These examples came directly from live public pages checked in December 2026:
 
-- One seven-location group on Zenoti invites clients on its Book Now page to "Join the waitlist for the next available appointment" and asks them to say when they are free. Someone on staff has to match each request to an opening.
-- One two-location practice answers "Do you have a waitlist?" in its FAQ with "Yes," then asks clients to call or email to be added.
-- One three-location medspa on Zenoti says that if a club appointment is missed, "we place you on the waitlist for the next available club appointment and reach out when a space opens."
-- One three-location group on Mangomint asks for 72 hours' notice to move an appointment and allows two moves. Staff have to count prior reschedules by hand.
-- One five-location group on Zenoti applies a $100 reservation fee to a future service booked within 90 days and states that "Appointments may be rescheduled once."
+- One 2-location salon on SalonBiz tells clients on its site to call either location to cancel or reschedule an appointment, even though online booking requires payment upfront.
+- One 2-location spa on Square instructs clients on its policies page to call a front-desk phone number to cancel or reschedule.
+- One 6-location medspa on Zenoti loads a full online service menu with zero cancellation or deposit terms visible anywhere on the public site or pre-personal-details booking flow.
+- By contrast, one 2-location medspa on Nextech states upfront on its policies page that a valid credit or debit card must remain on file to secure every appointment and covers missed-visit charges plainly.
 
-A waitlist that lives in a phone call, an email, or a staff member's memory only fills a slot when someone has time to work it. In a slow week, that is exactly when the desk is busy with everything else.
+## Why internal waitlist checks matter too
 
-## Cancelled slots only pay if someone fills them
+A public browser check can verify whether your cancellation window, deposit rule, and self-serve booking path are visible before checkout. It cannot see inside your scheduling software to tell whether your waitlist actually refills cancelled hours.
 
-A cancellation policy protects you when the client pays a fee. It does nothing for the hour itself unless another client takes it.
+That part has to be checked inside your own platform: when a client cancels a high-value slot 36 hours out, does your team refill it automatically or does the gap sit empty until someone checks a spreadsheet?
 
-That is the job of the waitlist. Zenoti, Boulevard, and Mangomint all document a waitlist. They do not all fill an opening the same way.
+## Check your own cancellation and reschedule leak
 
-- **Zenoti** documents [Automatic Waitlist Management](https://help.zenoti.com/en/zenoti-driven-growth/utilization/automatic-waitlist-management.html). Guests join a waitlist through the webstore or customer app. When a slot opens because of a cancellation or reschedule, the system notifies the first guest in line by email or SMS. If that guest does not respond in time, it moves to the next.
-- **Boulevard** documents a [Waitlist](https://support.boulevard.io/en/articles/5941433-waitlist) that clients can join from online booking, with a card required to hold their place. Staff see an alert when a client joins, and each entry has a Book option. The help article describes staff booking from the list.
-- **Mangomint** documents an [Intelligent Waitlist](https://www.mangomint.com/learn/automated-messages-waitlist-entries/). When an opening matches a waitlist entry, staff can get an email, in-app, or push notification. Mangomint states that "Clients are not automatically notified when an opening becomes available." Staff choose which client to book.
+Run this check across every location before your next slow month hits.
 
-So a waitlist feature on its own does not mean openings fill themselves. On some setups, the system offers the slot to the next client. On others, it tells your staff, and the slot fills only if someone acts on it.
+```checklist
+- Open your public booking path in a private browser. Are your cancellation window and fee visible before a client enters personal details?
+- State your card-on-file or deposit rule plainly before checkout for high-value treatments and peak slots.
+- Check whether clients can move or cancel an appointment inside your notice window without calling the front desk.
+- Pull last month's late cancellations and reschedules inside your booking software and count how many opened hours stayed empty.
+```
 
-The software is rarely the whole story. How the waitlist is set up, and who works it, decides whether a cancelled hour gets sold again.
+## See where your calendar is losing booked hours
 
-## Why slow months expose the gap
-
-In a busy month, an open slot often fills because someone calls or walks in. In a slow month, fewer people are asking.
-
-That is when loose reschedule windows and manual waitlists cost the most. The calendar looked full. The revenue depended on every booked client keeping her time, or on someone filling the slot quickly when she did not.
-
-One empty hour at one location is easy to miss. The same gap across every location, every slow week, is not.
-
-## Check how your cancelled slots get filled
-
-Look at your booking settings, policy pages, and waitlist across every location.
-
-- [ ] Does your policy set a clear notice window for reschedules, not just cancellations?
-- [ ] Can a client reschedule online before that window, so the slot opens with time to fill it?
-- [ ] If you limit how many times a client can move a visit, does your booking system count the changes?
-- [ ] Can clients join a waitlist themselves, or do they have to call or email to be added?
-- [ ] When a slot opens, does your system offer it to the next client on the waitlist, or does it only alert staff?
-- [ ] If staff get the alert, who works the waitlist after hours and on weekends?
-- [ ] Does a cancelled slot go back on your online calendar right away, so anyone can book it?
-- [ ] Can you see, by location, how many cancelled hours went unfilled last month?
-
-If you answered no to two or more, some of your cancelled hours are likely going unfilled.
-
-## See how your cancelled slots get filled
-
-Book a 20-minute walkthrough. I will open your live booking pages, policy pages, and waitlist paths for every location and show you where cancelled and rescheduled slots are left open.
+Book a 20-minute walkthrough. I will walk through your live booking and policy path across your locations and show you where upfront guardrails are missing.
 
 The call is free. Fixes are paid.
+
+*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*

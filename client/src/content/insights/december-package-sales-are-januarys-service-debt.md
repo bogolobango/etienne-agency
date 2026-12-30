@@ -64,7 +64,7 @@ Clear promo terms shown at purchase, printed on the receipt, and backed by one r
 
 ## What an outside audit can and cannot see
 
-In my 680-group public crawl across 2,529 locations, I can only measure what is visible on public websites and booking paths. Across those 680 groups, only 25 groups (3.7%) publicly show that cancellations, reschedules, or membership changes require manual desk handling.
+In a live-browser check of 180 multi-location medspas, spas, and salons in December 2026 (157 reachable, 153 inspectable without a login wall), I can only measure what is visible on public websites and pre-checkout booking paths. Across those 153 inspectable groups, 12 groups (8%) explicitly state on live pages that clients must call to book specific services or to cancel and reschedule.
 
 That outside number does not tell you how much prepaid liability sits inside a group's books. Deferred revenue, unredeemed package counts, and membership credit balances live inside your booking software and accounting ledger. No outside crawl can read them for you.
 
@@ -98,3 +98,5 @@ If you answered no to two or more, your December sales win may already be turnin
 Book a 20-minute walkthrough. I will review your live booking, policy, and follow-up paths across every location and show you where manual desk work, missed rebookings, and unclear promo rules are costing you revenue.
 
 The call is free. Fixes are paid.
+
+*Method note: In December 2026, I checked a random sample of 180 multi-location medspas, spas, and salons in a live browser. 157 sites were reachable and 153 loaded booking paths without a login wall.*

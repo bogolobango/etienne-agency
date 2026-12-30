@@ -46,6 +46,8 @@ title: Over half show no cancellation terms upfront
 - Does every location display the exact same notice window and fee structure?
 ```
 
+If you want to put a dollar figure on your own no-shows, I built a [no-show calculator](/tools/no-show-calculator) that runs on the numbers you enter.
+
 ## See where your cancellation policy breaks down
 
 Book a 20-minute walkthrough. I will walk through your live booking and policy pages across your locations and show you where expectations are missing before a client books.
